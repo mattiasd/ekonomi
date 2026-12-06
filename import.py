@@ -18,6 +18,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import beangulp  # noqa: E402
 
+import postprocess  # noqa: E402
 import rules  # noqa: E402
 from importers import banknorwegian, sbm, trumf  # noqa: E402
 
@@ -38,4 +39,4 @@ importers = [
 ]
 
 if __name__ == "__main__":
-    beangulp.Ingest(importers)()
+    beangulp.Ingest(importers, hooks=[postprocess.hook])()

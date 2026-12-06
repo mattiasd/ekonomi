@@ -4,3 +4,4 @@ documents/
 .venv/
 __pycache__/
 *.pyc
+review*.csv

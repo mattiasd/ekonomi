@@ -27,14 +27,37 @@ SELECT payee, sum(number) WHERE account ~ 'Abonnement' GROUP BY payee ORDER BY s
    - Sparebanken Møre (nettbank.sbm.no): *Transaksjoner → Åpne filter → Dato fra/til → Eksporter transaksjoner → CSV*, one file per account, saved as `inbox/sbm-<year>/<kontonummer>.csv`. Always set a from-date: the export then ends with opening and closing balances, which become balance checks. The page URL takes `?accountnumber=…&fromDate=dd.mm.åååå&toDate=dd.mm.åååå`.
    - Bank Norwegian: transactions → *Eksporter til Excel* (`.xlsx`)
    - Trumf Kredittkort: the monthly invoice PDF (covers Curve purchases too, marked `curve: "ja"`)
-2. Import (lines already in the ledger are detected and commented out, so overlapping exports are fine):
-   ```sh
-   python import.py extract inbox/ -e main.beancount >> ledger/import-$(date +%F).beancount
-   python import.py archive inbox/ -o documents/
-   ```
-3. `bean-check main.beancount`: it must be silent. The Trumf importer adds a `balance` assertion for every invoice, so a missing or doubled line fails here.
-4. Review `!`-flagged lines in Fava. Either fix the category in the ledger file, or (better) add a rule to `rules.py` so future imports get it right.
-5. `git commit -am "Import <month>"`
+2. `./rebuild.sh`: regenerates `ledger/2026.beancount` from everything in `inbox/` + `rules.py` + `overrides.csv`, then runs `bean-check` (balance assertions from the bank exports and Trumf invoices must all pass).
+3. Review (below), add rules to `rules.py` for anything recurring.
+4. `git commit -am "Import <month>"`
+
+The ledger file is generated: never edit it by hand, since the next rebuild overwrites it. Manual decisions go in `overrides.csv`.
+
+## Reviewing transactions
+
+```sh
+python review.py export review.csv --only flagged   # uncategorised ('!')
+python review.py export review.csv --only jobb      # work travel / travel / holiday
+python review.py export review.csv --from 2026-07-01 --to 2026-07-31
+```
+
+Open `review.csv` in Numbers/Excel, change `category`, `tag` or `note` on the rows you want, save as CSV, then:
+
+```sh
+python review.py apply review.csv && ./rebuild.sh
+```
+
+Only changed rows are written to `overrides.csv` (keyed by the transaction's stable `id`). You can also edit `overrides.csv` directly; a whole holiday is one line:
+
+```
+2026-07-10..2026-07-16;;ferie;Sommerferie Åre
+```
+
+## Jobbutlegg and holidays
+
+Travel bought on the Bank Norwegian card (flights, hotels, trains/buses, taxis), and weekday meals there in Oslo/Fornebu/Lysaker/Gardermoen/Vigra, are treated as work and booked to `Expenses:Jobbutlegg:*` with tag `#jobbutlegg`. Foreign-currency purchases are excluded (likely holiday). Tag a transaction or a date range `ferie` to move it to `Expenses:Ferie:*` instead. The rules are in `postprocess.py`.
+
+The reimbursements arrive inside the salary, so they aren't split out. To see private spending, exclude `Expenses:Jobbutlegg` in Fava (filter `-account:"Jobbutlegg"`).
 
 ## How it is organised
 
