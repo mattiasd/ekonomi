@@ -97,10 +97,10 @@ RULES = [
 
     # --- Transport / car ---
     (r"AutoSync", "Expenses:Bil:Leasing-abonnement"),
-    (r"St1|ESSO|CIRCLE K|SHELL|UNO-X|YX\b|BEST\b", "Expenses:Bil:Drivstoff"),
-    (r"CHARGE365|CHEAP CHARGE|Mer Norway|EVINY|TESLA|MER NORGE|IONITY|RECHARGE|ELTON|PLUGSURFING|KORTLADING",
+    (r"1-2-3 FLISNES|St1|ESSO|CIRCLE.?K|SHELL|UNO-X|YX\b|BEST\b", "Expenses:Bil:Drivstoff"),
+    (r"WECHARGE|BILKRAFT|CHARGE365|CHEAP CHARGE|Mer Norway|EVINY|TESLA|MER NORGE|IONITY|RECHARGE|ELTON|PLUGSURFING|KORTLADING",
      "Expenses:Bil:Lading"),
-    (r"EASYPARK|AIMO PARK|PARKLY|MOBILL|GALDHOEPIGGVEGEN|APCOA|ONEPARK|PARKERING|SKYTTEL|AUTOPASS|BOMPENGER|FJORD1|FERJE|NORLED",
+    (r"EASYPARK|PARKSTER|PARKERI|TIME PARK|VALAKER|AIMO PARK|PARKLY|MOBILL|GALDHOEPIGGVEGEN|APCOA|ONEPARK|PARKERING|SKYTTEL|AUTOPASS|BOMPENGER|FJORD1|FERJE|NORLED",
      "Expenses:Bil:Bom-ferje-parkering"),
     (r"BILSERVICE|NORVE'S AUTOMO|THANSEN|DEKK|VERKSTED|MECA|BILPLEIE|VASK", "Expenses:Bil:Service"),
     (r"ENTUR|VY\b|BANENOR|NYX\*BaneNor|SJ\.SE|\bSJ\b|FRAM app|FLYTOGET|RUTER|SKYSS|ATB",
@@ -142,6 +142,16 @@ RULES = [
     (r"HEMSLOJD|HEMSLÖJD|SECOND HAND", "Expenses:Diverse:Husholdning"),
     (r"KINDLE", "Expenses:Fritid:Boker"),
     (r"VITENSENTER|MUSEUM|KINO|BILLETT|TICKETMASTER", "Expenses:Fritid:Opplevelser"),
+    (r"FRIS(Ø|OE)?R|FRISR\b|HAIR|BARBER", "Expenses:Diverse:Frisor"),
+    (r"DJURNY|DYREKLINIKK|ZOO|FELLESKJ(Ø|OE)PET", "Expenses:Diverse:Dyr-hage"),
+    (r"JYSK|RUSTA|LAGERHAUS|KITCHN|NB MOA", "Expenses:Diverse:Husholdning"),
+    (r"KJELLCO|KJELL ?& ?CO", "Expenses:Diverse:Elektronikk"),
+    (r"PANDURO", "Expenses:Fritid:Spill-hobby"),
+    (r"POLARN O\.? ?PYRET|ARKET\b|KIRPPIS", "Expenses:Klaer-sko"),
+    (r"NATURKOMPANIET|STADIUM|SPORT OUTLET|OUTNORTH", "Expenses:Fritid:Sport-friluft"),
+    (r"ROSEGARDEN|GLASSKIOSK|OAKBERRY|SMOOTHIE ?XCHANGE|BRAUD", "Expenses:Mat:Restaurant-kafe"),
+    (r"FRUKT OG TOBAKK", "Expenses:Mat:Snacks-godteri"),
+    (r"TURNFORENING", "Expenses:Barn:Aktiviteter"),
     (r"Vipps|ZETTLE|SUMUP|iZettle", "Expenses:Diverse:Vipps-ukjent"),
 ]
 

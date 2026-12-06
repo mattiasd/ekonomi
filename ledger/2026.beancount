@@ -1021,12 +1021,12 @@
   Liabilities:Kort:Trumf         -1547.00 NOK
   Expenses:Fritid:Sport-friluft
 
-2026-01-23 ! "1-2-3 FLISNES ALESUND" ""
+2026-01-23 * "1-2-3 FLISNES ALESUND" ""
   kjopsdato: "2026-01-22"
   kort: "487158******5882"
   id: "39df0e15"
   Liabilities:Kort:Trumf  -1160.72 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Drivstoff
 
 2026-01-23 * "227500 OBS MOA AESUND" ""
   kjopsdato: "2026-01-22"
@@ -1199,12 +1199,12 @@
   Liabilities:Kort:Trumf  -475.47 NOK
   Expenses:Ukategorisert
 
-2026-02-05 ! "VALAKER MOA SYD AALESUND" ""
+2026-02-05 * "VALAKER MOA SYD AALESUND" ""
   kjopsdato: "2026-02-04"
   kort: "487158******5882"
   id: "c399c38d"
-  Liabilities:Kort:Trumf  -12.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf            -12.00 NOK
+  Expenses:Bil:Bom-ferje-parkering
 
 2026-02-05 * "HELLOFRESH NO MOSS" ""
   kjopsdato: "2026-02-04"
@@ -1507,7 +1507,7 @@
   sted: "ALESUND"
   id: "8e77790f"
   Liabilities:Kort:BankNorwegian  -5252 NOK
-  Expenses:Fritid:Sport-friluft
+  Expenses:Diverse:Dyr-hage
 
 2026-02-23 * "HOOPIT* NORWAYCUP2026" ""
   mcc: "COMPUTER SOFTWARE STORES"
@@ -3706,7 +3706,7 @@
   sted: "ALESUND"
   id: "b8d4042f"
   Liabilities:Kort:BankNorwegian  -329 NOK
-  Expenses:Fritid:Sport-friluft
+  Expenses:Diverse:Dyr-hage
 
 2026-05-17 * "Vipps*FAU Emblem skule ka" ""
   mcc: "MEMBER ORGANIZATIONS - DEF"
@@ -4178,12 +4178,12 @@
   Liabilities:Kort:Trumf  -1440.83 NOK
   Expenses:Bil:Drivstoff
 
-2026-06-08 ! "TORVETS FRUKT OG TOBAKK A AANDALSNES" ""
+2026-06-08 * "TORVETS FRUKT OG TOBAKK A AANDALSNES" ""
   kjopsdato: "2026-06-07"
   kort: "487158******5882"
   id: "a6e21b5c"
-  Liabilities:Kort:Trumf  -134.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf       -134.00 NOK
+  Expenses:Mat:Snacks-godteri
 
 2026-06-08 * "255400 EXTRA ANDALSNES ANDALSNES" ""
   kjopsdato: "2026-06-07"
@@ -5032,19 +5032,19 @@
   Liabilities:Kort:Trumf                -219.00 NOK
   Expenses:Abonnement:Strommetjenester
 
-2026-07-02 ! "SOGNDAL TURNFORENING KAUPANGER" ""
+2026-07-02 * "SOGNDAL TURNFORENING KAUPANGER" ""
   kjopsdato: "2026-07-01"
   kort: "487158******5882"
   id: "4c3e7c67"
-  Liabilities:Kort:Trumf  -60.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf     -60.00 NOK
+  Expenses:Barn:Aktiviteter
 
-2026-07-02 ! "SOGNDAL TURNFORENING KAUPANGER" ""
+2026-07-02 * "SOGNDAL TURNFORENING KAUPANGER" ""
   kjopsdato: "2026-07-01"
   kort: "487158******5882"
   id: "26bd153b"
-  Liabilities:Kort:Trumf  -30.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf     -30.00 NOK
+  Expenses:Barn:Aktiviteter
 
 2026-07-02 * "Innbetaling" ""
   kjopsdato: "2026-07-02"
@@ -5244,19 +5244,19 @@
   Liabilities:Kort:Trumf            -294.53 NOK
   Expenses:Bil:Bom-ferje-parkering
 
-2026-07-12 ! "Naturkompaniet Sweden Are" "Naturkompaniet Sweden Are (-799,00 SEK)"
+2026-07-12 * "Naturkompaniet Sweden Are" "Naturkompaniet Sweden Are (-799,00 SEK)"
   kjopsdato: "2026-07-11"
   kort: "487158******5882"
   id: "cbf6f142"
-  Liabilities:Kort:Trumf  -825.73 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf         -825.73 NOK
+  Expenses:Fritid:Sport-friluft
 
-2026-07-12 ! "STADIUM SKI ARE ARE" "STADIUM SKI ARE ARE (-1.298,00 SEK)"
+2026-07-12 * "STADIUM SKI ARE ARE" "STADIUM SKI ARE ARE (-1.298,00 SEK)"
   kjopsdato: "2026-07-11"
   kort: "487158******5882"
   id: "c67c1a63"
-  Liabilities:Kort:Trumf  -1341.42 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf         -1341.42 NOK
+  Expenses:Fritid:Sport-friluft
 
 2026-07-12 * "ICA SUPERMARKET ARE ARE" "ICA SUPERMARKET ARE ARE (-160,33 SEK)"
   kjopsdato: "2026-07-11"
@@ -5355,19 +5355,19 @@
   Liabilities:Kort:Trumf            -5.18 NOK
   Expenses:Bil:Bom-ferje-parkering
 
-2026-07-15 ! "BILKRAFT SVERIGE AB VASTERAS" "BILKRAFT SVERIGE AB VASTERAS (-9,30 SEK)"
+2026-07-15 * "BILKRAFT SVERIGE AB VASTERAS" "BILKRAFT SVERIGE AB VASTERAS (-9,30 SEK)"
   kjopsdato: "2026-07-14"
   kort: "hovedkort"
   id: "b46d89cc"
   Liabilities:Kort:Trumf  -9.62 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Lading
 
-2026-07-15 ! "14/7_27225_Circle_K Stockholm" "14/7_27225_Circle_K Stockholm (-193,11 SEK)"
+2026-07-15 * "14/7_27225_Circle_K Stockholm" "14/7_27225_Circle_K Stockholm (-193,11 SEK)"
   kjopsdato: "2026-07-14"
   kort: "487158******5882"
   id: "bb48d9a3"
   Liabilities:Kort:Trumf  -199.79 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Drivstoff
 
 2026-07-15 * "CIRCLE K UMEA CARLSHEM UMEA" "CIRCLE K UMEA CARLSHEM UMEA (-112,00 SEK)"
   kjopsdato: "2026-07-14"
@@ -5397,19 +5397,19 @@
   Liabilities:Kort:Trumf    -570.58 NOK
   Expenses:Mat:Dagligvarer
 
-2026-07-15 ! "BILKRAFT SVERIGE AB VASTERAS" "BILKRAFT SVERIGE AB VASTERAS (-213,94 SEK)"
+2026-07-15 * "BILKRAFT SVERIGE AB VASTERAS" "BILKRAFT SVERIGE AB VASTERAS (-213,94 SEK)"
   kjopsdato: "2026-07-14"
   kort: "487158******5882"
   id: "af2e1e69"
   Liabilities:Kort:Trumf  -221.34 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Lading
 
-2026-07-15 ! "BILKRAFT SVERIGE AB VASTERAS" "BILKRAFT SVERIGE AB VASTERAS (-14,85 SEK)"
+2026-07-15 * "BILKRAFT SVERIGE AB VASTERAS" "BILKRAFT SVERIGE AB VASTERAS (-14,85 SEK)"
   kjopsdato: "2026-07-14"
   kort: "487158******5882"
   id: "b3b11858"
   Liabilities:Kort:Trumf  -15.37 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Lading
 
 2026-07-16 balance Liabilities:Kort:Trumf                          -27824.57 NOK
 
@@ -6130,12 +6130,12 @@
 
 **** inbox/trumf-2026/08.pdf
 
-2026-07-16 ! "JYSK UMEAA S680 UMEAA" "JYSK UMEAA S680 UMEAA (-1.870,00 SEK)"
+2026-07-16 * "JYSK UMEAA S680 UMEAA" "JYSK UMEAA S680 UMEAA (-1.870,00 SEK)"
   kjopsdato: "2026-07-15"
   kort: "487158******5882"
   id: "bf0e02b1"
-  Liabilities:Kort:Trumf  -1931.20 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -1931.20 NOK
+  Expenses:Diverse:Husholdning
 
 2026-07-16 * "XXL SPORT & VIL UMEAA" "XXL SPORT & VIL UMEAA (-267,00 SEK)"
   kjopsdato: "2026-07-15"
@@ -6144,12 +6144,12 @@
   Liabilities:Kort:Trumf         -275.74 NOK
   Expenses:Fritid:Sport-friluft
 
-2026-07-16 ! "RUSTA UMEAY 4 UMEAY" "RUSTA UMEAY 4 UMEAY (-77,50 SEK)"
+2026-07-16 * "RUSTA UMEAY 4 UMEAY" "RUSTA UMEAY 4 UMEAY (-77,50 SEK)"
   kjopsdato: "2026-07-15"
   kort: "487158******5882"
   id: "92cf8e97"
-  Liabilities:Kort:Trumf  -80.03 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -80.03 NOK
+  Expenses:Diverse:Husholdning
 
 2026-07-16 * "APOTEK HJARTAT ICA KVANTU UMEA" "APOTEK HJARTAT ICA KVANTU UMEA (-515,00 SEK)"
   kjopsdato: "2026-07-15"
@@ -6242,19 +6242,19 @@
   Liabilities:Kort:Trumf  -10.26 NOK
   Expenses:Bil:Drivstoff
 
-2026-07-19 ! "Polarn O. Pyret Umea Umea" "Polarn O. Pyret Umea Umea (-209,40 SEK)"
+2026-07-19 * "Polarn O. Pyret Umea Umea" "Polarn O. Pyret Umea Umea (-209,40 SEK)"
   kjopsdato: "2026-07-18"
   kort: "487158******5882"
   id: "1cfb71d1"
   Liabilities:Kort:Trumf  -214.91 NOK
-  Expenses:Ukategorisert
+  Expenses:Klaer-sko
 
-2026-07-19 ! "Rosegarden Umea P Umea" "Rosegarden Umea P Umea (-640,00 SEK)"
+2026-07-19 * "Rosegarden Umea P Umea" "Rosegarden Umea P Umea (-640,00 SEK)"
   kjopsdato: "2026-07-18"
   kort: "487158******5882"
   id: "127da216"
-  Liabilities:Kort:Trumf  -656.84 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -656.84 NOK
+  Expenses:Mat:Restaurant-kafe
 
 2026-07-19 * "ICA SUPERMARKET CITY UME UMEA" "ICA SUPERMARKET CITY UME UMEA (-25,00 SEK)"
   kjopsdato: "2026-07-18"
@@ -6284,12 +6284,12 @@
   Liabilities:Kort:Trumf    -107.25 NOK
   Expenses:Mat:Dagligvarer
 
-2026-07-22 ! "Glasskiosken i Umea AB Umea" "Glasskiosken i Umea AB Umea (-42,00 SEK)"
+2026-07-22 * "Glasskiosken i Umea AB Umea" "Glasskiosken i Umea AB Umea (-42,00 SEK)"
   kjopsdato: "2026-07-21"
   kort: "487158******5882"
   id: "0cd71dc1"
-  Liabilities:Kort:Trumf  -42.88 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -42.88 NOK
+  Expenses:Mat:Restaurant-kafe
 
 2026-07-22 * "ICA SUPERMARKET CITY UME UMEA" "ICA SUPERMARKET CITY UME UMEA (-260,59 SEK)"
   kjopsdato: "2026-07-21"
@@ -6313,19 +6313,19 @@
   Liabilities:Kort:Trumf    -338.19 NOK
   Expenses:Mat:Dagligvarer
 
-2026-07-23 ! "MPS*VW WECHARGE SEK BERLIN" "MPS*VW WECHARGE SEK BERLIN (-558,94 SEK)"
+2026-07-23 * "MPS*VW WECHARGE SEK BERLIN" "MPS*VW WECHARGE SEK BERLIN (-558,94 SEK)"
   kjopsdato: "2026-07-22"
   kort: "hovedkort"
   id: "5cd997e5"
   Liabilities:Kort:Trumf  -571.43 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Lading
 
-2026-07-23 ! "MPS*VW WECHARGE NOK BERLIN" ""
+2026-07-23 * "MPS*VW WECHARGE NOK BERLIN" ""
   kjopsdato: "2026-07-22"
   kort: "hovedkort"
   id: "b7a46632"
   Liabilities:Kort:Trumf  -263.03 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Lading
 
 2026-07-23 * "COOP VEMDALEN VEMDALEN" "COOP VEMDALEN VEMDALEN (-49,08 SEK)"
   kjopsdato: "2026-07-22"
@@ -6334,20 +6334,20 @@
   Liabilities:Kort:Trumf    -50.18 NOK
   Expenses:Mat:Dagligvarer
 
-2026-07-23 ! "PANDURO SUNDSVALL SUNDSVALL" "PANDURO SUNDSVALL SUNDSVALL (-311,71 SEK)"
+2026-07-23 * "PANDURO SUNDSVALL SUNDSVALL" "PANDURO SUNDSVALL SUNDSVALL (-311,71 SEK)"
   kjopsdato: "2026-07-22"
   kort: "487158******5882"
   id: "13a6acd2"
-  Liabilities:Kort:Trumf  -318.68 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf       -318.68 NOK
+  Expenses:Fritid:Spill-hobby
 
-2026-07-24 ! "PANDURO HOBBY LESU" ""
+2026-07-24 * "PANDURO HOBBY LESU" ""
   kjopsdato: "2026-07-23"
   kort: "hovedkort"
   curve: "ja"
   id: "ba9298b6"
-  Liabilities:Kort:Trumf  -209.85 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf       -209.85 NOK
+  Expenses:Fritid:Spill-hobby
 
 2026-07-24 * "Coop Vemdalen Vemd" ""
   kjopsdato: "2026-07-23"
@@ -6401,12 +6401,12 @@
   Liabilities:Kort:Trumf         -1399.00 NOK
   Expenses:Fritid:Sport-friluft
 
-2026-07-25 ! "JYSK N562 AALESUND AALESUND" ""
+2026-07-25 * "JYSK N562 AALESUND AALESUND" ""
   kjopsdato: "2026-07-24"
   kort: "487158******5882"
   id: "c70ee485"
-  Liabilities:Kort:Trumf  -1159.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -1159.00 NOK
+  Expenses:Diverse:Husholdning
 
 2026-07-25 * "NORMAL AALESUND AMFI MOA AALESUND" ""
   kjopsdato: "2026-07-24"
@@ -6415,12 +6415,12 @@
   Liabilities:Kort:Trumf        -97.00 NOK
   Expenses:Diverse:Husholdning
 
-2026-07-25 ! "SPORT OUTLET AALESUND 14 AALESUND" ""
+2026-07-25 * "SPORT OUTLET AALESUND 14 AALESUND" ""
   kjopsdato: "2026-07-24"
   kort: "487158******5882"
   id: "509eeae6"
-  Liabilities:Kort:Trumf  -150.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf         -150.00 NOK
+  Expenses:Fritid:Sport-friluft
 
 2026-07-25 * "ONEPARK AS LYSAKER" ""
   kjopsdato: "2026-07-24"
@@ -6444,13 +6444,13 @@
   Liabilities:Kort:Trumf            -349.80 NOK
   Expenses:Bolig:Vedlikehold-innbo
 
-2026-07-26 ! "KjellCo AMFI Moa A" ""
+2026-07-26 * "KjellCo AMFI Moa A" ""
   kjopsdato: "2026-07-24"
   kort: "hovedkort"
   curve: "ja"
   id: "308eb207"
-  Liabilities:Kort:Trumf  -499.74 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -499.74 NOK
+  Expenses:Diverse:Elektronikk
 
 2026-07-26 * "REMA 1000 ULLEVAAL" ""
   kjopsdato: "2026-07-25"
@@ -6460,19 +6460,19 @@
   Liabilities:Kort:Trumf    -162.10 NOK
   Expenses:Mat:Dagligvarer
 
-2026-07-26 ! "MPS*VW WECHARGE NOK BERLIN" ""
+2026-07-26 * "MPS*VW WECHARGE NOK BERLIN" ""
   kjopsdato: "2026-07-25"
   kort: "hovedkort"
   id: "d9289c81"
   Liabilities:Kort:Trumf  -160.69 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Lading
 
-2026-07-26 ! "MPS*VW WECHARGE NOK BERLIN" ""
+2026-07-26 * "MPS*VW WECHARGE NOK BERLIN" ""
   kjopsdato: "2026-07-25"
   kort: "hovedkort"
   id: "63eb7423"
   Liabilities:Kort:Trumf  -268.12 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Lading
 
 2026-07-27 * "EasyPark AS easypark.no" ""
   kjopsdato: "2026-07-26"
@@ -6505,12 +6505,12 @@
   Liabilities:Kort:Trumf        -87.00 NOK
   Expenses:Mat:Restaurant-kafe
 
-2026-07-28 ! "Arket NO0008 Oslo Oslo" ""
+2026-07-28 * "Arket NO0008 Oslo Oslo" ""
   kjopsdato: "2026-07-27"
   kort: "487158******5882"
   id: "22e2a1c0"
   Liabilities:Kort:Trumf  -388.00 NOK
-  Expenses:Ukategorisert
+  Expenses:Klaer-sko
 
 2026-07-28 ! "KID ULLEVAAL STADION AVD LIERSTRANDA" ""
   kjopsdato: "2026-07-27"
@@ -6533,13 +6533,13 @@
   Liabilities:Kort:Trumf            -9114.00 NOK
   Expenses:Bolig:Vedlikehold-innbo
 
-2026-07-28 ! "OAKBERRY NORWAY OS" ""
+2026-07-28 * "OAKBERRY NORWAY OS" ""
   kjopsdato: "2026-07-27"
   kort: "hovedkort"
   curve: "ja"
   id: "6a61edb5"
-  Liabilities:Kort:Trumf  -475.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -475.00 NOK
+  Expenses:Mat:Restaurant-kafe
 
 2026-07-28 * "COOP MEGA ULLEVAL" ""
   kjopsdato: "2026-07-27"
@@ -6595,12 +6595,12 @@
   Liabilities:Kort:Trumf            -214.00 NOK
   Expenses:Bolig:Vedlikehold-innbo
 
-2026-07-30 ! "SMOOTHIE XCHANGE STORO ST OSLO" ""
+2026-07-30 * "SMOOTHIE XCHANGE STORO ST OSLO" ""
   kjopsdato: "2026-07-29"
   kort: "487158******5882"
   id: "f4501af0"
-  Liabilities:Kort:Trumf  -139.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -139.00 NOK
+  Expenses:Mat:Restaurant-kafe
 
 2026-07-30 * "BK 5020 ULLEVAAL OSLO" ""
   kjopsdato: "2026-07-29"
@@ -6667,12 +6667,12 @@
   Liabilities:Kort:Trumf  -324.93 NOK
   Expenses:Bil:Lading
 
-2026-08-01 ! "MPS*VW WECHARGE NOK BERLIN" ""
+2026-08-01 * "MPS*VW WECHARGE NOK BERLIN" ""
   kjopsdato: "2026-07-31"
   kort: "hovedkort"
   id: "3f34a662"
   Liabilities:Kort:Trumf  -295.69 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Lading
 
 2026-08-01 * "KIWI 030 DOMBS DOM" ""
   kjopsdato: "2026-07-31"
@@ -6796,13 +6796,13 @@
   Liabilities:Kort:Trumf    -1057.56 NOK
   Expenses:Mat:Dagligvarer
 
-2026-08-11 ! "RUSTA LESUND LESUN" ""
+2026-08-11 * "RUSTA LESUND LESUN" ""
   kjopsdato: "2026-08-10"
   kort: "hovedkort"
   curve: "ja"
   id: "c5fd53a0"
-  Liabilities:Kort:Trumf  -149.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -149.00 NOK
+  Expenses:Diverse:Husholdning
 
 2026-08-11 * "227500 OBS MOA AES" ""
   kjopsdato: "2026-08-10"
@@ -6834,12 +6834,12 @@
   Liabilities:Kort:Trumf    -46.90 NOK
   Expenses:Mat:Dagligvarer
 
-2026-08-12 ! "BRAUD MOA SYD AALESUND" ""
+2026-08-12 * "BRAUD MOA SYD AALESUND" ""
   kjopsdato: "2026-08-11"
   kort: "487158******5882"
   id: "d958b58a"
-  Liabilities:Kort:Trumf  -45.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -45.00 NOK
+  Expenses:Mat:Restaurant-kafe
 
 2026-08-13 * "SUNNMORSPOSTEN AS ALESUND" ""
   kjopsdato: "2026-08-12"
@@ -6878,12 +6878,12 @@
   Liabilities:Kort:Trumf    -236.89 NOK
   Expenses:Mat:Dagligvarer
 
-2026-08-14 ! "SMOOTHIEXCHANGE MOA AALES SKUI" ""
+2026-08-14 * "SMOOTHIEXCHANGE MOA AALES SKUI" ""
   kjopsdato: "2026-08-13"
   kort: "487158******5882"
   id: "823b4bee"
-  Liabilities:Kort:Trumf  -109.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -109.00 NOK
+  Expenses:Mat:Restaurant-kafe
 
 2026-08-14 * "REMA 1000 FLISNES ALESUND" ""
   kjopsdato: "2026-08-13"
@@ -7293,12 +7293,12 @@
 
 **** inbox/trumf-2026/09.pdf
 
-2026-08-15 ! "DJURNY AS ALESUND" ""
+2026-08-15 * "DJURNY AS ALESUND" ""
   kjopsdato: "2026-08-14"
   kort: "487158******5882"
   id: "1e8131ee"
-  Liabilities:Kort:Trumf  -1998.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf     -1998.00 NOK
+  Expenses:Diverse:Dyr-hage
 
 2026-08-15 * "REMA 1000 STRANDA" ""
   kjopsdato: "2026-08-14"
@@ -7351,12 +7351,12 @@
   Liabilities:Kort:Trumf    -241.02 NOK
   Expenses:Mat:Dagligvarer
 
-2026-08-19 ! "PARKSTER SWE LUND" "PARKSTER SWE LUND (-112,00 SEK)"
+2026-08-19 * "PARKSTER SWE LUND" "PARKSTER SWE LUND (-112,00 SEK)"
   kjopsdato: "2026-08-18"
   kort: "hovedkort"
   id: "b16232ab"
-  Liabilities:Kort:Trumf  -114.29 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf            -114.29 NOK
+  Expenses:Bil:Bom-ferje-parkering
 
 2026-08-20 * "Godtlevert Oslo" ""
   kjopsdato: "2026-08-12"
@@ -7460,12 +7460,12 @@
   Liabilities:Kort:Trumf    -117.84 NOK
   Expenses:Mat:Dagligvarer
 
-2026-08-27 ! "Avarda*Outnorth V xj" ""
+2026-08-27 * "Avarda*Outnorth V xj" ""
   kjopsdato: "2026-08-26"
   kort: "487158******5882"
   id: "a9eac526"
-  Liabilities:Kort:Trumf  -1260.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf         -1260.00 NOK
+  Expenses:Fritid:Sport-friluft
 
 2026-08-28 * "REMA 1000 FLISNES" ""
   kjopsdato: "2026-08-27"
@@ -7511,12 +7511,12 @@
   Liabilities:Kort:Trumf  45049.22 NOK
   Assets:Overforinger
 
-2026-09-01 ! "LAGERHAUS ALESUND Alesund" ""
+2026-09-01 * "LAGERHAUS ALESUND Alesund" ""
   kjopsdato: "2026-08-31"
   kort: "487158******5882"
   id: "6e3704a4"
-  Liabilities:Kort:Trumf  -19.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -19.00 NOK
+  Expenses:Diverse:Husholdning
 
 2026-09-01 * "HM NO0761 Alesund" ""
   kjopsdato: "2026-08-31"
@@ -7532,12 +7532,12 @@
   Liabilities:Kort:Trumf                -219.00 NOK
   Expenses:Abonnement:Strommetjenester
 
-2026-09-02 ! "NB MOA AS AALESUND" ""
+2026-09-02 * "NB MOA AS AALESUND" ""
   kjopsdato: "2026-09-01"
   kort: "487158******5882"
   id: "f8a9fe76"
-  Liabilities:Kort:Trumf  -198.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -198.00 NOK
+  Expenses:Diverse:Husholdning
 
 2026-09-02 * "REMA 1000 FLISNES ALESUND" ""
   kjopsdato: "2026-09-01"
@@ -7581,12 +7581,12 @@
   Liabilities:Kort:Trumf  -261.83 NOK
   Expenses:Helse
 
-2026-09-04 ! "Time Park Service AS Oslo" ""
+2026-09-04 * "Time Park Service AS Oslo" ""
   kjopsdato: "2026-09-03"
   kort: "hovedkort"
   id: "58a34ba4"
-  Liabilities:Kort:Trumf  -77.04 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf            -77.04 NOK
+  Expenses:Bil:Bom-ferje-parkering
 
 2026-09-05 * "KIWI 030 Dombås DOMBÅS" ""
   kjopsdato: "2026-09-04"
@@ -7609,19 +7609,19 @@
   Liabilities:Kort:Trumf    -40.00 NOK
   Expenses:Mat:Dagligvarer
 
-2026-09-05 ! "MPS*VW WECHARGE NOK BERLIN" ""
+2026-09-05 * "MPS*VW WECHARGE NOK BERLIN" ""
   kjopsdato: "2026-09-04"
   kort: "hovedkort"
   id: "2b6349e4"
   Liabilities:Kort:Trumf  -128.83 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Lading
 
-2026-09-05 ! "MPS*VW WECHARGE NOK BERLIN" ""
+2026-09-05 * "MPS*VW WECHARGE NOK BERLIN" ""
   kjopsdato: "2026-09-04"
   kort: "hovedkort"
   id: "98e2a613"
   Liabilities:Kort:Trumf  -226.04 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Lading
 
 2026-09-07 * "SumUp *GH frukt og sm Fjellhamar" ""
   kjopsdato: "2026-09-06"
@@ -7674,19 +7674,19 @@
   Liabilities:Kort:Trumf    -479.20 NOK
   Expenses:Mat:Dagligvarer
 
-2026-09-10 ! "VALAKER MOA SYD AALESUND" ""
+2026-09-10 * "VALAKER MOA SYD AALESUND" ""
   kjopsdato: "2026-09-09"
   kort: "487158******5882"
   id: "f6faf404"
-  Liabilities:Kort:Trumf  -12.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf            -12.00 NOK
+  Expenses:Bil:Bom-ferje-parkering
 
-2026-09-12 ! "VALAKER MOA OEST AALESUND" ""
+2026-09-12 * "VALAKER MOA OEST AALESUND" ""
   kjopsdato: "2026-09-11"
   kort: "487158******5882"
   id: "92ebf46e"
-  Liabilities:Kort:Trumf  -12.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf            -12.00 NOK
+  Expenses:Bil:Bom-ferje-parkering
 
 2026-09-12 * "REMA 1000 MOA ALESUND" ""
   kjopsdato: "2026-09-11"
@@ -7732,12 +7732,12 @@
   Liabilities:Kort:Trumf    -81.70 NOK
   Expenses:Mat:Dagligvarer
 
-2026-09-13 ! "FELLESKJOEPET AALESTRUP AALESUND" ""
+2026-09-13 * "FELLESKJOEPET AALESTRUP AALESUND" ""
   kjopsdato: "2026-09-12"
   kort: "487158******5882"
   id: "630bb27c"
-  Liabilities:Kort:Trumf  -299.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf     -299.00 NOK
+  Expenses:Diverse:Dyr-hage
 
 2026-09-16 balance Liabilities:Kort:Trumf                          -20682.51 NOK
 
@@ -7908,7 +7908,7 @@
   sted: "V xj"
   id: "e774e5e4"
   Liabilities:Kort:BankNorwegian  -1422 NOK
-  Expenses:Klaer-sko
+  Expenses:Fritid:Sport-friluft
 
 2026-09-10 * "AKSLA TANNHELSE AS" ""
   mcc: "MEDICAL/DENTAL LABS"
@@ -8359,19 +8359,19 @@
   Liabilities:Kort:Trumf    -33.80 NOK
   Expenses:Mat:Dagligvarer
 
-2026-09-29 ! "1-2-3 FLISNES ALESUND" ""
+2026-09-29 * "1-2-3 FLISNES ALESUND" ""
   kjopsdato: "2026-09-28"
   kort: "487158******5882"
   id: "110099a3"
   Liabilities:Kort:Trumf  -1636.72 NOK
-  Expenses:Ukategorisert
+  Expenses:Bil:Drivstoff
 
-2026-09-30 ! "VALAKER MOA SYD AALESUND" ""
+2026-09-30 * "VALAKER MOA SYD AALESUND" ""
   kjopsdato: "2026-09-29"
   kort: "487158******5882"
   id: "b4558dfd"
-  Liabilities:Kort:Trumf  -42.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf            -42.00 NOK
+  Expenses:Bil:Bom-ferje-parkering
 
 2026-10-01 * "Innbetaling" ""
   kjopsdato: "2026-10-01"
@@ -8490,13 +8490,13 @@
   Liabilities:Kort:Trumf    -66.80 NOK
   Expenses:Mat:Dagligvarer
 
-2026-10-09 ! "LEINE FRISR AS LES" ""
+2026-10-09 * "LEINE FRISR AS LES" ""
   kjopsdato: "2026-10-08"
   kort: "hovedkort"
   curve: "ja"
   id: "432d08b6"
-  Liabilities:Kort:Trumf  -440.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf   -440.00 NOK
+  Expenses:Diverse:Frisor
 
 2026-10-09 * "XXL NOR 317 LE LES" ""
   kjopsdato: "2026-10-08"
@@ -8521,20 +8521,20 @@
   Liabilities:Kort:Trumf    -77.81 NOK
   Expenses:Mat:Dagligvarer
 
-2026-10-11 ! "KIRPPIS MOLDE MOLDE" ""
+2026-10-11 * "KIRPPIS MOLDE MOLDE" ""
   kjopsdato: "2026-10-10"
   kort: "487158******5882"
   id: "3b2c5522"
   Liabilities:Kort:Trumf  -88.00 NOK
-  Expenses:Ukategorisert
+  Expenses:Klaer-sko
 
-2026-10-11 ! "ROMSDAL PARKERI MO" ""
+2026-10-11 * "ROMSDAL PARKERI MO" ""
   kjopsdato: "2026-10-10"
   kort: "hovedkort"
   curve: "ja"
   id: "2f3ac267"
-  Liabilities:Kort:Trumf  -217.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf            -217.00 NOK
+  Expenses:Bil:Bom-ferje-parkering
 
 2026-10-11 * "BIG BITE ROSEBY MO" ""
   kjopsdato: "2026-10-10"
@@ -8544,13 +8544,13 @@
   Liabilities:Kort:Trumf        -404.00 NOK
   Expenses:Mat:Restaurant-kafe
 
-2026-10-11 ! "KITCHN ROSEBY MOLD" ""
+2026-10-11 * "KITCHN ROSEBY MOLD" ""
   kjopsdato: "2026-10-10"
   kort: "hovedkort"
   curve: "ja"
   id: "f6e6c6de"
-  Liabilities:Kort:Trumf  -150.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -150.00 NOK
+  Expenses:Diverse:Husholdning
 
 2026-10-11 * "HM NO0753 Molde NO" ""
   kjopsdato: "2026-10-10"
@@ -9184,12 +9184,12 @@
   Liabilities:Kort:Trumf    -1033.07 NOK
   Expenses:Mat:Dagligvarer
 
-2026-10-27 ! "VALAKER MOA SYD AALESUND" ""
+2026-10-27 * "VALAKER MOA SYD AALESUND" ""
   kjopsdato: "2026-10-26"
   kort: "487158******5882"
   id: "9f5ba11b"
-  Liabilities:Kort:Trumf  -12.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf            -12.00 NOK
+  Expenses:Bil:Bom-ferje-parkering
 
 2026-10-28 * "REMA 1000 FLISNES" ""
   kjopsdato: "2026-10-27"
@@ -9318,12 +9318,12 @@
   Liabilities:Kort:Trumf    -1342.11 NOK
   Expenses:Mat:Dagligvarer
 
-2026-11-12 ! "VALAKER MOA SYD AALESUND" ""
+2026-11-12 * "VALAKER MOA SYD AALESUND" ""
   kjopsdato: "2026-11-11"
   kort: "487158******5882"
   id: "5e771b29"
-  Liabilities:Kort:Trumf  -72.00 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf            -72.00 NOK
+  Expenses:Bil:Bom-ferje-parkering
 
 2026-11-12 * "NORMAL AALESUND AMFI MOA AALESUND" ""
   kjopsdato: "2026-11-11"
@@ -9353,12 +9353,12 @@
   Liabilities:Kort:Trumf        -152.08 NOK
   Expenses:Diverse:Husholdning
 
-2026-11-13 ! "RUSTA ALESUND ALESUND" ""
+2026-11-13 * "RUSTA ALESUND ALESUND" ""
   kjopsdato: "2026-11-12"
   kort: "487158******5882"
   id: "d71d59c9"
-  Liabilities:Kort:Trumf  -231.20 NOK
-  Expenses:Ukategorisert
+  Liabilities:Kort:Trumf        -231.20 NOK
+  Expenses:Diverse:Husholdning
 
 2026-11-14 balance Liabilities:Kort:Trumf                          -15767.91 NOK
 
