@@ -1,5 +1,264 @@
 ;; -*- mode: beancount -*-
 
+**** inbox/banknorwegian/kontoutskrift-00202623001-2025-12.xlsx
+
+2025-11-30 * "W*XXL.NO" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1288 NOK
+  Expenses:Fritid:Sport-friluft
+
+2025-11-30 * "NORWEGIAN AI" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -2650 NOK
+  Expenses:Reise:Fly
+
+2025-11-30 * "Sykkelkomponenter.no" ""
+  mcc: "BICYCLE SHOPS/SALES/SERVICE"
+  sted: "BALDERSHEIM"
+  Liabilities:Kort:BankNorwegian  -735.25 NOK
+  Expenses:Fritid:Sport-friluft
+
+2025-11-30 * "Vipps*SULA IDRETTSLAG" ""
+  mcc: "BANDS/ORCHESTRAS/ENTERTAIN"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -155 NOK
+  Expenses:Barn:Aktiviteter
+
+2025-11-30 * "Vipps*SULA IDRETTSLAG" ""
+  mcc: "BANDS/ORCHESTRAS/ENTERTAIN"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -25 NOK
+  Expenses:Barn:Aktiviteter
+
+2025-11-30 * "Vipps*SULA IDRETTSLAG" ""
+  mcc: "BANDS/ORCHESTRAS/ENTERTAIN"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -100 NOK
+  Expenses:Barn:Aktiviteter
+
+2025-11-30 * "Vipps*SULA IDRETTSLAG" ""
+  mcc: "BANDS/ORCHESTRAS/ENTERTAIN"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -60 NOK
+  Expenses:Barn:Aktiviteter
+
+2025-12-01 * "www.elkjop.no" ""
+  mcc: "TELECOMMUNICATION EQUIPMENT"
+  sted: "Lorenskog"
+  Liabilities:Kort:BankNorwegian  -1267 NOK
+  Expenses:Diverse:Elektronikk
+
+2025-12-02 * "AFTENPOSTEN AS" ""
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -838 NOK
+  Expenses:Abonnement:Aviser
+
+2025-12-03 * "Zettle_*Reha Klinikken As" ""
+  mcc: "MED/HEALTH SERVICES - DEF"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -700 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2025-12-09 * "KIWI 387 FORNEBUPORTEN" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -141.1 NOK
+  Expenses:Mat:Dagligvarer
+
+2025-12-09 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -258 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2025-12-10 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -258 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2025-12-10 * "COOR SERVICE MA" ""
+  mcc: "RESTAURANTS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -32 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2025-12-10 * "FORNEBU WORKS" ""
+  mcc: "CATERERS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -15 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2025-12-10 * "JOKER LYSAKER ST." ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -22.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2025-12-10 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -44 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2025-12-10 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1143.26 NOK
+  Expenses:Reise:Overnatting
+
+2025-12-10 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -12 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2025-12-11 * "Vipps*Posten Norge AS Pos" ""
+  mcc: "COURIER SERVICES"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -331 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2025-12-12 * "Vipps*Emblem IL fotball -" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -320 NOK
+  Expenses:Barn:Aktiviteter
+
+2025-12-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "OPENAI.COM"
+  Liabilities:Kort:BankNorwegian   -257.93 NOK
+  Expenses:Abonnement:Programvare
+
+2025-12-13 * "WWW COOP NO 571814" ""
+  mcc: "LUMBER/BUILD. SUPPLY STORES"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -299 NOK
+  Expenses:Mat:Dagligvarer
+
+2025-12-13 * "Kindle Svcs*DV17753Y3" "Kindle Svcs*DV17753Y3 (-12.25 USD)"
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "888-802-3080"
+  Liabilities:Kort:BankNorwegian  -126.7 NOK
+  Expenses:Fritid:Boker
+
+2025-12-15 * "Fra 39051782678" ""
+  Liabilities:Kort:BankNorwegian  21329.26 NOK
+  Assets:Overforinger
+
+2025-12-17 * "NORLI AALESUND MOA OEST" ""
+  mcc: "BOOK STORES"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -176.4 NOK
+  Expenses:Fritid:Boker
+
+2025-12-17 * "ARK MOA AALESUND" ""
+  mcc: "BOOK STORES"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -107.94 NOK
+  Expenses:Fritid:Boker
+
+2025-12-17 * "Avarda*Fjellsport AS" ""
+  mcc: "MISC HOME FURNISHING SPECIALTY"
+  sted: "SANDEFJORD"
+  Liabilities:Kort:BankNorwegian  -1047 NOK
+  Expenses:Fritid:Sport-friluft
+
+2025-12-17 * "NORWEGIAN A" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "BARUM"
+  Liabilities:Kort:BankNorwegian  -2650 NOK
+  Expenses:Reise:Fly
+
+2025-12-17 * "227500 OBS MOA" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AESUND"
+  Liabilities:Kort:BankNorwegian  -367.2 NOK
+  Expenses:Mat:Dagligvarer
+
+2025-12-17 * "PANDURO HOBBY A" ""
+  mcc: "ARTIST/CRAFT SHOPS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -369 NOK
+  Expenses:Fritid:Spill-hobby
+
+2025-12-18 * "EUROSPAR BLINDHEIM" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -126.07 NOK
+  Expenses:Mat:Dagligvarer
+
+2025-12-18 * "Spotify P3D8A52C81" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "Stockholm"
+  Liabilities:Kort:BankNorwegian        -219 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2025-12-19 * "ENTUR FRAM APP" ""
+  mcc: "BUS LINES/CHARTER/TOUR"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -24 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2025-12-19 * "Vipps*Bergen Klatresenter" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -220 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2025-12-19 * "ENTUR FRAM APP" ""
+  mcc: "BUS LINES/CHARTER/TOUR"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -24 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2025-12-20 * "Billettservice AS" ""
+  mcc: "THEATRICAL PRODUCERS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -1690 NOK
+  Expenses:Fritid:Opplevelser
+
+2025-12-24 * "MICROSOFTXBOX GAME PASS" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "MSBILL.INFO"
+  Liabilities:Kort:BankNorwegian   -309 NOK
+  Expenses:Abonnement:Programvare
+
+2025-12-27 * "BILTEMA AVD 249 VINSTRA" ""
+  mcc: "AUTOMOTIVE PARTS STORES"
+  sted: "VINSTRA"
+  Liabilities:Kort:BankNorwegian    -10 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+2025-12-27 * "GOOGLE *Google Play Ap" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "g.co/HelpPay#"
+  Liabilities:Kort:BankNorwegian        -149 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2025-12-29 * "SpidsbergseterResort" ""
+  mcc: "RESTAURANTS"
+  sted: "Venabygd"
+  Liabilities:Kort:BankNorwegian  -40 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2025-12-29 * "SpidsbergseterResort" ""
+  mcc: "RESTAURANTS"
+  sted: "Venabygd"
+  Liabilities:Kort:BankNorwegian  -20 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2025-12-29 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "CORK"
+  Liabilities:Kort:BankNorwegian        -6 NOK
+  Expenses:Abonnement:Strommetjenester
+
+
 **** inbox/18861017276238.pdf
 
 2025-12-16 * "KID INTERIOER AVD 23 AALESUND" ""
@@ -295,6 +554,281 @@
   Expenses:Mat:Dagligvarer
 
 2026-01-16 balance Liabilities:Kort:Trumf                          -23131.99 NOK
+
+
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-01.xlsx
+
+2026-01-02 * "AFTENPOSTEN AS" ""
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -928 NOK
+  Expenses:Abonnement:Aviser
+
+2026-01-02 * "REMA 1000 ANDALSNES" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "ANDALSNES"
+  Liabilities:Kort:BankNorwegian  -101.2 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-01-02 * "INTERSPORT" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -265.2 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-01-03 * "BUNNPRIS BJORLI" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "BJORLI"
+  Liabilities:Kort:BankNorwegian  -33.26 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-01-03 * "Bjorlitoppen BMQQJJ5Q" ""
+  mcc: "RESTAURANTS"
+  sted: "Bjorli"
+  Liabilities:Kort:BankNorwegian  -120 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-01-03 * "BJORLI SERVICE AS 2" ""
+  mcc: "RESTAURANTS"
+  sted: "BJORLI"
+  Liabilities:Kort:BankNorwegian  -1400 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-01-04 * "BUNNPRIS BJORLI" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "BJORLI"
+  Liabilities:Kort:BankNorwegian  -187.4 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-01-04 * "Bjorlitoppen BE44WXD5" ""
+  mcc: "RESTAURANTS"
+  sted: "Bjorli"
+  Liabilities:Kort:BankNorwegian  -30 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-01-04 * "Bjorlitoppen BNQQ9DDN" ""
+  mcc: "RESTAURANTS"
+  sted: "Bjorli"
+  Liabilities:Kort:BankNorwegian  -78 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-01-04 * "BUNNPRIS BJORLI" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "BJORLI"
+  Liabilities:Kort:BankNorwegian  -44.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-01-05 * "ZETTLE_*REHA KLINIKKEN" ""
+  mcc: "MED/HEALTH SERVICES - DEF"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -700 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-01-05 * "REMA 1000 BLINDHEIM" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -64.67 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-01-09 * "SAS AIRLINE" ""
+  mcc: "SAS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -1499 NOK
+  Expenses:Reise:Fly
+
+2026-01-09 * "SAS AIRLINE" ""
+  mcc: "SAS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -119 NOK
+  Expenses:Reise:Fly
+
+2026-01-09 * "REMA 1000 SYKKYLVEN" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "SYKKYLVEN"
+  Liabilities:Kort:BankNorwegian  -868.74 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-01-09 * "SAS AIRLINE" ""
+  mcc: "SAS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -1499 NOK
+  Expenses:Reise:Fly
+
+2026-01-09 * "SAS AIRLINE" ""
+  mcc: "SAS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -949 NOK
+  Expenses:Reise:Fly
+
+2026-01-09 * "SAS AIRLINE" ""
+  mcc: "SAS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -79 NOK
+  Expenses:Reise:Fly
+
+2026-01-09 * "SAS AIRLINE" ""
+  mcc: "SAS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -79 NOK
+  Expenses:Reise:Fly
+
+2026-01-10 * "EUROPRIS STRAND" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -1890.25 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-01-10 * "KIWI 912 STRANDA" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -359.41 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-01-10 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -12 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-01-11 * "STRANDA SKISERVICE AS" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -370 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-01-12 * "W*TEKNIKMAGASINET.N" ""
+  mcc: "MISC APPAREL/ACCESS STORES"
+  sted: "SOLLENTUNA"
+  Liabilities:Kort:BankNorwegian  -149 NOK
+  Expenses:Diverse:Elektronikk
+
+2026-01-12 * "Devold Retail AS" ""
+  mcc: "MENS/WOMENS CLOTHING STORES"
+  sted: "Alesund"
+  Liabilities:Kort:BankNorwegian  -224.6 NOK
+  Expenses:Klaer-sko
+
+2026-01-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "OPENAI.COM"
+  Liabilities:Kort:BankNorwegian   -258.27 NOK
+  Expenses:Abonnement:Programvare
+
+2026-01-13 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -258 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-01-13 * "KIWI 456 IT FORNEBU" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -156.6 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-01-13 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -44 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-01-13 * "AES POINT DOM A328" ""
+  mcc: "RESTAURANTS"
+  sted: "VIGRA"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-01-14 * "Scandic St Olavs Plass FO" ""
+  mcc: "SCANDIC HOTELS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -1733 NOK
+  Expenses:Reise:Overnatting
+
+2026-01-14 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -44 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-01-14 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1189.58 NOK
+  Expenses:Reise:Overnatting
+
+2026-01-15 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -44 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-01-15 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -258 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-01-15 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -44 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-01-15 * "JOKER LYSAKER ST." ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -52.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-01-17 * "STRANDAFJELLET RESTAURANT" ""
+  mcc: "RESTAURANTS"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -179 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-01-18 * "SpotifySE" ""
+  mcc: "CABLE/PAY TV SERVICES"
+  sted: "STOCKHOLM"
+  Liabilities:Kort:BankNorwegian        -219 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-01-20 * "Fra 39051782678" ""
+  Liabilities:Kort:BankNorwegian  18633.75 NOK
+  Assets:Overforinger
+
+2026-01-24 * "MICROSOFT*XBOX GAME PASS" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "MSBILL.INFO"
+  Liabilities:Kort:BankNorwegian   -309 NOK
+  Expenses:Abonnement:Programvare
+
+2026-01-26 * "NORWEGIAN AI" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -2614 NOK
+  Expenses:Reise:Fly
+
+2026-01-27 * "GOOGLE *Google Play Ap" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "g.co/HelpPay#"
+  Liabilities:Kort:BankNorwegian        -149 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-01-27 * "EUROSPAR BLINDHEIM" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -59.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-01-29 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -6 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-01-31 * "Rente" ""
+  Liabilities:Kort:BankNorwegian      -56.13 NOK
+  Expenses:Gebyrer:Kredittkortrenter
 
 
 **** inbox/18861017276239.pdf
@@ -609,6 +1143,217 @@
 2026-02-14 balance Liabilities:Kort:Trumf                          -19309.56 NOK
 
 
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-02.xlsx
+
+2026-02-02 * "AES POINT DOM A328" ""
+  mcc: "RESTAURANTS"
+  sted: "VIGRA"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-02-02 * "KIWI 456 IT FORNEBU" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -156.6 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-02-02 * "AFTENPOSTEN AS" ""
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -928 NOK
+  Expenses:Abonnement:Aviser
+
+2026-02-02 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-02-02 * "Scandic Fornebu FO" ""
+  mcc: "SCANDIC HOTELS"
+  sted: "Fornebu"
+  Liabilities:Kort:BankNorwegian  -1475 NOK
+  Expenses:Reise:Overnatting
+
+2026-02-03 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-02-03 * "NOR TRONIC AS" ""
+  mcc: "CATALOG MERCHANT"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -180 NOK
+  Expenses:Diverse:Husholdning
+
+2026-02-03 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-02-03 * "JOKER LYSAKER ST." ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -31.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-02-08 * "BRAUD DIGERNES" ""
+  mcc: "BAKERIES"
+  sted: "SKODJE"
+  Liabilities:Kort:BankNorwegian  -154 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-02-09 * "EUROSPAR MOA" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -64.95 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-02-10 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -12 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-02-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "OPENAI.COM"
+  Liabilities:Kort:BankNorwegian   -243.89 NOK
+  Expenses:Abonnement:Programvare
+
+2026-02-14 * "STRANDAFJELLET RESTAURANT" ""
+  mcc: "RESTAURANTS"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -90 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-02-15 * "Fra 39051782678" ""
+  Liabilities:Kort:BankNorwegian  19764.01 NOK
+  Assets:Overforinger
+
+2026-02-18 * "NORWEGIAN AI" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -390 NOK
+  Expenses:Reise:Fly
+
+2026-02-18 * "Vipps*Liv Inger Ryste" ""
+  mcc: "FINANCIAL INST/MERCHANDISE"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -200 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-02-18 * "Spotify P3F778C416" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "Stockholm"
+  Liabilities:Kort:BankNorwegian        -219 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-02-19 * "FINN Black Diamond ryg" ""
+  mcc: "CAR  TRUCK DEALERS/NEW/USED"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -589 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-02-20 * "Vipps*Spleis" ""
+  mcc: "CHARITABLE/SOC SERVICE ORGS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -502 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-02-22 * "SPOND* MEDLEMSKONTINGE" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -500 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-02-22 * "TUSTEN SKIHEISER AS" ""
+  mcc: "RECREATION SERVICES"
+  sted: "MOLDE"
+  Liabilities:Kort:BankNorwegian  -400 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-02-23 * "DJURNY AS" ""
+  mcc: "BICYCLE SHOPS/SALES/SERVICE"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -5252 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-02-23 * "HOOPIT* NORWAYCUP2026" ""
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "TRONDHEIM"
+  Liabilities:Kort:BankNorwegian  -1000 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-02-24 * "Microsoft*Xbox Game Pass" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "msbill.info"
+  Liabilities:Kort:BankNorwegian   -309 NOK
+  Expenses:Abonnement:Programvare
+
+2026-02-24 * "TV 2 NO O-20316172" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "BERGEN"
+  Liabilities:Kort:BankNorwegian        -399 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-02-25 * "MCDROSEBY" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "MOLDE"
+  Liabilities:Kort:BankNorwegian  -157 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-02-25 * "TUSTEN SKIHEISER AS" ""
+  mcc: "RECREATION SERVICES"
+  sted: "MOLDE"
+  Liabilities:Kort:BankNorwegian  -400 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-02-26 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-02-26 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-02-26 * "AES POINT DOM A328" ""
+  mcc: "RESTAURANTS"
+  sted: "VIGRA"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-02-26 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -2761.66 NOK
+  Expenses:Reise:Overnatting
+
+2026-02-27 * "GOOGLE *Google Play Ap" ""
+  mcc: "COMPUTER PROGRAM/SYS DESIGN"
+  sted: "g.co/HelpPay#"
+  Liabilities:Kort:BankNorwegian        -149 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-02-27 * "9651 SNAROEYVEIEN 36" ""
+  mcc: "RESTAURANTS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -30 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-02-28 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -6 NOK
+  Expenses:Abonnement:Strommetjenester
+
+
 **** inbox/18861017276240.pdf
 
 2026-02-14 * "BUNNPRIS STRAUMGJE" ""
@@ -884,6 +1629,345 @@
   Expenses:Mat:Dagligvarer
 
 2026-03-14 balance Liabilities:Kort:Trumf                          -46554.82 NOK
+
+
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-03.xlsx
+
+; duplicate of /home/claude/ekonomi/inbox/banknorwegian/kontoutskrift-00202623001-2026-02.xlsx:31
+; 2026-02-28 * "FLYTOGET APP VI" ""
+;   mcc: "PASSENGER RAILWAYS"
+;   sted: "OSLO"
+;   Liabilities:Kort:BankNorwegian  -268 NOK
+;   Expenses:Reise:Kollektiv-tog
+
+; duplicate of /home/claude/ekonomi/inbox/banknorwegian/kontoutskrift-00202623001-2026-02.xlsx:30
+; 2026-02-28 * "RUTERAPPEN" ""
+;   mcc: "LOCAL COMMUTER TRANSPORT"
+;   sted: "OSLO"
+;   Liabilities:Kort:BankNorwegian  -46 NOK
+;   Expenses:Reise:Kollektiv-tog
+
+2026-03-02 * "AFTENPOSTEN AS" ""
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -928 NOK
+  Expenses:Abonnement:Aviser
+
+2026-03-02 * "LOOMISP*NORVE'S AUTOMO" ""
+  mcc: "MISC SPECIALTY RETAIL"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -31036.39 NOK
+  Expenses:Bil:Service
+
+2026-03-07 * "KIWI 912 STRANDA" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -21.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-03-07 * "KIWI 894 OERAN" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AANDALSNES"
+  Liabilities:Kort:BankNorwegian  -111.5 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-03-07 * "BJORLI SERVICE AS 2" ""
+  mcc: "RESTAURANTS"
+  sted: "BJORLI"
+  Liabilities:Kort:BankNorwegian  -700 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-08 * "NORWEGIAN AI" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -3356 NOK
+  Expenses:Reise:Fly
+
+2026-03-08 * "Kindle Svcs*BP91D8411" "Kindle Svcs*BP91D8411 (-51.2 USD)"
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "888-802-3080"
+  Liabilities:Kort:BankNorwegian  -506.35 NOK
+  Expenses:Fritid:Boker
+
+2026-03-09 * "Avarda*Fjellsport AS" ""
+  mcc: "MISC HOME FURNISHING SPECIALTY"
+  sted: "SANDEFJORD"
+  Liabilities:Kort:BankNorwegian  -2849 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-03-09 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-03-09 * "Vipps*SULA IDRETTSLAG" ""
+  mcc: "BANDS/ORCHESTRAS/ENTERTAIN"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -860 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-03-09 * "AES POINT DOM A328" ""
+  mcc: "RESTAURANTS"
+  sted: "VIGRA"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-09 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-03-09 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-03-09 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-03-09 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1158.98 NOK
+  Expenses:Reise:Overnatting
+
+2026-03-09 * "KIWI 387 FORNEBUPORTEN" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -34.1 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-03-10 * "NOR TRONIC AS" ""
+  mcc: "CATALOG MERCHANT"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -180 NOK
+  Expenses:Diverse:Husholdning
+
+2026-03-10 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-03-10 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-03-10 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -12 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-03-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "OPENAI.COM"
+  Liabilities:Kort:BankNorwegian   -246.19 NOK
+  Expenses:Abonnement:Programvare
+
+2026-03-13 * "276300 EXTRA SYKKYLVEN" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "SYKKULVEN"
+  Liabilities:Kort:BankNorwegian  -177.05 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-03-14 * "ANTONSPORT.NO" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "ANTONSPORT.NO"
+  Liabilities:Kort:BankNorwegian  -2249 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-03-15 * "Fra 39051782678" ""
+  Liabilities:Kort:BankNorwegian  17347.4 NOK
+  Assets:Overforinger
+
+2026-03-15 * "AIRBNB * HM3X8TBBDZ" ""
+  mcc: "TRAVEL AGENCIES"
+  sted: "478-006-2525"
+  Liabilities:Kort:BankNorwegian  -11423.52 NOK
+  Expenses:Reise:Overnatting
+
+2026-03-17 * "REMA 1000 REKNES" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "MOLDE"
+  Liabilities:Kort:BankNorwegian  -117.75 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-03-18 * "SpotifySE" ""
+  mcc: "CABLE/PAY TV SERVICES"
+  sted: "STOCKHOLM"
+  Liabilities:Kort:BankNorwegian        -219 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-03-18 * "ST1 VEGSUND" ""
+  mcc: "AUTOMATED FUEL DISPENSERS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -1479.2 NOK
+  Expenses:Bil:Drivstoff
+
+2026-03-21 * "AVD 17 - OEYA" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "TRONDHEIM"
+  Liabilities:Kort:BankNorwegian  -102 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-21 * "EUROPRIS TILLER" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "TILLER"
+  Liabilities:Kort:BankNorwegian  -204.92 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-03-21 * "Vipps*Trond Sotnakk" ""
+  mcc: "FINANCIAL INST/MERCHANDISE"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -795 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-03-22 * "VFI*KIOSK STADION 2" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "TRONDHEIM"
+  Liabilities:Kort:BankNorwegian  -37 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-22 * "REMA 1000 NIDARVOLL" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "TRONDHEIM"
+  Liabilities:Kort:BankNorwegian  -113.5 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-03-23 * "KOIWA SUSHI AS" ""
+  mcc: "RESTAURANTS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -1494 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-24 * "CDON" ""
+  mcc: "Marketplaces"
+  sted: "STOCKHOLM"
+  Liabilities:Kort:BankNorwegian  -897 NOK
+  Expenses:Klaer-sko
+
+2026-03-24 * "TV 2 NO O-20316172" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "BERGEN"
+  Liabilities:Kort:BankNorwegian        -399 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-03-24 * "Microsoft*Xbox Game Pass" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "msbill.info"
+  Liabilities:Kort:BankNorwegian   -309 NOK
+  Expenses:Abonnement:Programvare
+
+2026-03-27 * "JERNIA STRANDA" ""
+  mcc: "HARDWARE STORES"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian    -129.9 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+2026-03-27 * "GOOGLE *Google Play Ap" ""
+  mcc: "DIGITAL GOODS – APPLICATIONS (EXCLUDES GAMES)"
+  sted: "g.co/HelpPay#"
+  Liabilities:Kort:BankNorwegian        -149 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-03-27 * "Vipps*Emblem IL fotball -" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -340 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-03-28 * "CHEAP CHARGE" "CHEAP CHARGE (-111.08 SEK)"
+  mcc: "Electric Vehicle Charging"
+  sted: "LODDEKOPINGE"
+  Liabilities:Kort:BankNorwegian  -117.47 NOK
+  Expenses:Bil:Lading
+
+2026-03-28 * "IKEA LEANGEN IF CUSTOMER" ""
+  mcc: "FURNITURE/EQUIP STORES"
+  sted: "TRONDHEIM"
+  Liabilities:Kort:BankNorwegian    -639 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+2026-03-28 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -24 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-03-29 * "Max Burgers 2010049_Kiosk" "Max Burgers 2010049_Kiosk (-35 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Are"
+  Liabilities:Kort:BankNorwegian  -37.02 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-29 * "Max Burgers 2010049_Kiosk" "Max Burgers 2010049_Kiosk (-75 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Are"
+  Liabilities:Kort:BankNorwegian  -79.31 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-29 * "ARE SKIDSPORT A" "ARE SKIDSPORT A (-3020.95 SEK)"
+  mcc: "SPORTING GOODS STORES"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -3194.8 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-03-29 * "KAFFEBAREN" "KAFFEBAREN (-100 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -105.76 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-29 * "ARE SKIDSPORT A" "ARE SKIDSPORT A (-150 SEK)"
+  mcc: "SPORTING GOODS STORES"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -158.63 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-03-30 * "BASECAMP" "BASECAMP (-100 SEK)"
+  mcc: "RESTAURANTS"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -105.76 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-30 * "KORV OCH BREAD RODKULLEN" "KORV OCH BREAD RODKULLEN (-25 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -26.43 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-30 * "BROKEN" "BROKEN (-1073 SEK)"
+  mcc: "RESTAURANTS"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -1134.75 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-30 * "Max Burgers 2010049_Kiosk" "Max Burgers 2010049_Kiosk (-80 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Are"
+  Liabilities:Kort:BankNorwegian  -84.61 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-03-30 * "BAMBUSA AS" ""
+  mcc: "SHOE STORES"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -2156 NOK
+  Expenses:Klaer-sko
+
+2026-03-30 * "KORV OCH BREAD RODKULLEN" "KORV OCH BREAD RODKULLEN (-20 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -21.15 NOK
+  Expenses:Mat:Restaurant-kafe
 
 
 **** inbox/18861017276241.pdf
@@ -1255,6 +2339,295 @@
 2026-04-16 balance Liabilities:Kort:Trumf                          -40426.49 NOK
 
 
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-04.xlsx
+
+2026-03-31 * "NMB*AreBjornen Skidcen" "NMB*AreBjornen Skidcen (-249 SEK)"
+  mcc: "SPORTING GOODS STORES"
+  sted: "Are"
+  Liabilities:Kort:BankNorwegian  -262.6 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-03-31 * "NMB*AreBjornen Skidcen" "NMB*AreBjornen Skidcen (-244.3 SEK)"
+  mcc: "SPORTING GOODS STORES"
+  sted: "Are"
+  Liabilities:Kort:BankNorwegian  -257.64 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-03-31 * "ICA TOGO BJORNEN ARE" "ICA TOGO BJORNEN ARE (-151.21 SEK)"
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -159.46 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-04-01 * "CHEAP CHARGE" "CHEAP CHARGE (-121.82 SEK)"
+  mcc: "Electric Vehicle Charging"
+  sted: "LODDEKOPINGE"
+  Liabilities:Kort:BankNorwegian  -127.57 NOK
+  Expenses:Bil:Lading
+
+2026-04-01 * "ZETTLE_*NJIE FOODS AB" "ZETTLE_*NJIE FOODS AB (-35 SEK)"
+  mcc: "MISC FOOD STORES - DEFAULT"
+  sted: "MOLNDAL"
+  Liabilities:Kort:BankNorwegian  -36.65 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-04-01 * "KAFFEBAREN" "KAFFEBAREN (-125 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -130.9 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-04-02 * "AFTENPOSTEN AS" ""
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -928 NOK
+  Expenses:Abonnement:Aviser
+
+2026-04-03 * "NORWEGIAN AIR SHUTTLE AOC" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "BAERUM"
+  Liabilities:Kort:BankNorwegian  -5299 NOK
+  Expenses:Reise:Fly
+
+2026-04-05 * "STRANDAFJELLET RESTAURANT" ""
+  mcc: "RESTAURANTS"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -142 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-04-05 * "STRANDAFJELLET RESTAURANT" ""
+  mcc: "RESTAURANTS"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -246 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-04-07 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1219.06 NOK
+  Expenses:Reise:Overnatting
+
+2026-04-07 * "SUBWAY LILLE GRENSEN" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -155 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-04-07 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-04-07 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-04-07 * "LOPLABBET AS" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -2230 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-04-07 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-04-07 * "AES POINT DOM A328" ""
+  mcc: "RESTAURANTS"
+  sted: "VIGRA"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-04-07 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-04-08 * "NOR TRONIC AS" ""
+  mcc: "CATALOG MERCHANT"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -180 NOK
+  Expenses:Diverse:Husholdning
+
+2026-04-08 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-04-08 * "HMSHostInt - AOSL" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Gardermoen"
+  Liabilities:Kort:BankNorwegian  -60 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-04-08 * "CLAUDE.AI SUBSCRIPTION" "CLAUDE.AI SUBSCRIPTION (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "DUBLIN"
+  Liabilities:Kort:BankNorwegian   -248.14 NOK
+  Expenses:Abonnement:Programvare
+
+2026-04-10 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -12 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-04-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "OPENAI.COM"
+  Liabilities:Kort:BankNorwegian   -243.46 NOK
+  Expenses:Abonnement:Programvare
+
+2026-04-13 * "REMA 1000 FLISNES" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -1003.8 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-04-14 * "Vipps*Aftenposten Junior" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -10 NOK
+  Expenses:Abonnement:Aviser
+
+2026-04-15 * "NORWEGIAN AIR SHUTTLE AOC" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "BAERUM"
+  Liabilities:Kort:BankNorwegian  -3799 NOK
+  Expenses:Reise:Fly
+
+2026-04-15 * "NORWEGIAN AIR SHUTTLE AOC" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "BAERUM"
+  Liabilities:Kort:BankNorwegian  -3499 NOK
+  Expenses:Reise:Fly
+
+2026-04-15 * "Fra 39051782678" ""
+  Liabilities:Kort:BankNorwegian  71589.34 NOK
+  Assets:Overforinger
+
+2026-04-18 * "SpotifySE" ""
+  mcc: "CABLE/PAY TV SERVICES"
+  sted: "STOCKHOLM"
+  Liabilities:Kort:BankNorwegian        -219 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-04-20 * "ADLIBRIS.COM/NO" ""
+  mcc: "BOOK STORES"
+  sted: "WWW.ADLIBRIS."
+  Liabilities:Kort:BankNorwegian  -609 NOK
+  Expenses:Fritid:Boker
+
+2026-04-21 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-04-21 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-04-21 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1777.96 NOK
+  Expenses:Reise:Overnatting
+
+2026-04-21 * "Vipps*4Service Facility A" ""
+  mcc: "RESTAURANTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -70 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-04-21 * "AES POINT DOM A328" ""
+  mcc: "RESTAURANTS"
+  sted: "VIGRA"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-04-22 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-04-22 * "Vipps*4Service Facility A" ""
+  mcc: "RESTAURANTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -35 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-04-22 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-04-23 * "Vipps*Tor Nedregotten" ""
+  mcc: "FINANCIAL INST/MERCHANDISE"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -100 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-04-24 * "Unisport" ""
+  mcc: "SPORTS/RIDING APPAREL STORES"
+  sted: "Copenhagen"
+  Liabilities:Kort:BankNorwegian  1649 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-04-24 * "TV 2 NO O-20316172" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "BERGEN"
+  Liabilities:Kort:BankNorwegian        -399 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-04-24 * "Microsoft*Xbox Game Pass" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "msbill.info"
+  Liabilities:Kort:BankNorwegian   -209 NOK
+  Expenses:Abonnement:Programvare
+
+2026-04-24 * "EUROSPAR LARSGAARDEN" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -403.95 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-04-26 * "Vipps*Blindheim Fotball" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -145 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-04-26 * "Vipps*Blindheim Fotball" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -40 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-04-29 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "CORK"
+  Liabilities:Kort:BankNorwegian        -24 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-04-29 * "Vipps*Anette Iren Myklebu" ""
+  mcc: "FINANCIAL INST/MERCHANDISE"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -1000 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+
 **** inbox/18861017276242.pdf
 
 2026-04-16 * "EUROSPAR Moa ÅLESUND" ""
@@ -1560,6 +2933,373 @@
   Expenses:Mat:Dagligvarer
 
 2026-05-16 balance Liabilities:Kort:Trumf                          -21680.20 NOK
+
+
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-05.xlsx
+
+2026-04-30 * "KIWI 940 GRANDFJAERA" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "MOLDE"
+  Liabilities:Kort:BankNorwegian  -185.3 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-04-30 * "Vipps*Velledalen IL" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -700 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-05-02 * "Avarda*Bagaren och Kocken" ""
+  mcc: "MISC HOME FURNISHING SPECIALTY"
+  sted: "G teborg"
+  Liabilities:Kort:BankNorwegian    -1501.2 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+2026-05-02 * "Avarda*Fjellsport AS" ""
+  mcc: "MISC HOME FURNISHING SPECIALTY"
+  sted: "SANDEFJORD"
+  Liabilities:Kort:BankNorwegian  -2478 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-05-02 * "AFTENPOSTEN AS" ""
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -928 NOK
+  Expenses:Abonnement:Aviser
+
+2026-05-02 * "Hoopit" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "4746768466"
+  Liabilities:Kort:BankNorwegian  -1754 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-05-05 * "NORWEGIAN A" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "BAERUM"
+  Liabilities:Kort:BankNorwegian  -3904 NOK
+  Expenses:Reise:Fly
+
+2026-05-05 * "Sykkelkomponenter.no" ""
+  mcc: "BICYCLE SHOPS/SALES/SERVICE"
+  sted: "BALDERSHEIM"
+  Liabilities:Kort:BankNorwegian  -2625 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-05-06 * "Vipps*Emblem IL Orienteri" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -280 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-05-06 * "Vipps*Emblem IL Orienteri" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -140 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-05-07 * "PLATOU AS MOA" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -999 NOK
+  Expenses:Diverse:Husholdning
+
+2026-05-08 * "NONNA LINA" ""
+  mcc: "BARS/TAVERNS/LOUNGES/DISCOS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -2145 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-05-08 * "CLAUDE.AI SUBSCRIPTION" "CLAUDE.AI SUBSCRIPTION (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "DUBLIN"
+  Liabilities:Kort:BankNorwegian   -237.41 NOK
+  Expenses:Abonnement:Programvare
+
+2026-05-10 * "Vipps*Emblem IL Orienteri" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -20 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-05-10 * "Vipps*Emblem IL Orienteri" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -20 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-05-10 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -12 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-05-11 * "SP ZEN SYKKEL" ""
+  mcc: "BICYCLE SHOPS/SALES/SERVICE"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -978 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-05-12 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-05-12 * "Vipps*Aftenposten Junior" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -269 NOK
+  Expenses:Abonnement:Aviser
+
+2026-05-12 * "1PASSWORD" "1PASSWORD (-89.85 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "TORONTO"
+  Liabilities:Kort:BankNorwegian   -847.67 NOK
+  Expenses:Abonnement:Programvare
+
+2026-05-12 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-05-12 * "KIWI 387 FORNEBUPORTEN" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -62.47 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-05-12 * "A328 NO AES Point Dom AS" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-05-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "OPENAI.COM"
+  Liabilities:Kort:BankNorwegian   -235.86 NOK
+  Expenses:Abonnement:Programvare
+
+2026-05-13 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1212.52 NOK
+  Expenses:Reise:Overnatting
+
+2026-05-13 * "Vipps*Emblem IL fotball -" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -100 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-05-13 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-05-13 * "NOR TRONIC AS" ""
+  mcc: "CATALOG MERCHANT"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -180 NOK
+  Expenses:Diverse:Husholdning
+
+2026-05-13 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-05-13 * "REMA 1000 FLISNES" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -32.3 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-05-14 * "SP SKILLEBEKK SURDEIG" ""
+  mcc: "SCHOOLS - DEFAULT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -846 NOK
+  Expenses:Fritid:Kurs
+
+2026-05-15 * "Fra 39051782678" ""
+  Liabilities:Kort:BankNorwegian  24780.99 NOK
+  Assets:Overforinger
+
+2026-05-15 * "SKORINGEN MOA, AALESUND" ""
+  mcc: "SHOE STORES"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -999 NOK
+  Expenses:Klaer-sko
+
+2026-05-15 * "Vipps*Daniel Egeland Karl" ""
+  mcc: "WIRE TRANSFER MONEY ORDER"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -28618.35 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-05-15 * "DJURNY AS" ""
+  mcc: "BICYCLE SHOPS/SALES/SERVICE"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -329 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-05-17 * "Vipps*FAU Emblem skule ka" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -110 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-05-17 * "Vipps*FAU Emblem skule ka" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -60 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-05-17 * "Vipps*FAU Emblem skule ka" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -65 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-05-18 * "Spotify P429173841" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "Stockholm"
+  Liabilities:Kort:BankNorwegian        -219 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-05-20 * "SPOND* ANLEGGSAVGIFT 2" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -150 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-05-24 * "Microsoft*Xbox Game Pass" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "msbill.info"
+  Liabilities:Kort:BankNorwegian   -209 NOK
+  Expenses:Abonnement:Programvare
+
+2026-05-24 * "TV 2 NO O-20316172" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "BERGEN"
+  Liabilities:Kort:BankNorwegian        -399 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-05-25 * "Vipps*Vestnes Varfjell Fo" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -110 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-05-25 * "Vipps*Vestnes Varfjell Fo" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-05-27 * "Scandic Fornebu FO" ""
+  mcc: "SCANDIC HOTELS"
+  sted: "Fornebu"
+  Liabilities:Kort:BankNorwegian  -1663 NOK
+  Expenses:Reise:Overnatting
+
+2026-05-27 * "KIWI 456 IT FORNEBU" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -11.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-05-27 * "KIWI 456 IT FORNEBU" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -154.6 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-05-27 * "A328 NO AES Point Dom AS" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-05-27 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-05-27 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-05-28 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-05-28 * "NOR TRONIC AS" ""
+  mcc: "CATALOG MERCHANT"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -180 NOK
+  Expenses:Diverse:Husholdning
+
+2026-05-28 * "Vipps*Vibeke Jannicke Nyg" ""
+  mcc: "FINANCIAL INST/MERCHANDISE"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -170 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-05-28 * "JOKER LYSAKER ST." ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -10 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-05-28 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-05-28 * "SNAROEYVEIEN 36 KAFFEBAR" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -49 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-05-28 * "Hoopit" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "4746768466"
+  Liabilities:Kort:BankNorwegian  -1549 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-05-29 * "Vipps*Emblem Fotball Kios" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -30 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-05-29 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -24 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-05-30 * "Avarda*Fjellsport AS" ""
+  mcc: "MISC HOME FURNISHING SPECIALTY"
+  sted: "SANDEFJORD"
+  Liabilities:Kort:BankNorwegian  2478 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-05-30 * "186 JERNIA" ""
+  mcc: "HARDWARE STORES"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian    -498 NOK
+  Expenses:Bolig:Vedlikehold-innbo
 
 
 **** inbox/18861017276243.pdf
@@ -1894,1819 +3634,358 @@
 2026-06-16 balance Liabilities:Kort:Trumf                          -23396.37 NOK
 
 
-**** inbox/banknorwegiankort.xlsx
-
-2026-01-02 * "REMA 1000 ANDALSNES" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "ANDALSNES"
-  Liabilities:Kort:BankNorwegian  -101.2 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-01-02 * "AFTENPOSTEN AS" ""
-  mcc: "Direct Marketing – Continuity/Subscr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -928 NOK
-  Expenses:Abonnement:Aviser
-
-2026-01-02 * "INTERSPORT" ""
-  mcc: "Sporting Goods Stores"
-  sted: "STRANDA"
-  Liabilities:Kort:BankNorwegian  -265.2 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-01-03 * "BUNNPRIS BJORLI" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "BJORLI"
-  Liabilities:Kort:BankNorwegian  -33.26 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-01-03 * "BJORLI SERVICE AS 2" ""
-  mcc: "Eating places and Restaurants"
-  sted: "BJORLI"
-  Liabilities:Kort:BankNorwegian  -1400 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-01-03 * "Bjorlitoppen BMQQJJ5Q" ""
-  mcc: "Eating places and Restaurants"
-  sted: "Bjorli"
-  Liabilities:Kort:BankNorwegian  -120 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-01-04 * "BUNNPRIS BJORLI" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "BJORLI"
-  Liabilities:Kort:BankNorwegian  -44.9 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-01-04 * "BUNNPRIS BJORLI" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "BJORLI"
-  Liabilities:Kort:BankNorwegian  -187.4 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-01-04 * "Bjorlitoppen BNQQ9DDN" ""
-  mcc: "Eating places and Restaurants"
-  sted: "Bjorli"
-  Liabilities:Kort:BankNorwegian  -78 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-01-04 * "Bjorlitoppen BE44WXD5" ""
-  mcc: "Eating places and Restaurants"
-  sted: "Bjorli"
-  Liabilities:Kort:BankNorwegian  -30 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-01-05 * "ZETTLE_*REHA KLINIKKEN" ""
-  mcc: "Medical Services and Health Practiti"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian  -700 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-01-05 * "REMA 1000 BLINDHEIM" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian  -64.67 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-01-09 * "REMA 1000 SYKKYLVEN" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "SYKKYLVEN"
-  Liabilities:Kort:BankNorwegian  -868.74 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-01-09 * "SAS AIRLINE" ""
-  mcc: "SAS"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -1499 NOK
-  Expenses:Reise:Fly
-
-2026-01-09 * "SAS AIRLINE" ""
-  mcc: "SAS"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -1499 NOK
-  Expenses:Reise:Fly
-
-2026-01-09 * "SAS AIRLINE" ""
-  mcc: "SAS"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -79 NOK
-  Expenses:Reise:Fly
-
-2026-01-09 * "SAS AIRLINE" ""
-  mcc: "SAS"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -79 NOK
-  Expenses:Reise:Fly
-
-2026-01-09 * "SAS AIRLINE" ""
-  mcc: "SAS"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -949 NOK
-  Expenses:Reise:Fly
-
-2026-01-09 * "SAS AIRLINE" ""
-  mcc: "SAS"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -119 NOK
-  Expenses:Reise:Fly
-
-2026-01-10 * "EUROPRIS STRAND" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "STRANDA"
-  Liabilities:Kort:BankNorwegian  -1890.25 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-01-10 * "KIWI 912 STRANDA" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "STRANDA"
-  Liabilities:Kort:BankNorwegian  -359.41 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-01-10 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
-  sted: "80056952"
-  Liabilities:Kort:BankNorwegian        -12 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-01-11 * "STRANDA SKISERVICE AS" ""
-  mcc: "Sporting Goods Stores"
-  sted: "STRANDA"
-  Liabilities:Kort:BankNorwegian  -370 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-01-12 * "W*TEKNIKMAGASINET.N" ""
-  mcc: "Miscellaneous Apparel and Accessory"
-  sted: "SOLLENTUNA"
-  Liabilities:Kort:BankNorwegian  -149 NOK
-  Expenses:Diverse:Elektronikk
-
-2026-01-12 * "Devold Retail AS" ""
-  mcc: "Men’s and Women’s Clothing Stores"
-  sted: "Alesund"
-  Liabilities:Kort:BankNorwegian  -224.6 NOK
-  Expenses:Klaer-sko
-
-2026-01-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
-  mcc: "Computer Software Stores"
-  sted: "OPENAI.COM"
-  Liabilities:Kort:BankNorwegian   -258.27 NOK
-  Expenses:Abonnement:Programvare
-
-2026-01-13 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -258 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-01-13 * "KIWI 456 IT FORNEBU" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -156.6 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-01-13 * "AES POINT DOM A328" ""
-  mcc: "Eating places and Restaurants"
-  sted: "VIGRA"
-  Liabilities:Kort:BankNorwegian  -39 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-01-13 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -44 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-01-14 * "Scandic St Olavs Plass FO" ""
-  mcc: "SCANDIC HOTELS"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -1733 NOK
-  Expenses:Reise:Overnatting
-
-2026-01-14 * "RADISSON BLU OSLO PARK FO" ""
-  mcc: "SAS HOTELS"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -1189.58 NOK
-  Expenses:Reise:Overnatting
-
-2026-01-14 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -44 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-01-15 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -258 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-01-15 * "JOKER LYSAKER ST." ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "LYSAKER"
-  Liabilities:Kort:BankNorwegian  -52.9 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-01-15 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -44 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-01-15 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -44 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-01-17 * "STRANDAFJELLET RESTAURANT" ""
-  mcc: "Eating places and Restaurants"
-  sted: "STRANDA"
-  Liabilities:Kort:BankNorwegian  -179 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-01-18 * "SpotifySE" ""
-  mcc: "Cable and other pay television (prev"
-  sted: "STOCKHOLM"
-  Liabilities:Kort:BankNorwegian        -219 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-01-20 * "Fra 39051782678" ""
-  Liabilities:Kort:BankNorwegian  18633.75 NOK
-  Assets:Overforinger
-
-2026-01-24 * "MICROSOFT*XBOX GAME PASS" ""
-  mcc: "Digital Games Digital Goods – Games"
-  sted: "MSBILL.INFO"
-  Liabilities:Kort:BankNorwegian   -309 NOK
-  Expenses:Abonnement:Programvare
-
-2026-01-26 * "NORWEGIAN AI" ""
-  mcc: "Airlines"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -2614 NOK
-  Expenses:Reise:Fly
-
-2026-01-27 * "GOOGLE *Google Play Ap" ""
-  mcc: "Digital Games Digital Goods – Games"
-  sted: "g.co/HelpPay#"
-  Liabilities:Kort:BankNorwegian        -149 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-01-27 * "EUROSPAR BLINDHEIM" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "AALESUND"
-  Liabilities:Kort:BankNorwegian  -59.9 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-01-29 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
-  sted: "80056952"
-  Liabilities:Kort:BankNorwegian        -6 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-01-31 * "Rente" ""
-  Liabilities:Kort:BankNorwegian      -56.13 NOK
-  Expenses:Gebyrer:Kredittkortrenter
-
-2026-02-02 * "Scandic Fornebu FO" ""
-  mcc: "SCANDIC HOTELS"
-  sted: "Fornebu"
-  Liabilities:Kort:BankNorwegian  -1475 NOK
-  Expenses:Reise:Overnatting
-
-2026-02-02 * "AFTENPOSTEN AS" ""
-  mcc: "Direct Marketing – Continuity/Subscr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -928 NOK
-  Expenses:Abonnement:Aviser
-
-2026-02-02 * "KIWI 456 IT FORNEBU" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -156.6 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-02-02 * "AES POINT DOM A328" ""
-  mcc: "Eating places and Restaurants"
-  sted: "VIGRA"
-  Liabilities:Kort:BankNorwegian  -39 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-02-02 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -43.7 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-02-03 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-02-03 * "NOR TRONIC AS" ""
-  mcc: "Direct Marketing – Catalog Merchant"
-  sted: "STAVANGER"
-  Liabilities:Kort:BankNorwegian  -180 NOK
-  Expenses:Diverse:Husholdning
-
-2026-02-03 * "JOKER LYSAKER ST." ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "LYSAKER"
-  Liabilities:Kort:BankNorwegian  -31.9 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-02-03 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -43.7 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-02-08 * "BRAUD DIGERNES" ""
-  mcc: "Bakeries"
-  sted: "SKODJE"
-  Liabilities:Kort:BankNorwegian  -154 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-02-09 * "EUROSPAR MOA" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "AALESUND"
-  Liabilities:Kort:BankNorwegian  -64.95 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-02-10 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
-  sted: "80056952"
-  Liabilities:Kort:BankNorwegian        -12 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-02-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
-  mcc: "Computer Software Stores"
-  sted: "OPENAI.COM"
-  Liabilities:Kort:BankNorwegian   -243.89 NOK
-  Expenses:Abonnement:Programvare
-
-2026-02-14 * "STRANDAFJELLET RESTAURANT" ""
-  mcc: "Eating places and Restaurants"
-  sted: "STRANDA"
-  Liabilities:Kort:BankNorwegian  -90 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-02-15 * "Fra 39051782678" ""
-  Liabilities:Kort:BankNorwegian  19764.01 NOK
-  Assets:Overforinger
-
-2026-02-18 * "NORWEGIAN AI" ""
-  mcc: "Airlines"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -390 NOK
-  Expenses:Reise:Fly
-
-2026-02-18 * "Spotify P3F778C416" ""
-  mcc: "Digital Media, Books, Movies, Music"
-  sted: "Stockholm"
-  Liabilities:Kort:BankNorwegian        -219 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-02-18 * "Vipps*Liv Inger Ryste" ""
-  mcc: "Financial Institutions – Merchandise"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -200 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-02-19 * "FINN Black Diamond ryg" ""
-  mcc: "Car and Truck Dealers (New and Used)"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -589 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-02-20 * "Vipps*Spleis" ""
-  mcc: "Charitable and Social Service Organi"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -502 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-02-22 * "TUSTEN SKIHEISER AS" ""
-  mcc: "Recreation Services (Not Elsewhere C"
-  sted: "MOLDE"
-  Liabilities:Kort:BankNorwegian  -400 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-02-22 * "SPOND* MEDLEMSKONTINGE" ""
-  mcc: "Commercial Sports, Athletic Fields,"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -500 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-02-23 * "DJURNY AS" ""
-  mcc: "Bicycle Shops – Sales and Service"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian  -5252 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-02-23 * "HOOPIT* NORWAYCUP2026" ""
-  mcc: "Computer Software Stores"
-  sted: "TRONDHEIM"
-  Liabilities:Kort:BankNorwegian  -1000 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-02-24 * "Microsoft*Xbox Game Pass" ""
-  mcc: "Digital Games Digital Goods – Games"
-  sted: "msbill.info"
-  Liabilities:Kort:BankNorwegian   -309 NOK
-  Expenses:Abonnement:Programvare
-
-2026-02-24 * "TV 2 NO O-20316172" ""
-  mcc: "Digital Media, Books, Movies, Music"
-  sted: "BERGEN"
-  Liabilities:Kort:BankNorwegian        -399 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-02-25 * "MCDROSEBY" ""
-  mcc: "Fast Food Restaurants"
-  sted: "MOLDE"
-  Liabilities:Kort:BankNorwegian  -157 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-02-25 * "TUSTEN SKIHEISER AS" ""
-  mcc: "Recreation Services (Not Elsewhere C"
-  sted: "MOLDE"
-  Liabilities:Kort:BankNorwegian  -400 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-02-26 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-02-26 * "RADISSON BLU OSLO PARK FO" ""
-  mcc: "SAS HOTELS"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -2761.66 NOK
-  Expenses:Reise:Overnatting
-
-2026-02-26 * "AES POINT DOM A328" ""
-  mcc: "Eating places and Restaurants"
-  sted: "VIGRA"
-  Liabilities:Kort:BankNorwegian  -39 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-02-26 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -46 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-02-27 * "GOOGLE *Google Play Ap" ""
-  mcc: "Computer Programming, Integrated Sys"
-  sted: "g.co/HelpPay#"
-  Liabilities:Kort:BankNorwegian        -149 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-02-27 * "9651 SNAROEYVEIEN 36" ""
-  mcc: "Eating places and Restaurants"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -30 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-02-28 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-02-28 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -46 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-02-28 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
-  sted: "80056952"
-  Liabilities:Kort:BankNorwegian        -6 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-03-02 * "LOOMISP*NORVE'S AUTOMO" ""
-  mcc: "Miscellaneous and Specialty Retail S"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian  -31036.39 NOK
-  Expenses:Bil:Service
-
-2026-03-02 * "AFTENPOSTEN AS" ""
-  mcc: "Direct Marketing – Continuity/Subscr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -928 NOK
-  Expenses:Abonnement:Aviser
-
-2026-03-07 * "KIWI 912 STRANDA" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "STRANDA"
-  Liabilities:Kort:BankNorwegian  -21.9 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-03-07 * "KIWI 894 OERAN" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "AANDALSNES"
-  Liabilities:Kort:BankNorwegian  -111.5 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-03-07 * "BJORLI SERVICE AS 2" ""
-  mcc: "Eating places and Restaurants"
-  sted: "BJORLI"
-  Liabilities:Kort:BankNorwegian  -700 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-08 * "NORWEGIAN AI" ""
-  mcc: "Airlines"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -3356 NOK
-  Expenses:Reise:Fly
-
-2026-03-08 * "Kindle Svcs*BP91D8411" "Kindle Svcs*BP91D8411 (-51.2 USD)"
-  mcc: "Large Digital Goods Merchant"
-  sted: "888-802-3080"
-  Liabilities:Kort:BankNorwegian  -506.35 NOK
-  Expenses:Fritid:Boker
-
-2026-03-09 * "Avarda*Fjellsport AS" ""
-  mcc: "Miscellaneous Home Furnishing Specia"
-  sted: "SANDEFJORD"
-  Liabilities:Kort:BankNorwegian  -2849 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-03-09 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-03-09 * "KIWI 387 FORNEBUPORTEN" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "LYSAKER"
-  Liabilities:Kort:BankNorwegian  -34.1 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-03-09 * "RADISSON BLU OSLO PARK FO" ""
-  mcc: "SAS HOTELS"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -1158.98 NOK
-  Expenses:Reise:Overnatting
-
-2026-03-09 * "AES POINT DOM A328" ""
-  mcc: "Eating places and Restaurants"
-  sted: "VIGRA"
-  Liabilities:Kort:BankNorwegian  -39 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-09 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -43.7 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-03-09 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -46 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-03-09 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -46 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-03-09 * "Vipps*SULA IDRETTSLAG" ""
-  mcc: "Bands, Orchestras, and Miscellaneous"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -860 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-03-10 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-03-10 * "NOR TRONIC AS" ""
-  mcc: "Direct Marketing – Catalog Merchant"
-  sted: "STAVANGER"
-  Liabilities:Kort:BankNorwegian  -180 NOK
-  Expenses:Diverse:Husholdning
-
-2026-03-10 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -43.7 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-03-10 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
-  sted: "80056952"
-  Liabilities:Kort:BankNorwegian        -12 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-03-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
-  mcc: "Computer Software Stores"
-  sted: "OPENAI.COM"
-  Liabilities:Kort:BankNorwegian   -246.19 NOK
-  Expenses:Abonnement:Programvare
-
-2026-03-13 * "276300 EXTRA SYKKYLVEN" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "SYKKULVEN"
-  Liabilities:Kort:BankNorwegian  -177.05 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-03-14 * "ANTONSPORT.NO" ""
-  mcc: "Sporting Goods Stores"
-  sted: "ANTONSPORT.NO"
-  Liabilities:Kort:BankNorwegian  -2249 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-03-15 * "AIRBNB * HM3X8TBBDZ" ""
-  mcc: "Travel Agencies and Tour Operations"
-  sted: "478-006-2525"
-  Liabilities:Kort:BankNorwegian  -11423.52 NOK
-  Expenses:Reise:Overnatting
-
-2026-03-15 * "Fra 39051782678" ""
-  Liabilities:Kort:BankNorwegian  17347.4 NOK
-  Assets:Overforinger
-
-2026-03-17 * "REMA 1000 REKNES" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "MOLDE"
-  Liabilities:Kort:BankNorwegian  -117.75 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-03-18 * "SpotifySE" ""
-  mcc: "Cable and other pay television (prev"
-  sted: "STOCKHOLM"
-  Liabilities:Kort:BankNorwegian        -219 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-03-18 * "ST1 VEGSUND" ""
-  mcc: "Automated Fuel Dispensers"
-  sted: "AALESUND"
-  Liabilities:Kort:BankNorwegian  -1479.2 NOK
-  Expenses:Bil:Drivstoff
-
-2026-03-21 * "EUROPRIS TILLER" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "TILLER"
-  Liabilities:Kort:BankNorwegian  -204.92 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-03-21 * "AVD 17 - OEYA" ""
-  mcc: "Fast Food Restaurants"
-  sted: "TRONDHEIM"
-  Liabilities:Kort:BankNorwegian  -102 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-21 * "Vipps*Trond Sotnakk" ""
-  mcc: "Financial Institutions – Merchandise"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -795 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-03-22 * "VFI*KIOSK STADION 2" ""
-  mcc: "Fast Food Restaurants"
-  sted: "TRONDHEIM"
-  Liabilities:Kort:BankNorwegian  -37 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-22 * "REMA 1000 NIDARVOLL" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "TRONDHEIM"
-  Liabilities:Kort:BankNorwegian  -113.5 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-03-23 * "KOIWA SUSHI AS" ""
-  mcc: "Eating places and Restaurants"
-  sted: "AALESUND"
-  Liabilities:Kort:BankNorwegian  -1494 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-24 * "CDON" ""
-  sted: "STOCKHOLM"
-  Liabilities:Kort:BankNorwegian  -897 NOK
-  Expenses:Klaer-sko
-
-2026-03-24 * "TV 2 NO O-20316172" ""
-  mcc: "Digital Media, Books, Movies, Music"
-  sted: "BERGEN"
-  Liabilities:Kort:BankNorwegian        -399 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-03-24 * "Microsoft*Xbox Game Pass" ""
-  mcc: "Digital Games Digital Goods – Games"
-  sted: "msbill.info"
-  Liabilities:Kort:BankNorwegian   -309 NOK
-  Expenses:Abonnement:Programvare
-
-2026-03-27 * "GOOGLE *Google Play Ap" ""
-  mcc: "Digital Applications Digital Goods –"
-  sted: "g.co/HelpPay#"
-  Liabilities:Kort:BankNorwegian        -149 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-03-27 * "JERNIA STRANDA" ""
-  mcc: "Hardware Stores"
-  sted: "STRANDA"
-  Liabilities:Kort:BankNorwegian    -129.9 NOK
-  Expenses:Bolig:Vedlikehold-innbo
-
-2026-03-27 * "Vipps*Emblem IL fotball -" ""
-  mcc: "Commercial Sports, Athletic Fields,"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -340 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-03-28 * "CHEAP CHARGE" "CHEAP CHARGE (-111.08 SEK)"
-  sted: "LODDEKOPINGE"
-  Liabilities:Kort:BankNorwegian  -117.47 NOK
-  Expenses:Bil:Lading
-
-2026-03-28 * "IKEA LEANGEN IF CUSTOMER" ""
-  mcc: "Furniture, Home Furnishings, and Equ"
-  sted: "TRONDHEIM"
-  Liabilities:Kort:BankNorwegian    -639 NOK
-  Expenses:Bolig:Vedlikehold-innbo
-
-2026-03-28 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
-  sted: "80056952"
-  Liabilities:Kort:BankNorwegian        -24 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-03-29 * "ARE SKIDSPORT A" "ARE SKIDSPORT A (-3020.95 SEK)"
-  mcc: "Sporting Goods Stores"
-  sted: "ARE"
-  Liabilities:Kort:BankNorwegian  -3194.8 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-03-29 * "ARE SKIDSPORT A" "ARE SKIDSPORT A (-150 SEK)"
-  mcc: "Sporting Goods Stores"
-  sted: "ARE"
-  Liabilities:Kort:BankNorwegian  -158.63 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-03-29 * "KAFFEBAREN" "KAFFEBAREN (-100 SEK)"
-  mcc: "Fast Food Restaurants"
-  sted: "ARE"
-  Liabilities:Kort:BankNorwegian  -105.76 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-29 * "Max Burgers 2010049_Kiosk" "Max Burgers 2010049_Kiosk (-35 SEK)"
-  mcc: "Fast Food Restaurants"
-  sted: "Are"
-  Liabilities:Kort:BankNorwegian  -37.02 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-29 * "Max Burgers 2010049_Kiosk" "Max Burgers 2010049_Kiosk (-75 SEK)"
-  mcc: "Fast Food Restaurants"
-  sted: "Are"
-  Liabilities:Kort:BankNorwegian  -79.31 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-30 * "BROKEN" "BROKEN (-1073 SEK)"
-  mcc: "Eating places and Restaurants"
-  sted: "ARE"
-  Liabilities:Kort:BankNorwegian  -1134.75 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-30 * "BASECAMP" "BASECAMP (-100 SEK)"
-  mcc: "Eating places and Restaurants"
-  sted: "ARE"
-  Liabilities:Kort:BankNorwegian  -105.76 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-30 * "KORV OCH BREAD RODKULLEN" "KORV OCH BREAD RODKULLEN (-20 SEK)"
-  mcc: "Fast Food Restaurants"
-  sted: "ARE"
-  Liabilities:Kort:BankNorwegian  -21.15 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-30 * "KORV OCH BREAD RODKULLEN" "KORV OCH BREAD RODKULLEN (-25 SEK)"
-  mcc: "Fast Food Restaurants"
-  sted: "ARE"
-  Liabilities:Kort:BankNorwegian  -26.43 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-30 * "Max Burgers 2010049_Kiosk" "Max Burgers 2010049_Kiosk (-80 SEK)"
-  mcc: "Fast Food Restaurants"
-  sted: "Are"
-  Liabilities:Kort:BankNorwegian  -84.61 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-03-30 * "BAMBUSA AS" ""
-  mcc: "Shoe Stores"
-  sted: "STAVANGER"
-  Liabilities:Kort:BankNorwegian  -2156 NOK
-  Expenses:Klaer-sko
-
-2026-03-31 * "ICA TOGO BJORNEN ARE" "ICA TOGO BJORNEN ARE (-151.21 SEK)"
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "ARE"
-  Liabilities:Kort:BankNorwegian  -159.46 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-03-31 * "NMB*AreBjornen Skidcen" "NMB*AreBjornen Skidcen (-244.3 SEK)"
-  mcc: "Sporting Goods Stores"
-  sted: "Are"
-  Liabilities:Kort:BankNorwegian  -257.64 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-03-31 * "NMB*AreBjornen Skidcen" "NMB*AreBjornen Skidcen (-249 SEK)"
-  mcc: "Sporting Goods Stores"
-  sted: "Are"
-  Liabilities:Kort:BankNorwegian  -262.6 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-04-01 * "ZETTLE_*NJIE FOODS AB" "ZETTLE_*NJIE FOODS AB (-35 SEK)"
-  mcc: "Misc. Food Stores – Convenience Stor"
-  sted: "MOLNDAL"
-  Liabilities:Kort:BankNorwegian  -36.65 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-04-01 * "KAFFEBAREN" "KAFFEBAREN (-125 SEK)"
-  mcc: "Fast Food Restaurants"
-  sted: "ARE"
-  Liabilities:Kort:BankNorwegian  -130.9 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-04-01 * "CHEAP CHARGE" "CHEAP CHARGE (-121.82 SEK)"
-  sted: "LODDEKOPINGE"
-  Liabilities:Kort:BankNorwegian  -127.57 NOK
-  Expenses:Bil:Lading
-
-2026-04-02 * "AFTENPOSTEN AS" ""
-  mcc: "Direct Marketing – Continuity/Subscr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -928 NOK
-  Expenses:Abonnement:Aviser
-
-2026-04-03 * "NORWEGIAN AIR SHUTTLE AOC" ""
-  mcc: "Airlines"
-  sted: "BAERUM"
-  Liabilities:Kort:BankNorwegian  -5299 NOK
-  Expenses:Reise:Fly
-
-2026-04-05 * "STRANDAFJELLET RESTAURANT" ""
-  mcc: "Eating places and Restaurants"
-  sted: "STRANDA"
-  Liabilities:Kort:BankNorwegian  -142 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-04-05 * "STRANDAFJELLET RESTAURANT" ""
-  mcc: "Eating places and Restaurants"
-  sted: "STRANDA"
-  Liabilities:Kort:BankNorwegian  -246 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-04-07 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-04-07 * "SUBWAY LILLE GRENSEN" ""
-  mcc: "Fast Food Restaurants"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -155 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-04-07 * "LOPLABBET AS" ""
-  mcc: "Sporting Goods Stores"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -2230 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-04-07 * "RADISSON BLU OSLO PARK FO" ""
-  mcc: "SAS HOTELS"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -1219.06 NOK
-  Expenses:Reise:Overnatting
-
-2026-04-07 * "AES POINT DOM A328" ""
-  mcc: "Eating places and Restaurants"
-  sted: "VIGRA"
-  Liabilities:Kort:BankNorwegian  -39 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-04-07 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -43.7 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-04-07 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -43.7 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-04-07 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -43.7 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-04-08 * "CLAUDE.AI SUBSCRIPTION" "CLAUDE.AI SUBSCRIPTION (-25 USD)"
-  mcc: "Computer Software Stores"
-  sted: "DUBLIN"
-  Liabilities:Kort:BankNorwegian   -248.14 NOK
-  Expenses:Abonnement:Programvare
-
-2026-04-08 * "NOR TRONIC AS" ""
-  mcc: "Direct Marketing – Catalog Merchant"
-  sted: "STAVANGER"
-  Liabilities:Kort:BankNorwegian  -180 NOK
-  Expenses:Diverse:Husholdning
-
-2026-04-08 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -43.7 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-04-08 * "HMSHostInt - AOSL" ""
-  mcc: "Fast Food Restaurants"
-  sted: "Gardermoen"
-  Liabilities:Kort:BankNorwegian  -60 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-04-10 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
-  sted: "80056952"
-  Liabilities:Kort:BankNorwegian        -12 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-04-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
-  mcc: "Computer Software Stores"
-  sted: "OPENAI.COM"
-  Liabilities:Kort:BankNorwegian   -243.46 NOK
-  Expenses:Abonnement:Programvare
-
-2026-04-13 * "REMA 1000 FLISNES" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian  -1003.8 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-04-14 * "Vipps*Aftenposten Junior" ""
-  mcc: "Digital Media, Books, Movies, Music"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -10 NOK
-  Expenses:Abonnement:Aviser
-
-2026-04-15 * "NORWEGIAN AIR SHUTTLE AOC" ""
-  mcc: "Airlines"
-  sted: "BAERUM"
-  Liabilities:Kort:BankNorwegian  -3499 NOK
-  Expenses:Reise:Fly
-
-2026-04-15 * "NORWEGIAN AIR SHUTTLE AOC" ""
-  mcc: "Airlines"
-  sted: "BAERUM"
-  Liabilities:Kort:BankNorwegian  -3799 NOK
-  Expenses:Reise:Fly
-
-2026-04-15 * "Fra 39051782678" ""
-  Liabilities:Kort:BankNorwegian  71589.34 NOK
-  Assets:Overforinger
-
-2026-04-18 * "SpotifySE" ""
-  mcc: "Cable and other pay television (prev"
-  sted: "STOCKHOLM"
-  Liabilities:Kort:BankNorwegian        -219 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-04-20 * "ADLIBRIS.COM/NO" ""
-  mcc: "Book Stores"
-  sted: "WWW.ADLIBRIS."
-  Liabilities:Kort:BankNorwegian  -609 NOK
-  Expenses:Fritid:Boker
-
-2026-04-21 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-04-21 * "RADISSON BLU OSLO PARK FO" ""
-  mcc: "SAS HOTELS"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -1777.96 NOK
-  Expenses:Reise:Overnatting
-
-2026-04-21 * "AES POINT DOM A328" ""
-  mcc: "Eating places and Restaurants"
-  sted: "VIGRA"
-  Liabilities:Kort:BankNorwegian  -39 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-04-21 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -46 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-04-21 * "Vipps*4Service Facility A" ""
-  mcc: "Eating places and Restaurants"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -70 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-04-22 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-04-22 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -46 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-04-22 * "Vipps*4Service Facility A" ""
-  mcc: "Eating places and Restaurants"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -35 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-04-23 * "Vipps*Tor Nedregotten" ""
-  mcc: "Financial Institutions – Merchandise"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -100 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-04-24 * "Unisport" ""
-  mcc: "Sports Apparel, Riding Apparel Store"
-  sted: "Copenhagen"
-  Liabilities:Kort:BankNorwegian  1649 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-04-24 * "Microsoft*Xbox Game Pass" ""
-  mcc: "Digital Games Digital Goods – Games"
-  sted: "msbill.info"
-  Liabilities:Kort:BankNorwegian   -209 NOK
-  Expenses:Abonnement:Programvare
-
-2026-04-24 * "EUROSPAR LARSGAARDEN" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "AALESUND"
-  Liabilities:Kort:BankNorwegian  -403.95 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-04-24 * "TV 2 NO O-20316172" ""
-  mcc: "Digital Media, Books, Movies, Music"
-  sted: "BERGEN"
-  Liabilities:Kort:BankNorwegian        -399 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-04-26 * "Vipps*Blindheim Fotball" ""
-  mcc: "Commercial Sports, Athletic Fields,"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -145 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-04-26 * "Vipps*Blindheim Fotball" ""
-  mcc: "Commercial Sports, Athletic Fields,"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -40 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-04-29 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
-  sted: "CORK"
-  Liabilities:Kort:BankNorwegian        -24 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-04-29 * "Vipps*Anette Iren Myklebu" ""
-  mcc: "Financial Institutions – Merchandise"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -1000 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-04-30 * "KIWI 940 GRANDFJAERA" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "MOLDE"
-  Liabilities:Kort:BankNorwegian  -185.3 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-04-30 * "Vipps*Velledalen IL" ""
-  mcc: "Commercial Sports, Athletic Fields,"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -700 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-05-02 * "Avarda*Bagaren och Kocken" ""
-  mcc: "Miscellaneous Home Furnishing Specia"
-  sted: "G teborg"
-  Liabilities:Kort:BankNorwegian    -1501.2 NOK
-  Expenses:Bolig:Vedlikehold-innbo
-
-2026-05-02 * "Avarda*Fjellsport AS" ""
-  mcc: "Miscellaneous Home Furnishing Specia"
-  sted: "SANDEFJORD"
-  Liabilities:Kort:BankNorwegian  -2478 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-05-02 * "Hoopit" ""
-  mcc: "Membership Organizations ( Not Elsew"
-  sted: "4746768466"
-  Liabilities:Kort:BankNorwegian  -1754 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-05-02 * "AFTENPOSTEN AS" ""
-  mcc: "Direct Marketing – Continuity/Subscr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -928 NOK
-  Expenses:Abonnement:Aviser
-
-2026-05-05 * "NORWEGIAN A" ""
-  mcc: "Airlines"
-  sted: "BAERUM"
-  Liabilities:Kort:BankNorwegian  -3904 NOK
-  Expenses:Reise:Fly
-
-2026-05-05 * "Sykkelkomponenter.no" ""
-  mcc: "Bicycle Shops – Sales and Service"
-  sted: "BALDERSHEIM"
-  Liabilities:Kort:BankNorwegian  -2625 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-05-06 * "Vipps*Emblem IL Orienteri" ""
-  mcc: "Commercial Sports, Athletic Fields,"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -280 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-05-06 * "Vipps*Emblem IL Orienteri" ""
-  mcc: "Commercial Sports, Athletic Fields,"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -140 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-05-07 * "PLATOU AS MOA" ""
-  mcc: "Sporting Goods Stores"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian  -999 NOK
-  Expenses:Diverse:Husholdning
-
-2026-05-08 * "NONNA LINA" ""
-  mcc: "Drinking Places (Alcoholic Beverages"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian  -2145 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-05-08 * "CLAUDE.AI SUBSCRIPTION" "CLAUDE.AI SUBSCRIPTION (-25 USD)"
-  mcc: "Computer Software Stores"
-  sted: "DUBLIN"
-  Liabilities:Kort:BankNorwegian   -237.41 NOK
-  Expenses:Abonnement:Programvare
-
-2026-05-10 * "Vipps*Emblem IL Orienteri" ""
-  mcc: "Commercial Sports, Athletic Fields,"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -20 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-05-10 * "Vipps*Emblem IL Orienteri" ""
-  mcc: "Commercial Sports, Athletic Fields,"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -20 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-05-10 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
-  sted: "80056952"
-  Liabilities:Kort:BankNorwegian        -12 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-05-11 * "SP ZEN SYKKEL" ""
-  mcc: "Bicycle Shops – Sales and Service"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -978 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-05-12 * "1PASSWORD" "1PASSWORD (-89.85 USD)"
-  mcc: "Computer Software Stores"
-  sted: "TORONTO"
-  Liabilities:Kort:BankNorwegian   -847.67 NOK
-  Expenses:Abonnement:Programvare
-
-2026-05-12 * "A328 NO AES Point Dom AS" ""
-  mcc: "Fast Food Restaurants"
-  sted: "Giske"
-  Liabilities:Kort:BankNorwegian  -39 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-05-12 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-05-12 * "KIWI 387 FORNEBUPORTEN" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "LYSAKER"
-  Liabilities:Kort:BankNorwegian  -62.47 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-05-12 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -46 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-05-12 * "Vipps*Aftenposten Junior" ""
-  mcc: "Digital Media, Books, Movies, Music"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -269 NOK
-  Expenses:Abonnement:Aviser
-
-2026-05-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
-  mcc: "Computer Software Stores"
-  sted: "OPENAI.COM"
-  Liabilities:Kort:BankNorwegian   -235.86 NOK
-  Expenses:Abonnement:Programvare
-
-2026-05-13 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-05-13 * "REMA 1000 FLISNES" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian  -32.3 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-05-13 * "NOR TRONIC AS" ""
-  mcc: "Direct Marketing – Catalog Merchant"
-  sted: "STAVANGER"
-  Liabilities:Kort:BankNorwegian  -180 NOK
-  Expenses:Diverse:Husholdning
-
-2026-05-13 * "RADISSON BLU OSLO PARK FO" ""
-  mcc: "SAS HOTELS"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -1212.52 NOK
-  Expenses:Reise:Overnatting
-
-2026-05-13 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -46 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-05-13 * "Vipps*Emblem IL fotball -" ""
-  mcc: "Commercial Sports, Athletic Fields,"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -100 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-05-14 * "SP SKILLEBEKK SURDEIG" ""
-  mcc: "Schools and Educational Services ( N"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -846 NOK
-  Expenses:Fritid:Kurs
-
-2026-05-15 * "Fra 39051782678" ""
-  Liabilities:Kort:BankNorwegian  24780.99 NOK
-  Assets:Overforinger
-
-2026-05-15 * "DJURNY AS" ""
-  mcc: "Bicycle Shops – Sales and Service"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian  -329 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-05-15 * "SKORINGEN MOA, AALESUND" ""
-  mcc: "Shoe Stores"
-  sted: "AALESUND"
-  Liabilities:Kort:BankNorwegian  -999 NOK
-  Expenses:Klaer-sko
-
-2026-05-15 * "Vipps*Daniel Egeland Karl" ""
-  mcc: "Money Orders – Wire Transfer"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -28618.35 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-05-17 * "Vipps*FAU Emblem skule ka" ""
-  mcc: "Membership Organizations ( Not Elsew"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -110 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-05-17 * "Vipps*FAU Emblem skule ka" ""
-  mcc: "Membership Organizations ( Not Elsew"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -65 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-05-17 * "Vipps*FAU Emblem skule ka" ""
-  mcc: "Membership Organizations ( Not Elsew"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -60 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-05-18 * "Spotify P429173841" ""
-  mcc: "Digital Media, Books, Movies, Music"
-  sted: "Stockholm"
-  Liabilities:Kort:BankNorwegian        -219 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-05-20 * "SPOND* ANLEGGSAVGIFT 2" ""
-  mcc: "Commercial Sports, Athletic Fields,"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -150 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-05-24 * "Microsoft*Xbox Game Pass" ""
-  mcc: "Digital Games Digital Goods – Games"
-  sted: "msbill.info"
-  Liabilities:Kort:BankNorwegian   -209 NOK
-  Expenses:Abonnement:Programvare
-
-2026-05-24 * "TV 2 NO O-20316172" ""
-  mcc: "Digital Media, Books, Movies, Music"
-  sted: "BERGEN"
-  Liabilities:Kort:BankNorwegian        -399 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-05-25 * "Vipps*Vestnes Varfjell Fo" ""
-  mcc: "Membership Organizations ( Not Elsew"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -50 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-05-25 * "Vipps*Vestnes Varfjell Fo" ""
-  mcc: "Membership Organizations ( Not Elsew"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -110 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-05-27 * "Scandic Fornebu FO" ""
-  mcc: "SCANDIC HOTELS"
-  sted: "Fornebu"
-  Liabilities:Kort:BankNorwegian  -1663 NOK
-  Expenses:Reise:Overnatting
-
-2026-05-27 * "A328 NO AES Point Dom AS" ""
-  mcc: "Fast Food Restaurants"
-  sted: "Giske"
-  Liabilities:Kort:BankNorwegian  -39 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-05-27 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-05-27 * "KIWI 456 IT FORNEBU" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -154.6 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-05-27 * "KIWI 456 IT FORNEBU" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -11.9 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-05-27 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -46 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-05-28 * "Hoopit" ""
-  mcc: "Membership Organizations ( Not Elsew"
-  sted: "4746768466"
-  Liabilities:Kort:BankNorwegian  -1549 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-05-28 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-05-28 * "NOR TRONIC AS" ""
-  mcc: "Direct Marketing – Catalog Merchant"
-  sted: "STAVANGER"
-  Liabilities:Kort:BankNorwegian  -180 NOK
-  Expenses:Diverse:Husholdning
-
-2026-05-28 * "JOKER LYSAKER ST." ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "LYSAKER"
-  Liabilities:Kort:BankNorwegian  -10 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-05-28 * "SNAROEYVEIEN 36 KAFFEBAR" ""
-  mcc: "Fast Food Restaurants"
-  sted: "FORNEBU"
-  Liabilities:Kort:BankNorwegian  -49 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-05-28 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -46 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-05-28 * "Vipps*Vibeke Jannicke Nyg" ""
-  mcc: "Financial Institutions – Merchandise"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -170 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-05-29 * "Vipps*Emblem Fotball Kios" ""
-  mcc: "Membership Clubs (Sports, Recreation"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -30 NOK
-  Expenses:Barn:Aktiviteter
-
-2026-05-29 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
-  sted: "80056952"
-  Liabilities:Kort:BankNorwegian        -24 NOK
-  Expenses:Abonnement:Strommetjenester
-
-2026-05-30 * "Avarda*Fjellsport AS" ""
-  mcc: "Miscellaneous Home Furnishing Specia"
-  sted: "SANDEFJORD"
-  Liabilities:Kort:BankNorwegian  2478 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-05-30 * "186 JERNIA" ""
-  mcc: "Hardware Stores"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian    -498 NOK
-  Expenses:Bolig:Vedlikehold-innbo
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-06.xlsx
 
 2026-05-31 * "ENTUR FRAM APP" ""
-  mcc: "Bus Lines, Including Charters, Tour"
+  mcc: "BUS LINES/CHARTER/TOUR"
   sted: "OSLO"
   Liabilities:Kort:BankNorwegian  -173 NOK
   Expenses:Reise:Kollektiv-tog
 
-2026-06-01 * "SVEA*BIKESHOP.NO" ""
-  mcc: "Sporting Goods Stores"
-  sted: "SKOPPUM"
-  Liabilities:Kort:BankNorwegian  -4501.9 NOK
-  Expenses:Fritid:Sport-friluft
-
 2026-06-01 * "Vipps*Klassetur 2012 kull" ""
-  mcc: "Elementary and Secondary Schools"
+  mcc: "ELEMENTARY/SECONDARY SCHOOLS"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -100 NOK
   Expenses:Diverse:Vipps-ukjent
 
+2026-06-01 * "SVEA*BIKESHOP.NO" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "SKOPPUM"
+  Liabilities:Kort:BankNorwegian  -4501.9 NOK
+  Expenses:Fritid:Sport-friluft
+
 2026-06-02 * "AFTENPOSTEN AS" ""
-  mcc: "Direct Marketing – Continuity/Subscr"
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
   sted: "OSLO"
   Liabilities:Kort:BankNorwegian  -928 NOK
   Expenses:Abonnement:Aviser
 
-2026-06-04 * "COOP MEGA LOM" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "LOM"
-  Liabilities:Kort:BankNorwegian  -244.4 NOK
-  Expenses:Mat:Dagligvarer
-
 2026-06-04 * "GALDHOEPIGGEN SOMMERSKISE" ""
-  mcc: "Recreation Services (Not Elsewhere C"
+  mcc: "RECREATION SERVICES"
   sted: "LOM"
   Liabilities:Kort:BankNorwegian  -1200 NOK
   Expenses:Fritid:Sport-friluft
 
+2026-06-04 * "COOP MEGA LOM" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LOM"
+  Liabilities:Kort:BankNorwegian  -244.4 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-06-05 * "GALDHOEPIGGEN SOMMERSKISE" ""
+  mcc: "RECREATION SERVICES"
+  sted: "BOEVERDALEN"
+  Liabilities:Kort:BankNorwegian  -40 NOK
+  Expenses:Fritid:Sport-friluft
+
 2026-06-05 * "COOP MEGA LOM" ""
-  mcc: "Grocery Stores, Supermarkets"
+  mcc: "GROCERY STORES/SUPERMARKETS"
   sted: "LOM"
   Liabilities:Kort:BankNorwegian  -265.8 NOK
   Expenses:Mat:Dagligvarer
 
-2026-06-05 * "GALDHOEPIGGEN SOMMERSKISE" ""
-  mcc: "Recreation Services (Not Elsewhere C"
-  sted: "LOM"
-  Liabilities:Kort:BankNorwegian  -1000 NOK
-  Expenses:Fritid:Sport-friluft
-
 2026-06-05 * "GALDHOEPIGGVEGEN" ""
-  mcc: "Automobile Parking Lots and Garages"
+  mcc: "PARKING LOTS  GARAGES"
   sted: "BOEVERDALEN"
   Liabilities:Kort:BankNorwegian    -150 NOK
   Expenses:Bil:Bom-ferje-parkering
 
 2026-06-05 * "GALDHOEPIGGEN SOMMERSKISE" ""
-  mcc: "Recreation Services (Not Elsewhere C"
-  sted: "BOEVERDALEN"
-  Liabilities:Kort:BankNorwegian  -40 NOK
+  mcc: "RECREATION SERVICES"
+  sted: "LOM"
+  Liabilities:Kort:BankNorwegian  -1000 NOK
   Expenses:Fritid:Sport-friluft
 
 2026-06-05 * "ENTUR FRAM APP" ""
-  mcc: "Bus Lines, Including Charters, Tour"
+  mcc: "BUS LINES/CHARTER/TOUR"
   sted: "OSLO"
   Liabilities:Kort:BankNorwegian  -70 NOK
   Expenses:Reise:Kollektiv-tog
 
-2026-06-06 * "COOP MEGA LOM" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "LOM"
-  Liabilities:Kort:BankNorwegian  -132.6 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-06-06 * "COOP MEGA LOM" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "LOM"
-  Liabilities:Kort:BankNorwegian  -44.9 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-06-06 * "MILANO LOM AS" ""
-  mcc: "Eating places and Restaurants"
-  sted: "LOM"
-  Liabilities:Kort:BankNorwegian  -289 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-06-06 * "GALDHOEPIGGEN SOMMERSKISE" ""
-  mcc: "Recreation Services (Not Elsewhere C"
-  sted: "LOM"
-  Liabilities:Kort:BankNorwegian  -1000 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-06-06 * "GALDHOEPIGGVEGEN" ""
-  mcc: "Automobile Parking Lots and Garages"
-  sted: "BOEVERDALEN"
-  Liabilities:Kort:BankNorwegian    -150 NOK
-  Expenses:Bil:Bom-ferje-parkering
-
-2026-06-06 * "NORDAL TURISTSENTER AS" ""
-  mcc: "Lodging – Hotels, Motels, Resorts, C"
-  sted: "LOM"
-  Liabilities:Kort:BankNorwegian  -6620 NOK
-  Expenses:Reise:Overnatting
-
 2026-06-06 * "BAKERIET I LOM AS" ""
-  mcc: "Bakeries"
+  mcc: "BAKERIES"
   sted: "LOM"
   Liabilities:Kort:BankNorwegian  -60 NOK
   Expenses:Mat:Restaurant-kafe
 
+2026-06-06 * "MILANO LOM AS" ""
+  mcc: "RESTAURANTS"
+  sted: "LOM"
+  Liabilities:Kort:BankNorwegian  -289 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-06-06 * "GALDHOEPIGGVEGEN" ""
+  mcc: "PARKING LOTS  GARAGES"
+  sted: "BOEVERDALEN"
+  Liabilities:Kort:BankNorwegian    -150 NOK
+  Expenses:Bil:Bom-ferje-parkering
+
+2026-06-06 * "COOP MEGA LOM" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LOM"
+  Liabilities:Kort:BankNorwegian  -44.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-06-06 * "COOP MEGA LOM" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LOM"
+  Liabilities:Kort:BankNorwegian  -132.6 NOK
+  Expenses:Mat:Dagligvarer
+
 2026-06-06 * "GALDHOEPIGGEN SOMMERSKISE" ""
-  mcc: "Recreation Services (Not Elsewhere C"
+  mcc: "RECREATION SERVICES"
   sted: "BOEVERDALEN"
   Liabilities:Kort:BankNorwegian  -40 NOK
   Expenses:Fritid:Sport-friluft
 
+2026-06-06 * "NORDAL TURISTSENTER AS" ""
+  mcc: "HOTELS/MOTELS/RESORTS"
+  sted: "LOM"
+  Liabilities:Kort:BankNorwegian  -6620 NOK
+  Expenses:Reise:Overnatting
+
+2026-06-06 * "GALDHOEPIGGEN SOMMERSKISE" ""
+  mcc: "RECREATION SERVICES"
+  sted: "LOM"
+  Liabilities:Kort:BankNorwegian  -1000 NOK
+  Expenses:Fritid:Sport-friluft
+
 2026-06-07 * "GALDHOEPIGGVEGEN" ""
-  mcc: "Automobile Parking Lots and Garages"
+  mcc: "PARKING LOTS  GARAGES"
   sted: "BOEVERDALEN"
   Liabilities:Kort:BankNorwegian    -150 NOK
   Expenses:Bil:Bom-ferje-parkering
 
 2026-06-07 * "BAKERIET I LOM AS" ""
-  mcc: "Bakeries"
+  mcc: "BAKERIES"
   sted: "LOM"
   Liabilities:Kort:BankNorwegian  -331 NOK
   Expenses:Mat:Restaurant-kafe
 
 2026-06-08 * "ANTHROPIC* CLAUDE SUB" "ANTHROPIC* CLAUDE SUB (-25 USD)"
-  mcc: "Computer Software Stores"
+  mcc: "COMPUTER SOFTWARE STORES"
   sted: "DUBLIN"
   Liabilities:Kort:BankNorwegian   -241.67 NOK
   Expenses:Abonnement:Programvare
 
 2026-06-08 * "ENTUR FRAM APP" ""
-  mcc: "Bus Lines, Including Charters, Tour"
+  mcc: "BUS LINES/CHARTER/TOUR"
   sted: "OSLO"
   Liabilities:Kort:BankNorwegian  -25 NOK
   Expenses:Reise:Kollektiv-tog
 
 2026-06-09 * "NORWEGIAN AI" ""
-  mcc: "Airlines"
+  mcc: "Norwegian Air Shuttle"
   sted: "OSL"
   Liabilities:Kort:BankNorwegian  -3199 NOK
   Expenses:Reise:Fly
 
 2026-06-09 * "Vipps*Astrid Lovise Farst" ""
-  mcc: "Financial Institutions – Merchandise"
+  mcc: "FINANCIAL INST/MERCHANDISE"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -50 NOK
   Expenses:Diverse:Vipps-ukjent
 
-2026-06-10 * "Vipps*Emblem IL fotball -" ""
-  mcc: "Membership Clubs (Sports, Recreation"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -100 NOK
-  Expenses:Barn:Aktiviteter
-
 2026-06-10 * "Vipps*Renate Saetre" ""
-  mcc: "Financial Institutions – Merchandise"
+  mcc: "FINANCIAL INST/MERCHANDISE"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -20 NOK
   Expenses:Diverse:Vipps-ukjent
 
+2026-06-10 * "Vipps*Emblem IL fotball -" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -100 NOK
+  Expenses:Barn:Aktiviteter
+
 2026-06-10 * "Vipps*ALESUNDS SEILFORENI" ""
-  mcc: "Commercial Sports, Athletic Fields,"
+  mcc: "COMMERCIAL/PRO SPORTS"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -2000 NOK
   Expenses:Diverse:Vipps-ukjent
 
 2026-06-10 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
   sted: "80056952"
   Liabilities:Kort:BankNorwegian        -12 NOK
   Expenses:Abonnement:Strommetjenester
 
-2026-06-12 * "227600 OBS BYGG ALESUND" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian    -134.9 NOK
-  Expenses:Bolig:Vedlikehold-innbo
-
 2026-06-12 * "BILTEMA AVD 218 AALESUND" ""
-  mcc: "Automotive Parts, Accessories Stores"
+  mcc: "AUTOMOTIVE PARTS STORES"
   sted: "AALESUND"
   Liabilities:Kort:BankNorwegian    -245.8 NOK
   Expenses:Bolig:Vedlikehold-innbo
 
+2026-06-12 * "227600 OBS BYGG ALESUND" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian    -134.9 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
 2026-06-12 * "FINNShimano FC-6800 U" ""
-  mcc: "Car and Truck Dealers (New and Used)"
+  mcc: "CAR  TRUCK DEALERS/NEW/USED"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -2042 NOK
   Expenses:Fritid:Sport-friluft
 
 2026-06-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
-  mcc: "Computer Software Stores"
+  mcc: "COMPUTER SOFTWARE STORES"
   sted: "OPENAI.COM"
   Liabilities:Kort:BankNorwegian   -242.89 NOK
   Expenses:Abonnement:Programvare
 
 2026-06-14 * "BUNNPRIS VOLDA" ""
-  mcc: "Grocery Stores, Supermarkets"
+  mcc: "GROCERY STORES/SUPERMARKETS"
   sted: "VOLDA"
   Liabilities:Kort:BankNorwegian  -80.8 NOK
   Expenses:Mat:Dagligvarer
 
-2026-06-16 * "A328 NO AES Point Dom AS" ""
-  mcc: "Fast Food Restaurants"
-  sted: "Giske"
-  Liabilities:Kort:BankNorwegian  -39 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-06-16 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -268 NOK
-  Expenses:Reise:Kollektiv-tog
-
-2026-06-16 * "RADISSON BLU OSLO PARK FO" ""
-  mcc: "SAS HOTELS"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -2061.68 NOK
-  Expenses:Reise:Overnatting
-
 2026-06-16 * "KIWI 387 FORNEBUPORTEN" ""
-  mcc: "Grocery Stores, Supermarkets"
+  mcc: "GROCERY STORES/SUPERMARKETS"
   sted: "LYSAKER"
   Liabilities:Kort:BankNorwegian  -130 NOK
   Expenses:Mat:Dagligvarer
 
-2026-06-16 * "BUYPASS IDRETT VIPPS" ""
-  mcc: "Membership Clubs (Sports, Recreation"
-  sted: "7995"
-  Liabilities:Kort:BankNorwegian  -500 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-06-16 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
+2026-06-16 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
   sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -46 NOK
-  Expenses:Reise:Kollektiv-tog
+  Liabilities:Kort:BankNorwegian  -2061.68 NOK
+  Expenses:Reise:Overnatting
 
 2026-06-16 * "Vipps*Aftenposten Junior" ""
-  mcc: "Digital Media, Books, Movies, Music"
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -269 NOK
   Expenses:Abonnement:Aviser
 
 2026-06-16 * "Vipps*Compass Group Norge" ""
-  mcc: "Eating places and Restaurants"
+  mcc: "RESTAURANTS"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -35 NOK
   Expenses:Diverse:Vipps-ukjent
 
-2026-06-17 * "FLYTOGET APP VI" ""
-  mcc: "Passenger Railways"
+2026-06-16 * "A328 NO AES Point Dom AS" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-06-16 * "BUYPASS IDRETT VIPPS" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "7995"
+  Liabilities:Kort:BankNorwegian  -500 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-06-16 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-06-16 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
   sted: "OSLO"
   Liabilities:Kort:BankNorwegian  -268 NOK
   Expenses:Reise:Kollektiv-tog
 
 2026-06-17 * "NOR TRONIC AS" ""
-  mcc: "Direct Marketing – Catalog Merchant"
+  mcc: "CATALOG MERCHANT"
   sted: "STAVANGER"
   Liabilities:Kort:BankNorwegian  -180 NOK
   Expenses:Diverse:Husholdning
 
+2026-06-17 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
 2026-06-17 * "RUTERAPPEN" ""
-  mcc: "Local/Suburban Commuter Passenger Tr"
+  mcc: "LOCAL COMMUTER TRANSPORT"
   sted: "OSLO"
   Liabilities:Kort:BankNorwegian  -46 NOK
   Expenses:Reise:Kollektiv-tog
 
 2026-06-18 * "SpotifySE" ""
-  mcc: "Cable and other pay television (prev"
+  mcc: "CABLE/PAY TV SERVICES"
   sted: "STOCKHOLM"
   Liabilities:Kort:BankNorwegian        -219 NOK
   Expenses:Abonnement:Strommetjenester
 
-2026-06-19 * "Vipps*O-festivalen 2026" ""
-  mcc: "Membership Organizations ( Not Elsew"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -50 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-06-19 * "Vipps*O-festivalen 2026" ""
-  mcc: "Membership Organizations ( Not Elsew"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -50 NOK
-  Expenses:Diverse:Vipps-ukjent
-
 2026-06-19 * "EGON TAARNET" ""
-  mcc: "Eating places and Restaurants"
+  mcc: "RESTAURANTS"
   sted: "TRONDHEIM"
   Liabilities:Kort:BankNorwegian  -1307 NOK
   Expenses:Mat:Restaurant-kafe
 
 2026-06-19 * "Vipps*O-festivalen 2026" ""
-  mcc: "Membership Organizations ( Not Elsew"
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-06-19 * "Vipps*O-festivalen 2026" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-06-19 * "Vipps*O-festivalen 2026" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -305 NOK
   Expenses:Diverse:Vipps-ukjent
 
 2026-06-20 * "Vipps*O-festivalen 2026" ""
-  mcc: "Membership Organizations ( Not Elsew"
+  mcc: "MEMBER ORGANIZATIONS - DEF"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -150 NOK
   Expenses:Diverse:Vipps-ukjent
 
 2026-06-20 * "Vipps*O-festivalen 2026" ""
-  mcc: "Membership Organizations ( Not Elsew"
+  mcc: "MEMBER ORGANIZATIONS - DEF"
   sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -65 NOK
+  Liabilities:Kort:BankNorwegian  -60 NOK
   Expenses:Diverse:Vipps-ukjent
 
 2026-06-20 * "Vipps*O-festivalen 2026" ""
-  mcc: "Membership Organizations ( Not Elsew"
+  mcc: "MEMBER ORGANIZATIONS - DEF"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -140 NOK
   Expenses:Diverse:Vipps-ukjent
 
 2026-06-20 * "Vipps*O-festivalen 2026" ""
-  mcc: "Membership Organizations ( Not Elsew"
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -65 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-06-21 * "Vipps*O-festivalen 2026" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -60 NOK
   Expenses:Diverse:Vipps-ukjent
 
 2026-06-21 * "MCDKLETT" ""
-  mcc: "Fast Food Restaurants"
+  mcc: "FAST FOOD RESTAURANTS"
   sted: "SAUPSTAD"
   Liabilities:Kort:BankNorwegian  -242 NOK
   Expenses:Mat:Restaurant-kafe
 
 2026-06-21 * "Vipps*O-festivalen 2026" ""
-  mcc: "Membership Organizations ( Not Elsew"
-  sted: "Oslo"
-  Liabilities:Kort:BankNorwegian  -60 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-06-21 * "Vipps*O-festivalen 2026" ""
-  mcc: "Membership Organizations ( Not Elsew"
+  mcc: "MEMBER ORGANIZATIONS - DEF"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -70 NOK
   Expenses:Diverse:Vipps-ukjent
 
 2026-06-21 * "Vipps*Troendertun elevinn" ""
-  mcc: "Schools and Educational Services ( N"
+  mcc: "SCHOOLS - DEFAULT"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -5200 NOK
   Expenses:Diverse:Vipps-ukjent
 
 2026-06-22 * "THANSEN AALESUND" ""
-  mcc: "Motor vehicle supplies and new parts"
+  mcc: "MOTOR VEHICLE SUPPLY/NEW PARTS"
   sted: "AALESUND"
   Liabilities:Kort:BankNorwegian  -59.95 NOK
   Expenses:Bil:Service
@@ -3716,344 +3995,2200 @@
   Assets:Overforinger
 
 2026-06-23 * "Vipps*Asgeir Bakken Rogns" ""
-  mcc: "Financial Institutions – Merchandise"
+  mcc: "FINANCIAL INST/MERCHANDISE"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -350 NOK
   Expenses:Diverse:Vipps-ukjent
 
-2026-06-24 * "Microsoft*Xbox Game Pass" ""
-  mcc: "Digital Games Digital Goods – Games"
-  sted: "msbill.info"
-  Liabilities:Kort:BankNorwegian   -209 NOK
-  Expenses:Abonnement:Programvare
-
-2026-06-24 * "ZETTLE_*REHA KLINIKKEN" ""
-  mcc: "Medical Services and Health Practiti"
-  sted: "ALESUND"
-  Liabilities:Kort:BankNorwegian  -700 NOK
-  Expenses:Diverse:Vipps-ukjent
-
 2026-06-24 * "Hoopit" ""
-  mcc: "Membership Organizations ( Not Elsew"
+  mcc: "MEMBER ORGANIZATIONS - DEF"
   sted: "4746768466"
   Liabilities:Kort:BankNorwegian  -980 NOK
   Expenses:Barn:Aktiviteter
 
-2026-06-24 * "MENY LERSTAD" ""
-  mcc: "Grocery Stores, Supermarkets"
-  sted: "AALESUND"
-  Liabilities:Kort:BankNorwegian  -138.6 NOK
-  Expenses:Mat:Dagligvarer
-
-2026-06-24 * "OEDEGAARD ENGROS AS" ""
-  mcc: "Stationery Stores, Office and School"
-  sted: "AALESUND"
-  Liabilities:Kort:BankNorwegian  -490 NOK
-  Expenses:Diverse:Husholdning
-
 2026-06-24 * "FINNLeie av feriehjem" ""
-  mcc: "Lodging – Hotels, Motels, Resorts, C"
+  mcc: "HOTELS/MOTELS/RESORTS"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -11679 NOK
   Expenses:Reise:Overnatting
 
+2026-06-24 * "MENY LERSTAD" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -138.6 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-06-24 * "ZETTLE_*REHA KLINIKKEN" ""
+  mcc: "MED/HEALTH SERVICES - DEF"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -700 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-06-24 * "Microsoft*Xbox Game Pass" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "msbill.info"
+  Liabilities:Kort:BankNorwegian   -209 NOK
+  Expenses:Abonnement:Programvare
+
 2026-06-24 * "TV 2 NO O-20316172" ""
-  mcc: "Digital Media, Books, Movies, Music"
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
   sted: "BERGEN"
   Liabilities:Kort:BankNorwegian        -399 NOK
   Expenses:Abonnement:Strommetjenester
 
+2026-06-24 * "OEDEGAARD ENGROS AS" ""
+  mcc: "STATIONERY STORES"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -490 NOK
+  Expenses:Diverse:Husholdning
+
 2026-06-28 * "NYGARD CAMPING" ""
-  mcc: "Fast Food Restaurants"
+  mcc: "FAST FOOD RESTAURANTS"
   sted: "STRYN"
   Liabilities:Kort:BankNorwegian  -10 NOK
   Expenses:Reise:Overnatting
 
 2026-06-29 * "JOKER HJELLEDALEN" ""
-  mcc: "Grocery Stores, Supermarkets"
+  mcc: "GROCERY STORES/SUPERMARKETS"
   sted: "HJELLEDALEN"
   Liabilities:Kort:BankNorwegian  -213.8 NOK
   Expenses:Mat:Dagligvarer
 
 2026-06-29 * "NYGARD CAMPING" ""
-  mcc: "Fast Food Restaurants"
-  sted: "STRYN"
-  Liabilities:Kort:BankNorwegian  -50 NOK
-  Expenses:Reise:Overnatting
-
-2026-06-29 * "NYGARD CAMPING" ""
-  mcc: "Fast Food Restaurants"
+  mcc: "FAST FOOD RESTAURANTS"
   sted: "STRYN"
   Liabilities:Kort:BankNorwegian  -354 NOK
   Expenses:Reise:Overnatting
 
+2026-06-29 * "NYGARD CAMPING" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "STRYN"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Reise:Overnatting
+
 2026-06-29 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
   sted: "80056952"
   Liabilities:Kort:BankNorwegian        -24 NOK
   Expenses:Abonnement:Strommetjenester
-
-2026-06-30 * "YTRE-EIDE SPORT" ""
-  mcc: "Sporting Goods Stores"
-  sted: "STRYN"
-  Liabilities:Kort:BankNorwegian  -99 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-06-30 * "BAKAR JON AS" ""
-  mcc: "Bakeries"
-  sted: "BYRKJELO"
-  Liabilities:Kort:BankNorwegian  -551 NOK
-  Expenses:Mat:Restaurant-kafe
-
-2026-06-30 * "SKOGSTAD STRYN" ""
-  mcc: "Sporting Goods Stores"
-  sted: "STRYN"
-  Liabilities:Kort:BankNorwegian  -898 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-06-30 * "NYGARD CAMPING" ""
-  mcc: "Fast Food Restaurants"
-  sted: "STRYN"
-  Liabilities:Kort:BankNorwegian  -100 NOK
-  Expenses:Reise:Overnatting
 
 2026-06-30 * "Rente" ""
   Liabilities:Kort:BankNorwegian      -241.26 NOK
   Expenses:Gebyrer:Kredittkortrenter
 
+
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-07.xlsx
+
+2026-06-30 * "YTRE-EIDE SPORT" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "STRYN"
+  Liabilities:Kort:BankNorwegian  -99 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-06-30 * "NYGARD CAMPING" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "STRYN"
+  Liabilities:Kort:BankNorwegian  -100 NOK
+  Expenses:Reise:Overnatting
+
+2026-06-30 * "SKOGSTAD STRYN" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "STRYN"
+  Liabilities:Kort:BankNorwegian  -898 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-06-30 * "BAKAR JON AS" ""
+  mcc: "BAKERIES"
+  sted: "BYRKJELO"
+  Liabilities:Kort:BankNorwegian  -551 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-01 * "ENTUR APP" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -52 NOK
+  Expenses:Reise:Kollektiv-tog
+
 2026-07-01 * "ST1 SOGNDAL" ""
-  mcc: "Automated Fuel Dispensers"
+  mcc: "AUTOMATED FUEL DISPENSERS"
   sted: "SOGNDAL"
   Liabilities:Kort:BankNorwegian  -563.6 NOK
   Expenses:Bil:Drivstoff
 
 2026-07-01 * "SOGNDAL LEGESENTER" ""
-  mcc: "Doctors and Physicians (Not Elsewher"
+  mcc: "DOCTORS  PHYSICIANS"
   sted: "SOGNDAL"
   Liabilities:Kort:BankNorwegian  -179 NOK
   Expenses:Helse
 
-2026-07-01 * "ENTUR APP" ""
-  mcc: "Passenger Railways"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -52 NOK
-  Expenses:Reise:Kollektiv-tog
-
 2026-07-02 * "ZETTLE_*4ALL SPORT FRA" ""
-  mcc: "Miscellaneous and Specialty Retail S"
+  mcc: "MISC SPECIALTY RETAIL"
   sted: "BRUMUNDDAL"
   Liabilities:Kort:BankNorwegian  -590 NOK
   Expenses:Fritid:Sport-friluft
 
-2026-07-02 * "Zettle_*Dalalaven As" ""
-  mcc: "Eating places and Restaurants"
-  sted: "SOGNDAL"
-  Liabilities:Kort:BankNorwegian  -105 NOK
-  Expenses:Diverse:Vipps-ukjent
-
-2026-07-02 * "AFTENPOSTEN AS" ""
-  mcc: "Direct Marketing – Continuity/Subscr"
-  sted: "OSLO"
-  Liabilities:Kort:BankNorwegian  -928 NOK
-  Expenses:Abonnement:Aviser
-
 2026-07-02 * "Vipps*Kim Andre Nyloey Na" ""
-  mcc: "Financial Institutions – Merchandise"
+  mcc: "FINANCIAL INST/MERCHANDISE"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -2350 NOK
   Expenses:Diverse:Vipps-ukjent
 
+2026-07-02 * "AFTENPOSTEN AS" ""
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -928 NOK
+  Expenses:Abonnement:Aviser
+
+2026-07-02 * "Zettle_*Dalalaven As" ""
+  mcc: "RESTAURANTS"
+  sted: "SOGNDAL"
+  Liabilities:Kort:BankNorwegian  -105 NOK
+  Expenses:Diverse:Vipps-ukjent
+
 2026-07-03 * "INTERSPORT" ""
-  mcc: "Sporting Goods Stores"
+  mcc: "SPORTING GOODS STORES"
   sted: "SOGNDAL"
   Liabilities:Kort:BankNorwegian  -568 NOK
   Expenses:Fritid:Sport-friluft
 
-2026-07-03 * "VITENSENTERET I SOGN OG F" ""
-  mcc: "Candy, Nut, and Confectionery Stores"
-  sted: "KAUPANGER"
-  Liabilities:Kort:BankNorwegian  -590 NOK
-  Expenses:Fritid:Opplevelser
-
 2026-07-03 * "Den Gule Kafe" ""
-  mcc: "Eating places and Restaurants"
+  mcc: "RESTAURANTS"
   sted: "Sogndal"
   Liabilities:Kort:BankNorwegian  -402 NOK
   Expenses:Mat:Restaurant-kafe
 
+2026-07-03 * "VITENSENTERET I SOGN OG F" ""
+  mcc: "CANDY/NUT/CONFECTION STORE"
+  sted: "KAUPANGER"
+  Liabilities:Kort:BankNorwegian  -590 NOK
+  Expenses:Fritid:Opplevelser
+
 2026-07-05 * "ESSO STRYN" ""
-  mcc: "Automated Fuel Dispensers"
+  mcc: "AUTOMATED FUEL DISPENSERS"
   sted: "STRYN"
   Liabilities:Kort:BankNorwegian  -1102.35 NOK
   Expenses:Bil:Drivstoff
 
 2026-07-06 * "FORSKERFABRIKKEN" ""
-  mcc: "Hobby, Toy, and Game Shops"
+  mcc: "HOBBY, TOY  GAME SHOPS"
   sted: "STORE.FORSKER"
   Liabilities:Kort:BankNorwegian  -1999 NOK
   Expenses:Barn:Aktiviteter
 
 2026-07-08 * "ANTHROPIC* CLAUDE SUB" "ANTHROPIC* CLAUDE SUB (-25 USD)"
-  mcc: "Computer Software Stores"
+  mcc: "COMPUTER SOFTWARE STORES"
   sted: "DUBLIN"
   Liabilities:Kort:BankNorwegian   -249.89 NOK
   Expenses:Abonnement:Programvare
 
 2026-07-08 * "Sport 1" ""
-  mcc: "Sporting Goods Stores"
+  mcc: "SPORTING GOODS STORES"
   sted: "4795822646"
   Liabilities:Kort:BankNorwegian  -498 NOK
   Expenses:Fritid:Sport-friluft
 
 2026-07-09 * "KIR POLIKLINIKK" ""
-  mcc: "Hospitals"
+  mcc: "HOSPITALS"
   sted: "AALESUND"
   Liabilities:Kort:BankNorwegian  -443 NOK
   Expenses:Helse
 
 2026-07-09 * "ROENTGEN POLIKLINIKK" ""
-  mcc: "Hospitals"
+  mcc: "HOSPITALS"
   sted: "AALESUND"
   Liabilities:Kort:BankNorwegian  -387 NOK
   Expenses:Helse
 
 2026-07-10 * "EXTRA TILLER" ""
-  mcc: "Grocery Stores, Supermarkets"
+  mcc: "GROCERY STORES/SUPERMARKETS"
   sted: "TILLER"
   Liabilities:Kort:BankNorwegian  -220.6 NOK
   Expenses:Mat:Dagligvarer
 
 2026-07-10 * "Vipps*Skistar App" ""
-  mcc: "Recreation Services (Not Elsewhere C"
+  mcc: "RECREATION SERVICES"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -4588 NOK
   Expenses:Fritid:Sport-friluft
 
 2026-07-10 * "APPLE.COM/BILL" ""
-  mcc: "Large Digital Goods Merchant"
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
   sted: "80056952"
   Liabilities:Kort:BankNorwegian        -12 NOK
   Expenses:Abonnement:Strommetjenester
 
+2026-07-11 * "AARE SECOND HAND AB" "AARE SECOND HAND AB (-50 SEK)"
+  mcc: "USED MERCHANDISE STORES"
+  sted: "AARE"
+  Liabilities:Kort:BankNorwegian  -51.6 NOK
+  Expenses:Diverse:Husholdning
+
+2026-07-11 * "SKISTAR.COM" "SKISTAR.COM (-336 SEK)"
+  mcc: "HOTELS/MOTELS/RESORTS"
+  sted: "WWW.SKISTAR.C"
+  Liabilities:Kort:BankNorwegian  -346.72 NOK
+  Expenses:Fritid:Sport-friluft
+
 2026-07-11 * "SKISTAR ARE" "SKISTAR ARE (-269.4 SEK)"
-  mcc: "Sporting and Recreational Camps"
+  mcc: "SPORT/RECREATIONAL CAMPS"
   sted: "ARE"
   Liabilities:Kort:BankNorwegian  -278 NOK
   Expenses:Fritid:Sport-friluft
 
 2026-07-11 * "DIREKTEN ARE LAKRITS" "DIREKTEN ARE LAKRITS (-79 SEK)"
-  mcc: "Cigar Stores and Stands"
+  mcc: "CIGAR STORES/STANDS"
   sted: "ARE"
   Liabilities:Kort:BankNorwegian  -81.52 NOK
   Expenses:Mat:Snacks-godteri
 
-2026-07-11 * "SKISTAR.COM" "SKISTAR.COM (-336 SEK)"
-  mcc: "Lodging – Hotels, Motels, Resorts, C"
-  sted: "WWW.SKISTAR.C"
-  Liabilities:Kort:BankNorwegian  -346.72 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-07-11 * "AARE SECOND HAND AB" "AARE SECOND HAND AB (-50 SEK)"
-  mcc: "Used Merchandise and Secondhand Stor"
-  sted: "AARE"
-  Liabilities:Kort:BankNorwegian  -51.6 NOK
-  Expenses:Diverse:Husholdning
-
 2026-07-11 * "NORWEGIAN A" ""
-  mcc: "Airlines"
+  mcc: "Norwegian Air Shuttle"
   sted: "BAERUM"
   Liabilities:Kort:BankNorwegian  -439 NOK
   Expenses:Reise:Fly
 
 2026-07-11 * "Vipps*Skistar App" ""
-  mcc: "Recreation Services (Not Elsewhere C"
+  mcc: "RECREATION SERVICES"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -932 NOK
   Expenses:Fritid:Sport-friluft
 
 2026-07-11 * "norwegian.co" ""
-  mcc: "Airlines"
+  mcc: "Norwegian Air Shuttle"
   sted: "4721490015"
   Liabilities:Kort:BankNorwegian  -502 NOK
   Expenses:Reise:Fly
 
 2026-07-12 * "KORV O BREAD SCAN ARE" "KORV O BREAD SCAN ARE (-70 SEK)"
-  mcc: "Fast Food Restaurants"
+  mcc: "FAST FOOD RESTAURANTS"
   sted: "ARE"
   Liabilities:Kort:BankNorwegian  -72.23 NOK
   Expenses:Mat:Restaurant-kafe
 
 2026-07-12 * "KORV O BREAD SCAN ARE" "KORV O BREAD SCAN ARE (-26 SEK)"
-  mcc: "Fast Food Restaurants"
+  mcc: "FAST FOOD RESTAURANTS"
   sted: "ARE"
   Liabilities:Kort:BankNorwegian  -26.83 NOK
   Expenses:Mat:Restaurant-kafe
 
-2026-07-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
-  mcc: "Computer Software Stores"
-  sted: "OPENAI.COM"
-  Liabilities:Kort:BankNorwegian   -249.39 NOK
-  Expenses:Abonnement:Programvare
-
-2026-07-12 * "ARE BIKES HUVUDKASSA" "ARE BIKES HUVUDKASSA (-1000 SEK)"
-  mcc: "Bicycle Shops – Sales and Service"
-  sted: "ARE"
-  Liabilities:Kort:BankNorwegian  -1031.93 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-07-12 * "MOBILL" "MOBILL (-312 SEK)"
-  mcc: "Automobile Parking Lots and Garages"
-  sted: "MALMO"
-  Liabilities:Kort:BankNorwegian    -321.96 NOK
-  Expenses:Bil:Bom-ferje-parkering
-
-2026-07-12 * "WWW.AREBIKES.SE" "WWW.AREBIKES.SE (-600 SEK)"
-  mcc: "Bicycle Shops – Sales and Service"
-  sted: "ARE"
-  Liabilities:Kort:BankNorwegian  -619.16 NOK
-  Expenses:Fritid:Sport-friluft
-
-2026-07-12 * "Max Burgers 2010049_Kiosk" "Max Burgers 2010049_Kiosk (-70 SEK)"
-  mcc: "Fast Food Restaurants"
-  sted: "Are"
-  Liabilities:Kort:BankNorwegian  -72.23 NOK
-  Expenses:Mat:Restaurant-kafe
-
 2026-07-12 * "Vipps*Skistar App" ""
-  mcc: "Recreation Services (Not Elsewhere C"
+  mcc: "RECREATION SERVICES"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -336 NOK
   Expenses:Fritid:Sport-friluft
 
+2026-07-12 * "Max Burgers 2010049_Kiosk" "Max Burgers 2010049_Kiosk (-70 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Are"
+  Liabilities:Kort:BankNorwegian  -72.23 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "OPENAI.COM"
+  Liabilities:Kort:BankNorwegian   -249.39 NOK
+  Expenses:Abonnement:Programvare
+
+2026-07-12 * "WWW.AREBIKES.SE" "WWW.AREBIKES.SE (-600 SEK)"
+  mcc: "BICYCLE SHOPS/SALES/SERVICE"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -619.16 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-07-12 * "MOBILL" "MOBILL (-312 SEK)"
+  mcc: "PARKING LOTS  GARAGES"
+  sted: "MALMO"
+  Liabilities:Kort:BankNorwegian    -321.96 NOK
+  Expenses:Bil:Bom-ferje-parkering
+
+2026-07-12 * "ARE BIKES HUVUDKASSA" "ARE BIKES HUVUDKASSA (-1000 SEK)"
+  mcc: "BICYCLE SHOPS/SALES/SERVICE"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -1031.93 NOK
+  Expenses:Fritid:Sport-friluft
+
 2026-07-13 * "SVEA*BIKESHOP.NO" ""
-  mcc: "Sporting Goods Stores"
+  mcc: "SPORTING GOODS STORES"
   sted: "SKOPPUM"
   Liabilities:Kort:BankNorwegian  1149 NOK
   Expenses:Fritid:Sport-friluft
 
-2026-07-13 * "VYGRUPPEN AS" "VYGRUPPEN AS (-408 SEK)"
-  mcc: "Passenger Railways"
-  sted: "4723620000"
-  Liabilities:Kort:BankNorwegian  -421.03 NOK
-  Expenses:Reise:Kollektiv-tog
+2026-07-13 * "LATTJO TOY STORE AB" "LATTJO TOY STORE AB (-29 SEK)"
+  mcc: "HOBBY, TOY  GAME SHOPS"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -29.92 NOK
+  Expenses:Barn:Leker
 
-2026-07-13 * "Max Burgers 2010049_Kiosk" "Max Burgers 2010049_Kiosk (-115 SEK)"
-  mcc: "Fast Food Restaurants"
-  sted: "Are"
-  Liabilities:Kort:BankNorwegian  -118.67 NOK
+2026-07-13 * "KORV O BREAD SCAN ARE" "KORV O BREAD SCAN ARE (-35 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -36.12 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-13 * "KORV O BREAD SCAN ARE" "KORV O BREAD SCAN ARE (-22 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "ARE"
+  Liabilities:Kort:BankNorwegian  -22.7 NOK
   Expenses:Mat:Restaurant-kafe
 
 2026-07-13 * "Max Burgers 2010049_Kiosk" "Max Burgers 2010049_Kiosk (-85 SEK)"
-  mcc: "Fast Food Restaurants"
+  mcc: "FAST FOOD RESTAURANTS"
   sted: "Are"
   Liabilities:Kort:BankNorwegian  -87.72 NOK
   Expenses:Mat:Restaurant-kafe
 
+2026-07-13 * "VYGRUPPEN AS" "VYGRUPPEN AS (-408 SEK)"
+  mcc: "PASSENGER RAILWAYS"
+  sted: "4723620000"
+  Liabilities:Kort:BankNorwegian  -421.03 NOK
+  Expenses:Reise:Kollektiv-tog
+
 2026-07-13 * "Vipps*Skistar App" ""
-  mcc: "Recreation Services (Not Elsewhere C"
+  mcc: "RECREATION SERVICES"
   sted: "Oslo"
   Liabilities:Kort:BankNorwegian  -302 NOK
   Expenses:Fritid:Sport-friluft
+
+2026-07-13 * "Max Burgers 2010049_Kiosk" "Max Burgers 2010049_Kiosk (-115 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Are"
+  Liabilities:Kort:BankNorwegian  -118.67 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-14 * "MCDMOAGARD" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -58 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-14 * "FJORD1 FERDAMAT" ""
+  mcc: "NEWS DEALERS/NEWSSTANDS"
+  sted: "FLOR"
+  Liabilities:Kort:BankNorwegian  -44 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-14 * "SURNADAL SERVICESENTER AS" ""
+  mcc: "SERVICE STATIONS"
+  sted: "SURNADAL"
+  Liabilities:Kort:BankNorwegian  -27 NOK
+  Expenses:Bil:Drivstoff
+
+2026-07-14 * "NYX*BaneNorSFdivisjon" ""
+  mcc: "MISC FOOD STORES - DEFAULT"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -10 NOK
+  Expenses:Bil:Drivstoff
+
+2026-07-14 * "Vipps*FRAM app" ""
+  mcc: "BUS LINES/CHARTER/TOUR"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -544 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-07-14 * "NYX*BaneNorSFdivisjon" ""
+  mcc: "MISC FOOD STORES - DEFAULT"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -10 NOK
+  Expenses:Bil:Drivstoff
+
+2026-07-15 * "SJ.SE" "SJ.SE (-1662 SEK)"
+  mcc: "PASSENGER RAILWAYS"
+  sted: "STOCKHOLM"
+  Liabilities:Kort:BankNorwegian  -1713.87 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-07-15 * "NORWEGIAN A" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "BAERUM"
+  Liabilities:Kort:BankNorwegian  -473 NOK
+  Expenses:Reise:Fly
+
+2026-07-15 * "Fra 39051782678" ""
+  Liabilities:Kort:BankNorwegian  53543.95 NOK
+  Assets:Overforinger
+
+2026-07-16 * "REMA 1000 FLISNES" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -516.6 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-07-17 * "NORWEGIAN A" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "BAERUM"
+  Liabilities:Kort:BankNorwegian  439 NOK
+  Expenses:Reise:Fly
+
+2026-07-17 * "norwegian.com" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "4721490015"
+  Liabilities:Kort:BankNorwegian  502 NOK
+  Expenses:Reise:Fly
+
+2026-07-17 * "Vipps*FRAM app" ""
+  mcc: "BUS LINES/CHARTER/TOUR"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-07-18 * "A328 NO AES Point Dom AS" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-18 * "Max Burgers 2010025_Kiosk" "Max Burgers 2010025_Kiosk (-198 SEK)"
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Sundsvall"
+  Liabilities:Kort:BankNorwegian  -202.91 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-18 * "NARVESEN 547 GARDERMOEN P" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "GARDERMOEN"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-07-18 * "SpotifySE" ""
+  mcc: "CABLE/PAY TV SERVICES"
+  sted: "STOCKHOLM"
+  Liabilities:Kort:BankNorwegian        -219 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-07-19 * "SJ.SE" "SJ.SE (1602 SEK)"
+  mcc: "PASSENGER RAILWAYS"
+  sted: "STOCKHOLM"
+  Liabilities:Kort:BankNorwegian  1566.3 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-07-20 * "NYX*SaniboxAB" "NYX*SaniboxAB (-5 SEK)"
+  mcc: "MISC FOOD STORES - DEFAULT"
+  sted: "Nacka"
+  Liabilities:Kort:BankNorwegian  -5.13 NOK
+  Expenses:Bil:Drivstoff
+
+2026-07-20 * "ICA NARA TAFTEA" "ICA NARA TAFTEA (-88.66 SEK)"
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "TAFTEA"
+  Liabilities:Kort:BankNorwegian  -90.86 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-07-20 * "ICA SUPERMARKET CITY UME" "ICA SUPERMARKET CITY UME (-79.29 SEK)"
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "UMEA"
+  Liabilities:Kort:BankNorwegian  -81.26 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-07-20 * "KVARKEN FISK" "KVARKEN FISK (-477.75 SEK)"
+  mcc: "RESTAURANTS"
+  sted: "TAFTEA"
+  Liabilities:Kort:BankNorwegian  -489.6 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-21 * "ICA NARA TAFTEA" "ICA NARA TAFTEA (-96.8 SEK)"
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "TAFTEA"
+  Liabilities:Kort:BankNorwegian  -98.68 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-07-21 * "LOPLABBET UMEA" "LOPLABBET UMEA (-254.4 SEK)"
+  mcc: "SPORTING GOODS STORES"
+  sted: "UMEA"
+  Liabilities:Kort:BankNorwegian  -259.34 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-07-22 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "ITUNES.COM"
+  Liabilities:Kort:BankNorwegian        -49 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-07-24 * "Microsoft*Xbox Game Pass" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "msbill.info"
+  Liabilities:Kort:BankNorwegian   -209 NOK
+  Expenses:Abonnement:Programvare
+
+2026-07-24 * "TV 2 NO O-20316172" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "BERGEN"
+  Liabilities:Kort:BankNorwegian        -399 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-07-24 * "Zettle_*Racoon Coffee Moa" ""
+  mcc: "RESTAURANTS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -144 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-07-24 * "CUBUS AVD 883 STORMOA" ""
+  mcc: "FAMILY CLOTHING STORES"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -336.7 NOK
+  Expenses:Klaer-sko
+
+2026-07-24 * "CUBUS AVD 883 STORMOA" ""
+  mcc: "FAMILY CLOTHING STORES"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -298 NOK
+  Expenses:Klaer-sko
+
+2026-07-25 * "Ullevaal Stadion Thon" ""
+  mcc: "HOTELS/MOTELS/RESORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -10440 NOK
+  Expenses:Reise:Overnatting
+
+2026-07-25 * "COOP MEGA ULLEVAL" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -121.7 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-07-25 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -190 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-07-25 * "257700 COOP MARKED INNL P" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "TANGEN"
+  Liabilities:Kort:BankNorwegian  -25.8 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-07-26 * "Thon Partner BN9QLJKP" ""
+  mcc: "RESTAURANTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -42 NOK
+  Expenses:Reise:Overnatting
+
+2026-07-26 * "Thon Partner BX2PWQWE" ""
+  mcc: "RESTAURANTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -267 NOK
+  Expenses:Reise:Overnatting
+
+2026-07-26 * "JOKER PRINSENSGATE" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -45.8 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-07-26 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -379 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-07-27 * "Espresso House 804" ""
+  mcc: "RESTAURANTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -103 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-27 * "FTC ARKADEN, NO101" ""
+  mcc: "HOBBY, TOY  GAME SHOPS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Barn:Leker
+
+2026-07-27 * "NORMAL OSLO AMFI ULLEVAAL" ""
+  mcc: "COSMETIC STORES"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -6 NOK
+  Expenses:Diverse:Husholdning
+
+2026-07-28 * "ESPOS" ""
+  mcc: "RESTAURANTS"
+  sted: "DRAMMEN"
+  Liabilities:Kort:BankNorwegian  -72 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-28 * "NILLE 271 ULLEVAAL STADIO" ""
+  mcc: "GIFT, CARD, NOVELTY STORES"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -20 NOK
+  Expenses:Diverse:Husholdning
+
+2026-07-28 * "ARK ULLEVAAL STADION" ""
+  mcc: "BOOK STORES"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -89.94 NOK
+  Expenses:Fritid:Boker
+
+2026-07-29 * "IKEA FURUSET IF CUSTOMER" ""
+  mcc: "FURNITURE/EQUIP STORES"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian    -65 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+2026-07-29 * "IKEA FURUSET IF CUSTOMER" ""
+  mcc: "FURNITURE/EQUIP STORES"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian    -70 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+2026-07-29 * "COOP MEGA ULLEVAL" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -79 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-07-29 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -24 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-07-29 * "IKEA FURUSET IF CUSTOMER" ""
+  mcc: "FURNITURE/EQUIP STORES"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian    -298 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+2026-07-29 * "NORTHLAND 5085 STORO" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -142 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-07-30 * "ESPOS" ""
+  mcc: "RESTAURANTS"
+  sted: "DRAMMEN"
+  Liabilities:Kort:BankNorwegian  -114 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-30 * "Vipps*Pizzavogna - KFUM A" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -80 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-30 * "Thon Partner BPXM5P3K" ""
+  mcc: "RESTAURANTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -125 NOK
+  Expenses:Reise:Overnatting
+
+2026-07-31 * "IKEA FURUSET HFB MAIN" ""
+  mcc: "FURNITURE/EQUIP STORES"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian    449 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-08.xlsx
+
+2026-07-31 * "APENT BAKERI DA" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -53 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-07-31 * "TAASEN CAFEBAR" ""
+  mcc: "RESTAURANTS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -451 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-08-02 * "AFTENPOSTEN AS" ""
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -928 NOK
+  Expenses:Abonnement:Aviser
+
+2026-08-03 * "KIR POLIKLINIKK" ""
+  mcc: "HOSPITALS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -518 NOK
+  Expenses:Helse
+
+2026-08-06 * "norwegian.co" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "4721490015"
+  Liabilities:Kort:BankNorwegian  -2984 NOK
+  Expenses:Reise:Fly
+
+2026-08-07 * "EUROSPAR BLINDHEIM" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -54.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-08-08 * "ANTHROPIC* CLAUDE SUB" "ANTHROPIC* CLAUDE SUB (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "DUBLIN"
+  Liabilities:Kort:BankNorwegian   -243.64 NOK
+  Expenses:Abonnement:Programvare
+
+2026-08-09 * "Unisport" ""
+  mcc: "SPORTS/RIDING APPAREL STORES"
+  sted: "Copenhagen"
+  Liabilities:Kort:BankNorwegian  -3118.2 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-08-09 * "Vipps*Akslen Gard" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-08-09 * "Vipps*Akslen Gard" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -25 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-08-10 * "MATCHi - 117400420" ""
+  mcc: "RECREATION SERVICES"
+  sted: "GOTEBORG"
+  Liabilities:Kort:BankNorwegian  -374.4 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-08-10 * "EUROSPAR MOA" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -30 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-08-10 * "186 JERNIA" ""
+  mcc: "HARDWARE STORES"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian    -71.91 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+2026-08-10 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -12 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-08-11 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -119 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-08-11 * "ENTUR FRAM APP" ""
+  mcc: "BUS LINES/CHARTER/TOUR"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-08-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "OPENAI.COM"
+  Liabilities:Kort:BankNorwegian   -243.82 NOK
+  Expenses:Abonnement:Programvare
+
+2026-08-13 * "Vipps*MARKANE IDRETTSLAG" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -30 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-08-14 * "INTERSPORT" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -2497 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-08-14 * "SPAR SVINGEN" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -120 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-08-15 * "Fra 39051782678" ""
+  Liabilities:Kort:BankNorwegian  39005.06 NOK
+  Assets:Overforinger
+
+2026-08-15 * "STORFJORD KULTURHUS BA" ""
+  mcc: "BANDS/ORCHESTRAS/ENTERTAIN"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -75 NOK
+  Expenses:Fritid:Opplevelser
+
+2026-08-15 * "KIWI 912 STRANDA" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -83.7 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-08-16 * "INTERSPORT" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  439 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-08-16 * "WIDEROE" ""
+  mcc: "WIDEROE’S FLYVESELSKAP"
+  sted: "BODO"
+  Liabilities:Kort:BankNorwegian  -1249 NOK
+  Expenses:Reise:Fly
+
+2026-08-16 * "WIDEROE" ""
+  mcc: "WIDEROE’S FLYVESELSKAP"
+  sted: "BODO"
+  Liabilities:Kort:BankNorwegian  -2557 NOK
+  Expenses:Reise:Fly
+
+2026-08-16 * "SP KITCHIK.COM" ""
+  mcc: "MISC HOME FURNISHING SPECIALTY"
+  sted: "KARLSTAD"
+  Liabilities:Kort:BankNorwegian    -378 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+2026-08-18 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1695.76 NOK
+  Expenses:Reise:Overnatting
+
+2026-08-18 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-08-18 * "A328 NO AES Point Dom AS" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-08-18 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-08-18 * "KIWI 456 IT FORNEBU" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -134 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-08-18 * "Spotify P45CB92FBE" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "Stockholm"
+  Liabilities:Kort:BankNorwegian        -219 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-08-19 * "SNAROEYVEIEN 36 KAFFEBAR" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -35 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-08-19 * "NOR TRONIC AS" ""
+  mcc: "CATALOG MERCHANT"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -180 NOK
+  Expenses:Diverse:Husholdning
+
+2026-08-19 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-08-19 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-08-21 * "BURGER KING ORKANGER" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "ORKANGER"
+  Liabilities:Kort:BankNorwegian  -499 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-08-22 * "Vipps*Byasen Orientering" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -30 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-08-22 * "Vipps*Byasen Orientering" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -150 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-08-22 * "ORKLANDBADET UBEMANNET" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "ORKANGER"
+  Liabilities:Kort:BankNorwegian  -460 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-08-22 * "Vipps*Byasen Orientering" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -100 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-08-23 * "ORKLANDBADET KF" ""
+  mcc: "AMUSEMENT PARKS/CIRCUS"
+  sted: "ORKANGER"
+  Liabilities:Kort:BankNorwegian  150 NOK
+  Expenses:Fritid:Opplevelser
+
+2026-08-23 * "RUNES OUTSTYR" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "AAsen"
+  Liabilities:Kort:BankNorwegian  -900 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-08-23 * "Vipps*Byasen Orientering" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -215 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-08-24 * "TV 2 NO O-20316172" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "BERGEN"
+  Liabilities:Kort:BankNorwegian        -399 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-08-24 * "Microsoft*Xbox Game Pass" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "msbill.info"
+  Liabilities:Kort:BankNorwegian   -209 NOK
+  Expenses:Abonnement:Programvare
+
+2026-08-28 * "A328 NO AES Point Dom AS" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-08-28 * "FLYBUSS TRONDHEIM PILOT" ""
+  mcc: "TRANSPORTATION SVCS - DEFAULT"
+  sted: "TRONDHEIM"
+  Liabilities:Kort:BankNorwegian  -450 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-08-29 * "TV 2 NO O-23562864" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "BERGEN"
+  Liabilities:Kort:BankNorwegian        -29 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-08-29 * "NOR TRONIC AS" ""
+  mcc: "CATALOG MERCHANT"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -180 NOK
+  Expenses:Diverse:Husholdning
+
+2026-08-29 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -24 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-08-30 * "NORWEGIAN AI" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "OSL"
+  Liabilities:Kort:BankNorwegian  -2531 NOK
+  Expenses:Reise:Fly
+
+2026-08-30 * "norwegian.co" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "4721490015"
+  Liabilities:Kort:BankNorwegian  -2531 NOK
+  Expenses:Reise:Fly
+
+2026-08-30 * "norwegian.co" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "4721490015"
+  Liabilities:Kort:BankNorwegian  -2531 NOK
+  Expenses:Reise:Fly
+
+
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-09.xlsx
+
+2026-06-24 * "DINTER*WWW.VPG.NO" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "OPPDAL"
+  Liabilities:Kort:BankNorwegian  -1999 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-08-31 * "norwegian.co" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "4721490015"
+  Liabilities:Kort:BankNorwegian  -1768 NOK
+  Expenses:Reise:Fly
+
+2026-09-01 * "ENTUR FRAM APP" ""
+  mcc: "BUS LINES/CHARTER/TOUR"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -25 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-09-02 * "VY BUSS AS" ""
+  mcc: "BUS LINES/CHARTER/TOUR"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -145 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-09-02 * "AFTENPOSTEN AS" ""
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -868.12 NOK
+  Expenses:Abonnement:Aviser
+
+2026-09-03 * "FLYTOGET APP VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -268 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-09-03 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-09-03 * "A328 NO AES Point Dom AS" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-09-03 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1857.26 NOK
+  Expenses:Reise:Overnatting
+
+2026-09-03 * "KIWI 456 IT FORNEBU" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -108.3 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-09-04 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-09-04 * "JOKER AKERSGATA" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -59.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-09-04 * "SNAROEYVEIEN 36 KAFFEBAR" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -30 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-09-06 * "SKIFORENINGEN" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -500 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-09-06 * "Vipps*NFF billetter" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -90 NOK
+  Expenses:Fritid:Opplevelser
+
+2026-09-06 * "BK 5079 LILLEHAMMER" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "LILLEHAMMER"
+  Liabilities:Kort:BankNorwegian  -550 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-09-06 * "MCDGAUSTAD" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -40 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-09-07 * "AKSLA TANNHELSE AS" ""
+  mcc: "MEDICAL/DENTAL LABS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -1740 NOK
+  Expenses:Helse
+
+2026-09-08 * "ANTHROPIC* CLAUDE SUB" "ANTHROPIC* CLAUDE SUB (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "DUBLIN 4"
+  Liabilities:Kort:BankNorwegian   -237.71 NOK
+  Expenses:Abonnement:Programvare
+
+2026-09-09 * "Vipps*Blindheim Fotball" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -40 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-09-09 * "MICROSOFTG183432336" ""
+  mcc: "COMPUTERS/PERIPHERALS/SOFTWARE"
+  sted: "MSBILL.INFO"
+  Liabilities:Kort:BankNorwegian   -4.34 NOK
+  Expenses:Abonnement:Programvare
+
+2026-09-09 * "Avarda*Outnorth" ""
+  mcc: "MENS/WOMENS CLOTHING STORES"
+  sted: "V xj"
+  Liabilities:Kort:BankNorwegian  -1422 NOK
+  Expenses:Klaer-sko
+
+2026-09-10 * "AKSLA TANNHELSE AS" ""
+  mcc: "MEDICAL/DENTAL LABS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -1540 NOK
+  Expenses:Helse
+
+2026-09-10 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -12 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-09-11 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -119 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-09-12 * "INTERSPORT AALES" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "TRESFJORD"
+  Liabilities:Kort:BankNorwegian  -339.15 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-09-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "OPENAI.COM"
+  Liabilities:Kort:BankNorwegian   -237.58 NOK
+  Expenses:Abonnement:Programvare
+
+2026-09-13 * "Vipps*Emblem IL Trimgrupp" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -200 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-09-15 * "Fra 39051782678" ""
+  Liabilities:Kort:BankNorwegian  29935.33 NOK
+  Assets:Overforinger
+
+2026-09-15 * "Scandic Fornebu FO" ""
+  mcc: "SCANDIC HOTELS"
+  sted: "Fornebu"
+  Liabilities:Kort:BankNorwegian  -1609 NOK
+  Expenses:Reise:Overnatting
+
+2026-09-15 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-09-15 * "A328 NO AES Point Dom AS" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-09-15 * "FLYTOGET 1009001 VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -276 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-09-15 * "KIWI 456 IT FORNEBU" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -73.67 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-09-15 * "SNAROEYVEIEN 36 KAFFEBAR" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -35 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-09-16 * "FLYTOGET 1009001 VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -276 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-09-16 * "JOKER LYSAKER ST." ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -25.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-09-16 * "SNAROEYVEIEN 36 KAFFEBAR" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -35 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-09-16 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-09-17 * "FYS.MED.OG REHAB POLIKLIN" ""
+  mcc: "HOSPITALS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -443 NOK
+  Expenses:Helse
+
+2026-09-18 * "CLAS OHL 2834" ""
+  mcc: "HOME SUPPLY WAREHOUSE STORES"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian    -59.9 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+2026-09-18 * "NORMAL AALESUND AMFI MOA" ""
+  mcc: "COSMETIC STORES"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -57 NOK
+  Expenses:Diverse:Husholdning
+
+2026-09-18 * "SOESTRENE GRENE AMFI MOA" ""
+  mcc: "VARIETY STORES"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -42.8 NOK
+  Expenses:Diverse:Husholdning
+
+2026-09-18 * "SpotifySE" ""
+  mcc: "CABLE/PAY TV SERVICES"
+  sted: "STOCKHOLM"
+  Liabilities:Kort:BankNorwegian        -219 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-09-19 * "Vipps*Katta i sekken" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -40 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-09-19 * "KIWI 909 FLISNES" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -1362.5 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-09-19 * "Vipps*Kiosk TAFJORD cup" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -100 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-09-19 * "Vipps*Kiosk TAFJORD cup" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -105 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-09-20 * "ALESUNDPADEL.NO" ""
+  mcc: "RECREATION SERVICES"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -645 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-09-23 * "Vipps*Emblem IL Fotball -" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -100 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-09-24 * "norwegian.co" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "4721490015"
+  Liabilities:Kort:BankNorwegian  -1368 NOK
+  Expenses:Reise:Fly
+
+2026-09-24 * "MICROSOFTXBOX GAME PASS" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "MSBILL.INFO"
+  Liabilities:Kort:BankNorwegian   -209 NOK
+  Expenses:Abonnement:Programvare
+
+2026-09-24 * "TV 2 NO O-20316172" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "BERGEN"
+  Liabilities:Kort:BankNorwegian        -399 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-09-26 * "REMA 1000 FLISNES" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -20.4 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-09-27 * "Vipps*Emblem IL Orienteri" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -20 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-09-27 * "Vipps*Emblem IL Orienteri" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-09-27 * "Vipps*Emblem IL Orienteri" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -40 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-09-27 * "Vipps*Emblem IL Orienteri" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -90 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-09-28 * "154300 EXTRA HAREID" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "HAREID"
+  Liabilities:Kort:BankNorwegian  -109.67 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-09-29 * "ENTUR FRAM APP" ""
+  mcc: "BUS LINES/CHARTER/TOUR"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -25 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-09-29 * "Vipps*Skodje IL fotball-k" ""
+  mcc: "RESTAURANTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -55 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-09-29 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -24 NOK
+  Expenses:Abonnement:Strommetjenester
+
+
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-10.xlsx
+
+2026-09-30 * "Vipps*Emblem IL Fotball -" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -250 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-01 * "AER*SPAR AASETORGET" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -48 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-10-02 * "AFTENPOSTEN AS" ""
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -928 NOK
+  Expenses:Abonnement:Aviser
+
+2026-10-03 * "STRANDAFJELLET RESTAURANT" ""
+  mcc: "RESTAURANTS"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-10-03 * "STRANDAFJELLET RESTAURANT" ""
+  mcc: "RESTAURANTS"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -153 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-10-03 * "Vipps*Stranda IL Langrenn" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -200 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-06 * "BIKESTER.NO" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "WWW.BIKESTER."
+  Liabilities:Kort:BankNorwegian  -33482 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-10-08 * "ANTHROPIC* CLAUDE SUB" "ANTHROPIC* CLAUDE SUB (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "DUBLIN 4"
+  Liabilities:Kort:BankNorwegian   -244.3 NOK
+  Expenses:Abonnement:Programvare
+
+2026-10-08 * "Scandic Seilet WEB 317" ""
+  mcc: "SCANDIC HOTELS"
+  sted: "Molde"
+  Liabilities:Kort:BankNorwegian  -4369 NOK
+  Expenses:Reise:Overnatting
+
+2026-10-09 * "PIZZART" ""
+  mcc: "RESTAURANTS"
+  sted: "MOLDE"
+  Liabilities:Kort:BankNorwegian  -1071 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-10-09 * "AER*EUROSPAR MOA" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -181.18 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-10-10 * "AANDAHLS ROSEBY HERRE" ""
+  mcc: "WOMENS READY TO WEAR STORES"
+  sted: "MOLDE"
+  Liabilities:Kort:BankNorwegian  -1200 NOK
+  Expenses:Klaer-sko
+
+2026-10-10 * "Vipps*Molde Padel 53" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-10-10 * "NORWEGIAN A" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "BAERUM"
+  Liabilities:Kort:BankNorwegian  -2931 NOK
+  Expenses:Reise:Fly
+
+2026-10-10 * "Vipps*Molde Padel 53" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -100 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-10-10 * "KIDS OUTLET MOLDE 28" ""
+  mcc: "CHILDREN/INFANTS WEAR STORES"
+  sted: "MOLDE"
+  Liabilities:Kort:BankNorwegian  -255 NOK
+  Expenses:Klaer-sko
+
+2026-10-10 * "VFI*FOLE GODT MOLDE AS" ""
+  mcc: "RESTAURANTS"
+  sted: "MOLDE"
+  Liabilities:Kort:BankNorwegian  -140 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-10-10 * "MCDROSEBY" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "MOLDE"
+  Liabilities:Kort:BankNorwegian  -82 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-10-10 * "MATCHi - 119987797" ""
+  mcc: "RECREATION SERVICES"
+  sted: "GOTEBORG"
+  Liabilities:Kort:BankNorwegian  -390 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-10-10 * "Vipps*Molde Padel 53" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-10-10 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -12 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-10-11 * "Scandic Seilet FO 317" ""
+  mcc: "SCANDIC HOTELS"
+  sted: "Molde"
+  Liabilities:Kort:BankNorwegian  -246 NOK
+  Expenses:Reise:Overnatting
+
+2026-10-11 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -119 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-10-11 * "PARKEN KULTURHUS" ""
+  mcc: "GOV'T SERV - DEFAULT"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -945 NOK
+  Expenses:Fritid:Opplevelser
+
+2026-10-12 * "norwegian.com" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "4721490015"
+  Liabilities:Kort:BankNorwegian  2531 NOK
+  Expenses:Reise:Fly
+
+2026-10-12 * "norwegian.com" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "4721490015"
+  Liabilities:Kort:BankNorwegian  1368 NOK
+  Expenses:Reise:Fly
+
+2026-10-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "OPENAI.COM"
+  Liabilities:Kort:BankNorwegian   -247.29 NOK
+  Expenses:Abonnement:Programvare
+
+2026-10-12 * "PROXYMAN LLC" ""
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "PROXYMAN.COM"
+  Liabilities:Kort:BankNorwegian   -487.59 NOK
+  Expenses:Abonnement:Programvare
+
+2026-10-12 * "FYS.MED.OG REHAB POLIKLIN" ""
+  mcc: "HOSPITALS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -443 NOK
+  Expenses:Helse
+
+2026-10-13 * "AER*KIWI 387 FORNEBUPORTE" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -116.4 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-10-13 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1388.48 NOK
+  Expenses:Reise:Overnatting
+
+2026-10-13 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-10-13 * "A328 NO AES Point Dom AS" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-10-13 * "FLYTOGET 1009001 VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -276 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-10-14 * "NOR TRONIC AS" ""
+  mcc: "CATALOG MERCHANT"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -180 NOK
+  Expenses:Diverse:Husholdning
+
+2026-10-14 * "SNAROEYVEIEN 36 KAFFEBAR" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -20 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-10-14 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-10-14 * "JOKER LYSAKER ST." ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -10 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-10-14 * "FLYTOGET 1009001 VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -276 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-10-15 * "Hoopit" ""
+  mcc: "MEMBER ORGANIZATIONS - DEF"
+  sted: "4746768466"
+  Liabilities:Kort:BankNorwegian  -200 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-15 * "Fra 39051782678" ""
+  Liabilities:Kort:BankNorwegian  22372.6 NOK
+  Assets:Overforinger
+
+2026-10-16 * "BUNNPRIS HAREID" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "HAREID"
+  Liabilities:Kort:BankNorwegian  -126.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-10-17 * "Vipps*Emblem Fotball Kios" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -30 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-17 * "Vipps*Emblem Fotball Kios" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -20 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-17 * "Vipps*Emblem Fotball Kios" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -120 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-17 * "Vipps*Emblem Fotball Kios" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-17 * "Vipps*Emblem Fotball Kios" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -20 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-18 * "Vipps*Emblem Fotball Kios" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -25 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-18 * "Vipps*Emblem Fotball Kios" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -30 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-18 * "Vipps*Emblem Fotball Kios" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -25 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-18 * "Vipps*Emblem Fotball Kios" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-18 * "Spotify P4825EAADA" ""
+  mcc: "CABLE/PAY TV SERVICES"
+  sted: "STOCKHOLM"
+  Liabilities:Kort:BankNorwegian        -219 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-10-18 * "Vipps*Emblem Fotball Kios" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -25 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-20 * "AIRBNB * HM3RS5S8MD" ""
+  mcc: "TRAVEL AGENCIES"
+  sted: "478-006-2525"
+  Liabilities:Kort:BankNorwegian  1495.63 NOK
+  Expenses:Reise:Overnatting
+
+2026-10-22 * "REMA 1000 FLISNES" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -129.13 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-10-22 * "REMA 1000 FLISNES" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -128.99 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-10-22 * "JULA NORGE AS 603" ""
+  mcc: "HOME SUPPLY WAREHOUSE STORES"
+  sted: "Alesund"
+  Liabilities:Kort:BankNorwegian    -59.8 NOK
+  Expenses:Bolig:Vedlikehold-innbo
+
+2026-10-24 * "TV 2 NO O-20316172" ""
+  mcc: "DIGITAL GOODS MEDIA – BOOKS, MOVIES, MUSIC"
+  sted: "BERGEN"
+  Liabilities:Kort:BankNorwegian        -399 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-10-24 * "Microsoft*XBOX Game Pass" ""
+  mcc: "DIGITAL GOODS – GAMES"
+  sted: "msbill.info"
+  Liabilities:Kort:BankNorwegian   -209 NOK
+  Expenses:Abonnement:Programvare
+
+2026-10-27 * "Vipps*Spleis" ""
+  mcc: "CHARITABLE/SOC SERVICE ORGS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -245 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-10-29 * "Devold Retail AS" ""
+  mcc: "MENS/WOMENS CLOTHING STORES"
+  sted: "Alesund"
+  Liabilities:Kort:BankNorwegian  -1599 NOK
+  Expenses:Klaer-sko
+
+2026-10-29 * "SPORTEN OUTLET" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "LANGEVAG"
+  Liabilities:Kort:BankNorwegian  -1399 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-10-29 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "CORK"
+  Liabilities:Kort:BankNorwegian        -24 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-10-30 * "OPERASJON DAGSVERK" ""
+  mcc: "PIECE GOODS/NOTIONS/DRY GOODS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -350 NOK
+  Expenses:Diverse:Husholdning
+
+
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-11.xlsx
+
+2026-10-31 * "Vipps*Alesund Fotball AS" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-10-31 * "LEVIS STORE L19 AALESUND" ""
+  mcc: "MENS/WOMENS CLOTHING STORES"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -1108 NOK
+  Expenses:Klaer-sko
+
+2026-10-31 * "BYNORDIQ AB" "BYNORDIQ AB (-12255 SEK)"
+  mcc: "HOTELS/MOTELS/RESORTS"
+  sted: "YSTAD"
+  Liabilities:Kort:BankNorwegian  -11827.09 NOK
+  Expenses:Reise:Overnatting
+
+2026-10-31 * "Vipps*AaFK - Aalesunds FK" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -95 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-10-31 * "Vipps*AaFK - Aalesunds FK" ""
+  mcc: "COMMERCIAL/PRO SPORTS"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -20 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-10-31 * "INTERSPORT RONG" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -1084.3 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-11-01 * "Zalando Payments GmbH" ""
+  mcc: "DEPARTMENT STORES"
+  sted: "Berlin"
+  Liabilities:Kort:BankNorwegian  -4731 NOK
+  Expenses:Klaer-sko
+
+2026-11-02 * "AFTENPOSTEN AS" ""
+  mcc: "CONTINUITY/SUBSCRIPTION MERCHT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -898.06 NOK
+  Expenses:Abonnement:Aviser
+
+2026-11-02 * "INVITE* TROLLCUP" ""
+  mcc: "RECREATION SERVICES"
+  sted: "FJERDINGBY"
+  Liabilities:Kort:BankNorwegian  -1800 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-11-02 * "COLOSSEUM TANNL" ""
+  mcc: "DENTISTS/ORTHODONTISIS"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -1121 NOK
+  Expenses:Helse
+
+2026-11-03 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-11-03 * "KIWI 456 IT FORNEBU 70800" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -79.9 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-11-03 * "FLYTOGET 1009001 VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -276 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-11-03 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1396.12 NOK
+  Expenses:Reise:Overnatting
+
+2026-11-03 * "A328 NO AES Point Dom AS" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-11-04 * "FLYTOGET 1009001 VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -276 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-11-04 * "NOR TRONIC AS" ""
+  mcc: "CATALOG MERCHANT"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -180 NOK
+  Expenses:Diverse:Husholdning
+
+2026-11-04 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-11-05 * "Vipps*Emblem IL Orienteri" ""
+  mcc: "MEMBER CLUBS/SPORT/REC/GOLF"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Barn:Aktiviteter
+
+2026-11-06 * "BB-CANON EU" ""
+  mcc: "CAMERA  PHOTO SUPPLY STORE"
+  sted: "AMSTELVEEN"
+  Liabilities:Kort:BankNorwegian  -2499.5 NOK
+  Expenses:Diverse:Elektronikk
+
+2026-11-07 * "Vipps*Color Line Stadion" ""
+  mcc: "MISC GENERAL MERCHANDISE"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -130 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-11-08 * "ANTHROPIC* CLAUDE SUB" "ANTHROPIC* CLAUDE SUB (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "DUBLIN 4"
+  Liabilities:Kort:BankNorwegian   -240.58 NOK
+  Expenses:Abonnement:Programvare
+
+2026-11-09 * "norwegian.co" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "4721490015"
+  Liabilities:Kort:BankNorwegian  -3260 NOK
+  Expenses:Reise:Fly
+
+2026-11-10 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -12 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-11-11 * "INVITE* TROLLCUP" ""
+  mcc: "RECREATION SERVICES"
+  sted: "FJERDINGBY"
+  Liabilities:Kort:BankNorwegian  200 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-11-11 * "FINNAnker PowerPort 6" ""
+  mcc: "CAR  TRUCK DEALERS/NEW/USED"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -228 NOK
+  Expenses:Diverse:Finn-kjop
+
+2026-11-11 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "80056952"
+  Liabilities:Kort:BankNorwegian        -119 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-11-12 * "Q*FYNDIQ.SE" ""
+  mcc: "DEPARTMENT STORES"
+  sted: "STOCKHOLM"
+  Liabilities:Kort:BankNorwegian  -225 NOK
+  Expenses:Diverse:Husholdning
+
+2026-11-12 * "OPENAI *CHATGPT SUBSCR" "OPENAI *CHATGPT SUBSCR (-25 USD)"
+  mcc: "COMPUTER SOFTWARE STORES"
+  sted: "OPENAI.COM"
+  Liabilities:Kort:BankNorwegian   -243.45 NOK
+  Expenses:Abonnement:Programvare
+
+2026-11-14 * "SVEA*RACKETSPESIAL" ""
+  mcc: "SPORTING GOODS STORES"
+  sted: "SOLNA"
+  Liabilities:Kort:BankNorwegian  -2216 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-11-14 * "PARKEN KULTURHUS" ""
+  mcc: "GOV'T SERV - DEFAULT"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -700 NOK
+  Expenses:Fritid:Opplevelser
+
+2026-11-15 * "Fra 39051782678" ""
+  Liabilities:Kort:BankNorwegian  51150.43 NOK
+  Assets:Overforinger
+
+2026-11-15 * "KOMPLETT.NO YRHBIFQ1761AX" ""
+  mcc: "ELECTRONICS STORES"
+  sted: "SANDEFJORD"
+  Liabilities:Kort:BankNorwegian  -999 NOK
+  Expenses:Diverse:Elektronikk
+
+2026-11-17 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-11-17 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-11-17 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -46 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-11-17 * "FLYTOGET 1009001 VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -276 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-11-17 * "AER*KIWI 387 FORNEBUPORTE" ""
+  mcc: "GROCERY STORES/SUPERMARKETS"
+  sted: "LYSAKER"
+  Liabilities:Kort:BankNorwegian  -38.21 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-11-17 * "A328 NO AES Point Dom AS" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-11-17 * "SNAROEYVEIEN 36 KAFFEBAR" ""
+  mcc: "FAST FOOD RESTAURANTS"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -29 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-11-17 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "RADISSON BLU"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1380.82 NOK
+  Expenses:Reise:Overnatting
+
+2026-11-18 * "NOR TRONIC AS" ""
+  mcc: "CATALOG MERCHANT"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -180 NOK
+  Expenses:Diverse:Husholdning
+
+2026-11-18 * "FLYTOGET 1009001 VI" ""
+  mcc: "PASSENGER RAILWAYS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -276 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-11-18 * "RUTERAPPEN" ""
+  mcc: "LOCAL COMMUTER TRANSPORT"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-11-18 * "Spotify P495D544F3" ""
+  mcc: "CABLE/PAY TV SERVICES"
+  sted: "STOCKHOLM"
+  Liabilities:Kort:BankNorwegian        -219 NOK
+  Expenses:Abonnement:Strommetjenester
+
+2026-11-21 * "Zalando Payments GmbH" ""
+  mcc: "DEPARTMENT STORES"
+  sted: "Berlin"
+  Liabilities:Kort:BankNorwegian  1009 NOK
+  Expenses:Klaer-sko
+
+2026-11-21 * "PROSHOP.NO" ""
+  mcc: "COMPUTERS/PERIPHERALS/SOFTWARE"
+  sted: "BO I TELEMARK"
+  Liabilities:Kort:BankNorwegian  -4106 NOK
+  Expenses:Diverse:Elektronikk
+
+2026-11-21 * "ALESUNDPADEL.NO" ""
+  mcc: "RECREATION SERVICES"
+  sted: "ALESUND"
+  Liabilities:Kort:BankNorwegian  -645 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-11-21 * "Vipps*Moonlight" ""
+  mcc: "ELECTRONICS STORES"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -674 NOK
+  Expenses:Diverse:Vipps-ukjent
+
+2026-11-22 * "BAMBUSA AS" ""
+  mcc: "SHOE STORES"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -1624 NOK
+  Expenses:Klaer-sko
+
+2026-11-24 * "MICROSOFTXBOX GAME PASS" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "MSBILL.INFO"
+  Liabilities:Kort:BankNorwegian   -209 NOK
+  Expenses:Abonnement:Programvare
+
+2026-11-25 * "NORWEGIAN AI" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "OSL"
+  Liabilities:Kort:BankNorwegian  -3260 NOK
+  Expenses:Reise:Fly
+
+2026-11-25 * "NORWEGIAN AI" ""
+  mcc: "Norwegian Air Shuttle"
+  sted: "OSL"
+  Liabilities:Kort:BankNorwegian  -3260 NOK
+  Expenses:Reise:Fly
+
+2026-11-28 * "STRANDAFJELLET SKISENTER" ""
+  mcc: "TOURIST ATTRACTIONS AND XHBT"
+  sted: "STRANDA"
+  Liabilities:Kort:BankNorwegian  -13926 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-11-29 * "APPLE.COM/BILL" ""
+  mcc: "DIGITAL GOODS – LARGE DIGITAL GOODS MERCHANT"
+  sted: "CORK"
+  Liabilities:Kort:BankNorwegian        -24 NOK
+  Expenses:Abonnement:Strommetjenester
+
+
+**** inbox/banknorwegian/kontoutskrift-00202623001-2026-12-01--2026-12-06.xlsx
+
+2026-11-30 * "VERTICAL PLAYGROUND AS" ""
+  mcc: "Sporting Goods Stores"
+  sted: "4772423761"
+  Liabilities:Kort:BankNorwegian  -6701 NOK
+  Expenses:Fritid:Sport-friluft
+
+2026-11-30 * "AER*EUROSPAR BLINDHEIM" ""
+  mcc: "Grocery Stores, Supermarkets"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -300 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-12-01 * "RADISSON BLU OSLO PARK FO" ""
+  mcc: "SAS HOTELS"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -1220.18 NOK
+  Expenses:Reise:Overnatting
+
+2026-12-01 * "KIWI 456 IT FORNEBU 70800" ""
+  mcc: "Grocery Stores, Supermarkets"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -120.5 NOK
+  Expenses:Mat:Dagligvarer
+
+2026-12-01 * "FLYTOGET 1009001 VI" ""
+  mcc: "Passenger Railways"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -276 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-12-01 * "ENTUR FRAM APP" ""
+  mcc: "Bus Lines, Including Charters, Tour"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -25 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-12-01 * "RUTERAPPEN" ""
+  mcc: "Local/Suburban Commuter Passenger Tr"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-12-01 * "A328 NO AES Point Dom AS" ""
+  mcc: "Fast Food Restaurants"
+  sted: "Giske"
+  Liabilities:Kort:BankNorwegian  -39 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-12-02 * "FLYTOGET 1009001 VI" ""
+  mcc: "Passenger Railways"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -276 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-12-02 * "AFTENPOSTEN AS" ""
+  mcc: "Direct Marketing – Continuity/Subscr"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -897.07 NOK
+  Expenses:Abonnement:Aviser
+
+2026-12-02 * "NOR TRONIC AS" ""
+  mcc: "Direct Marketing – Catalog Merchant"
+  sted: "STAVANGER"
+  Liabilities:Kort:BankNorwegian  -180 NOK
+  Expenses:Diverse:Husholdning
+
+2026-12-02 * "SNAROEYVEIEN 36 KAFFEBAR" ""
+  mcc: "Fast Food Restaurants"
+  sted: "FORNEBU"
+  Liabilities:Kort:BankNorwegian  -30 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-12-02 * "RUTERAPPEN" ""
+  mcc: "Local/Suburban Commuter Passenger Tr"
+  sted: "OSLO"
+  Liabilities:Kort:BankNorwegian  -43.7 NOK
+  Expenses:Reise:Kollektiv-tog
+
+2026-12-04 * "PIANO" ""
+  mcc: "Drinking Places (Alcoholic Beverages"
+  sted: "AALESUND"
+  Liabilities:Kort:BankNorwegian  -136 NOK
+  Expenses:Mat:Restaurant-kafe
+
+2026-12-04 * "Vipps*FRAM app" ""
+  mcc: "Bus Lines, Including Charters, Tour"
+  sted: "Oslo"
+  Liabilities:Kort:BankNorwegian  -50 NOK
+  Expenses:Reise:Kollektiv-tog
 
 
 **** inbox/sbm-2026/39052030653.csv

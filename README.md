@@ -57,6 +57,7 @@ SELECT payee, sum(number) WHERE account ~ 'Abonnement' GROUP BY payee ORDER BY s
 
 ## Known gaps
 
-- Card data (Trumf invoices, Bank Norwegian export) is only imported up to mid-June/July 2026; the card payments after that sit in `Assets:Overforinger` until the matching card exports are imported.
+- Trumf invoices are only imported up to June 2026; the Trumf payments after that sit in `Assets:Overforinger` until the invoices are imported.
+- Bank Norwegian: monthly statements (`Faktura`/`Transaksjoner → Last ned som Excel`, URL `/minside/Transactions/Statement?accountNo=…&year=…&month=…&ft=excel`) go in `inbox/banknorwegian/`. They have no balances, so the opening balance is derived and only the closing balance in `accounts.beancount` is checked.
 - Marianne's own account (3905 17 82651) is not tracked; money from it shows as `Income:Overforing:Marianne`.
 - Bank Norwegian has no balance in the export, so there's no automatic balance check for that card.
