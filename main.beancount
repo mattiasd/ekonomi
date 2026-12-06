@@ -1,0 +1,15 @@
+;; Familieøkonomi - Beancount ledger
+;;
+;;   bean-check main.beancount     # validate (balances, unknown accounts, ...)
+;;   fava main.beancount           # web UI on http://localhost:5000
+;;
+;; Transactions flagged "!" are uncategorised or need a look; fix them by
+;; editing the posting here, or add a rule to rules.py so future imports get it.
+
+option "title" "Familieøkonomi"
+option "operating_currency" "NOK"
+option "render_commas" "TRUE"
+
+
+include "accounts.beancount"
+include "ledger/*.beancount"

@@ -1,0 +1,6 @@
+# Raw exports contain full account numbers - versioning them is optional
+inbox/
+documents/
+.venv/
+__pycache__/
+*.pyc

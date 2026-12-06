@@ -1,0 +1,6 @@
+beancount>=3.2
+beangulp>=0.2
+beanquery
+fava>=1.30
+pdfplumber
+openpyxl
