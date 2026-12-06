@@ -53,11 +53,22 @@ Only changed rows are written to `overrides.csv` (keyed by the transaction's sta
 2026-07-10..2026-07-16;;ferie;Sommerferie Åre
 ```
 
+## Payslips
+
+Ametra payslips arrive as password-protected PDFs (password: fødselsnummer). Save them to `inbox/lonnsslip/` and decrypt them yourself, since the password should never go into a script or a file:
+
+```sh
+cd inbox/lonnsslip
+read -s FNR; for f in loennslipp-*.pdf; do qpdf --password="$FNR" --decrypt "$f" "open-$f"; done; unset FNR
+```
+
+Each decrypted payslip splits the net pay into salary components (`Income:Lonn:Ametra:*`), tax (`Expenses:Skatt:Forskuddstrekk`) and travel reimbursement (`Expenses:Jobbutlegg:Refusjon`, which offsets `Expenses:Jobbutlegg`). The bank deposit is matched to it automatically. `Assets:Lonn-clearing` is 0 when every salary payment has its payslip.
+
 ## Jobbutlegg and holidays
 
 Travel bought on the Bank Norwegian card (flights, hotels, trains/buses, taxis), and weekday meals there in Oslo/Fornebu/Lysaker/Gardermoen/Vigra, are treated as work and booked to `Expenses:Jobbutlegg:*` with tag `#jobbutlegg`. Foreign-currency purchases are excluded (likely holiday). Tag a transaction or a date range `ferie` to move it to `Expenses:Ferie:*` instead. The rules are in `postprocess.py`.
 
-The reimbursements arrive inside the salary, so they aren't split out. To see private spending, exclude `Expenses:Jobbutlegg` in Fava (filter `-account:"Jobbutlegg"`).
+Reimbursements come from the payslips (`Expenses:Jobbutlegg:Refusjon`), so the balance of `Expenses:Jobbutlegg` is what you have paid for work and not (yet) got back. To see private spending, exclude `Expenses:Jobbutlegg` in Fava (filter `-account:"Jobbutlegg"`).
 
 ## How it is organised
 

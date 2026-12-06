@@ -1326,6 +1326,28 @@
 2026-02-14 balance Liabilities:Kort:Trumf                          -19309.56 NOK
 
 
+**** inbox/lonnsslip/open-loennslipp-01.pdf
+
+2026-02-20 * "AMETRA AS" "Lønn: 12 - Februar 2026, arbeid januar"
+  lonnsslipp: "12 - Februar 2026, arbeid januar"
+  Assets:Lonn-clearing            47444.98 NOK
+  Income:Lonn:Ametra:Fastlonn    -40675.00 NOK
+  Income:Lonn:Ametra:Provisjon   -16643.00 NOK
+  Income:Lonn:Ametra:Diett-bil    -1076.40 NOK
+  Expenses:Jobbutlegg:Refusjon    -6737.58 NOK
+  Income:Lonn:Ametra:Tillegg      -1400.00 NOK
+  Expenses:Skatt:Forskuddstrekk   19087.00 NOK
+
+
+**** inbox/lonnsslip/open-loennslipp-02.pdf
+
+2026-02-24 * "AMETRA AS" "Lønn: 14 - Februar 2026, rest Mattias"
+  lonnsslipp: "14 - Februar 2026, rest Mattias"
+  Assets:Lonn-clearing            19739.00 NOK
+  Income:Lonn:Ametra:Fastlonn    -40675.00 NOK
+  Expenses:Skatt:Forskuddstrekk   20936.00 NOK
+
+
 **** inbox/banknorwegian/kontoutskrift-00202623001-2026-02.xlsx
 
 2026-02-02 * "AES POINT DOM A328" "" #jobbutlegg
@@ -1890,6 +1912,19 @@
   Expenses:Mat:Dagligvarer
 
 2026-03-14 balance Liabilities:Kort:Trumf                          -46554.82 NOK
+
+
+**** inbox/lonnsslip/open-loennslipp-03.pdf
+
+2026-03-20 * "AMETRA AS" "Lønn: 15 - Mars 2026, arbeid februar"
+  lonnsslipp: "15 - Mars 2026, arbeid februar"
+  Assets:Lonn-clearing            68917.00 NOK
+  Income:Lonn:Ametra:Fastlonn    -81350.00 NOK
+  Income:Lonn:Ametra:Provisjon   -14331.00 NOK
+  Income:Lonn:Ametra:Diett-bil    -1886.00 NOK
+  Expenses:Jobbutlegg:Refusjon    -8902.00 NOK
+  Income:Lonn:Ametra:Tillegg      -1400.00 NOK
+  Expenses:Skatt:Forskuddstrekk   38952.00 NOK
 
 
 **** inbox/banknorwegian/kontoutskrift-00202623001-2026-03.xlsx
@@ -2714,6 +2749,19 @@
 2026-04-16 balance Liabilities:Kort:Trumf                          -40426.49 NOK
 
 
+**** inbox/lonnsslip/open-loennslipp-04.pdf
+
+2026-04-20 * "AMETRA AS" "Lønn: 17 - April 2026, arbeid mars"
+  lonnsslipp: "17 - April 2026, arbeid mars"
+  Assets:Lonn-clearing            71899.50 NOK
+  Income:Lonn:Ametra:Fastlonn    -81350.00 NOK
+  Income:Lonn:Ametra:Provisjon   -23375.00 NOK
+  Income:Lonn:Ametra:Diett-bil    -1088.60 NOK
+  Expenses:Jobbutlegg:Refusjon    -9000.90 NOK
+  Income:Lonn:Ametra:Tillegg      -1400.00 NOK
+  Expenses:Skatt:Forskuddstrekk   44315.00 NOK
+
+
 **** inbox/banknorwegian/kontoutskrift-00202623001-2026-04.xlsx
 
 2026-03-31 * "NMB*AreBjornen Skidcen" "NMB*AreBjornen Skidcen (-249 SEK)"
@@ -3403,6 +3451,18 @@
   Expenses:Mat:Dagligvarer
 
 2026-05-16 balance Liabilities:Kort:Trumf                          -21680.20 NOK
+
+
+**** inbox/lonnsslip/open-loennslipp-05.pdf
+
+2026-05-20 * "AMETRA AS" "Lønn: 19 - Mai 2026, arbeid april"
+  lonnsslipp: "19 - Mai 2026, arbeid april"
+  Assets:Lonn-clearing            73611.30 NOK
+  Income:Lonn:Ametra:Fastlonn    -81350.00 NOK
+  Income:Lonn:Ametra:Provisjon   -18369.00 NOK
+  Expenses:Jobbutlegg:Refusjon   -13319.30 NOK
+  Income:Lonn:Ametra:Tillegg      -1400.00 NOK
+  Expenses:Skatt:Forskuddstrekk   40827.00 NOK
 
 
 **** inbox/banknorwegian/kontoutskrift-00202623001-2026-05.xlsx
@@ -4217,6 +4277,21 @@
 2026-06-16 balance Liabilities:Kort:Trumf                          -23396.37 NOK
 
 
+**** inbox/lonnsslip/open-loennslipp-06.pdf
+
+2026-06-19 * "AMETRA AS" "Lønn: 21 - Juni 2026, feriepenger og bonus"
+  lonnsslipp: "21 - Juni 2026, feriepenger og bonus"
+  Assets:Lonn-clearing             74200.34 NOK
+  Income:Lonn:Ametra:Fastlonn      12515.38 NOK
+  Income:Lonn:Ametra:Bonus        -81350.00 NOK
+  Income:Lonn:Ametra:Provisjon    -19822.00 NOK
+  Income:Lonn:Ametra:Feriepenger   -9762.00 NOK
+  Income:Lonn:Ametra:Diett-bil     -2447.20 NOK
+  Expenses:Jobbutlegg:Refusjon    -11710.52 NOK
+  Income:Lonn:Ametra:Tillegg       -1400.00 NOK
+  Expenses:Skatt:Forskuddstrekk    39776.00 NOK
+
+
 **** inbox/banknorwegian/kontoutskrift-00202623001-2026-06.xlsx
 
 2026-05-31 * "ENTUR FRAM APP" "" #jobbutlegg
@@ -4732,6 +4807,19 @@
   id: "9fb8288e"
   Liabilities:Kort:BankNorwegian      -241.26 NOK
   Expenses:Gebyrer:Kredittkortrenter
+
+
+**** inbox/lonnsslip/open-loennslipp-07.pdf
+
+2026-07-20 * "AMETRA AS" "Lønn: 23 - Juli 2026, arbeid juni"
+  lonnsslipp: "23 - Juli 2026, arbeid juni"
+  Assets:Lonn-clearing            71829.65 NOK
+  Income:Lonn:Ametra:Fastlonn    -81350.00 NOK
+  Income:Lonn:Ametra:Provisjon   -19661.00 NOK
+  Income:Lonn:Ametra:Diett-bil     -874.00 NOK
+  Expenses:Jobbutlegg:Refusjon   -10174.65 NOK
+  Income:Lonn:Ametra:Tillegg      -1400.00 NOK
+  Expenses:Skatt:Forskuddstrekk   41630.00 NOK
 
 
 **** inbox/banknorwegian/kontoutskrift-00202623001-2026-07.xlsx
@@ -5435,6 +5523,16 @@
   Expenses:Bolig:Vedlikehold-innbo
 
 
+**** inbox/lonnsslip/open-loennslipp-08.pdf
+
+2026-08-20 * "AMETRA AS" "Lønn: 25 - August 2026, arbeid juli"
+  lonnsslipp: "25 - August 2026, arbeid juli"
+  Assets:Lonn-clearing            51725.00 NOK
+  Income:Lonn:Ametra:Fastlonn    -81350.00 NOK
+  Income:Lonn:Ametra:Tillegg      -1400.00 NOK
+  Expenses:Skatt:Forskuddstrekk   31025.00 NOK
+
+
 **** inbox/banknorwegian/kontoutskrift-00202623001-2026-08.xlsx
 
 2026-07-31 * "APENT BAKERI DA" "" #jobbutlegg
@@ -5819,6 +5917,18 @@
   id: "7a1ae734"
   Liabilities:Kort:BankNorwegian  -2531 NOK
   Expenses:Jobbutlegg:Fly
+
+
+**** inbox/lonnsslip/open-loennslipp-09.pdf
+
+2026-09-18 * "AMETRA AS" "Lønn: 27 - September 2026, arbeid august"
+  lonnsslipp: "27 - September 2026, arbeid august"
+  Assets:Lonn-clearing            62542.16 NOK
+  Income:Lonn:Ametra:Fastlonn    -81350.00 NOK
+  Income:Lonn:Ametra:Diett-bil    -1596.40 NOK
+  Expenses:Jobbutlegg:Refusjon    -9381.76 NOK
+  Income:Lonn:Ametra:Tillegg      -1400.00 NOK
+  Expenses:Skatt:Forskuddstrekk   31186.00 NOK
 
 
 **** inbox/banknorwegian/kontoutskrift-00202623001-2026-09.xlsx
@@ -6254,6 +6364,19 @@
   id: "80bcbc84"
   Liabilities:Kort:BankNorwegian        -24 NOK
   Expenses:Abonnement:Strommetjenester
+
+
+**** inbox/lonnsslip/open-loennslipp-10.pdf
+
+2026-10-20 * "AMETRA AS" "Lønn: 29 - Oktober 2026, arbeid september"
+  lonnsslipp: "29 - Oktober 2026, arbeid september"
+  Assets:Lonn-clearing            79664.78 NOK
+  Income:Lonn:Ametra:Fastlonn    -81350.00 NOK
+  Income:Lonn:Ametra:Tillegg      -1400.00 NOK
+  Expenses:Jobbutlegg:Refusjon   -12679.08 NOK
+  Income:Lonn:Ametra:Diett-bil    -2665.70 NOK
+  Income:Lonn:Ametra:Provisjon   -27812.00 NOK
+  Expenses:Skatt:Forskuddstrekk   46242.00 NOK
 
 
 **** inbox/banknorwegian/kontoutskrift-00202623001-2026-10.xlsx
@@ -6703,6 +6826,17 @@
   id: "121d1356"
   Liabilities:Kort:BankNorwegian  -350 NOK
   Expenses:Diverse:Husholdning
+
+
+**** inbox/lonnsslip/open-loennslipp-11.pdf
+
+2026-11-20 * "AMETRA AS" "Lønn: 31 - November 2026, arbeid oktober"
+  lonnsslipp: "31 - November 2026, arbeid oktober"
+  Assets:Lonn-clearing            68269.00 NOK
+  Income:Lonn:Ametra:Fastlonn    -81350.00 NOK
+  Income:Lonn:Ametra:Provisjon   -35611.00 NOK
+  Income:Lonn:Ametra:Tillegg      -1400.00 NOK
+  Expenses:Skatt:Forskuddstrekk   50092.00 NOK
 
 
 **** inbox/banknorwegian/kontoutskrift-00202623001-2026-11.xlsx
@@ -7251,9 +7385,9 @@
   Assets:Barn:Iver-30653  -80 NOK
   Expenses:Barn:Iver
 
-2026-04-22 * "Iver Foss-Dahlberg" ""
+2026-04-22 * "Simon Akslen" ""
   motkonto: "39911362876"
-  id: "d41af3dd"
+  id: "f219ce71"
   Assets:Barn:Iver-30653       50 NOK
   Income:Barn:Gaver-inntekter
 
@@ -7295,15 +7429,15 @@
   Assets:Barn:Iver-30653  -10 NOK
   Expenses:Barn:Iver
 
-2026-05-04 * "Iver Foss-Dahlberg" ""
+2026-05-04 * "Bente Liavåg Larsen" ""
   motkonto: "53541014868"
-  id: "7ca1fa51"
+  id: "40bd86b8"
   Assets:Barn:Iver-30653       300 NOK
   Income:Barn:Gaver-inntekter
 
-2026-05-04 * "Iver Foss-Dahlberg" ""
+2026-05-04 * "Arild Oskar Foss" ""
   motkonto: "91001380104"
-  id: "c505c2a6"
+  id: "7a9a1ffd"
   Assets:Barn:Iver-30653       40 NOK
   Income:Barn:Gaver-inntekter
 
@@ -7317,9 +7451,9 @@
   Assets:Barn:Iver-30653  -80 NOK
   Expenses:Barn:Iver
 
-2026-06-05 * "Iver Foss-Dahlberg" ""
+2026-06-05 * "Marianne Foss" ""
   motkonto: "39051782651"
-  id: "20a7ed36"
+  id: "4a7e9e15"
   Assets:Barn:Iver-30653       200 NOK
   Income:Barn:Gaver-inntekter
 
@@ -7328,15 +7462,15 @@
   Assets:Barn:Iver-30653  -27.38 NOK
   Expenses:Barn:Iver
 
-2026-06-08 * "Iver Foss-Dahlberg" ""
+2026-06-08 * "Torkil Mittet Kaldhussæter" ""
   motkonto: "12255755232"
-  id: "84a82fa6"
+  id: "d1a6a7ef"
   Assets:Barn:Iver-30653       10 NOK
   Income:Barn:Gaver-inntekter
 
-2026-06-12 * "Iver Foss-Dahlberg" ""
+2026-06-12 * "Martin Junior Sætre Larsen" ""
   motkonto: "12249146267"
-  id: "53661a01"
+  id: "3a5ceb0f"
   Assets:Barn:Iver-30653       22 NOK
   Income:Barn:Gaver-inntekter
 
@@ -7385,15 +7519,15 @@
   Assets:Barn:Iver-30653  -20 NOK
   Expenses:Barn:Iver
 
-2026-08-10 * "Iver Foss-Dahlberg" ""
+2026-08-10 * "Jon Husevåg" ""
   motkonto: "39052022073"
-  id: "7e2404fe"
+  id: "a627d452"
   Assets:Barn:Iver-30653       94 NOK
   Income:Barn:Gaver-inntekter
 
-2026-08-10 * "Iver Foss-Dahlberg" ""
+2026-08-10 * "Torkil Mittet Kaldhussæter" ""
   motkonto: "12255755232"
-  id: "79a721b8"
+  id: "1773868d"
   Assets:Barn:Iver-30653       94 NOK
   Income:Barn:Gaver-inntekter
 
@@ -7433,9 +7567,9 @@
   Assets:Barn:Iver-30653  -20 NOK
   Expenses:Barn:Iver
 
-2026-09-29 * "Iver Foss-Dahlberg" ""
+2026-09-29 * "Daniel Ekornås Skarmyr" ""
   motkonto: "65501217624"
-  id: "365c8885"
+  id: "4d6b9b45"
   Assets:Barn:Iver-30653       8 NOK
   Income:Barn:Gaver-inntekter
 
@@ -8079,9 +8213,9 @@
   Assets:Barn:Linus-30742  460 NOK
   Assets:Overforinger
 
-2026-07-27 * "Linus Fredrik Foss-Dahlberg" ""
+2026-07-27 * "Marianne Foss" ""
   motkonto: "39051782651"
-  id: "b7fa0891"
+  id: "70ffcd8d"
   Assets:Barn:Linus-30742      300 NOK
   Income:Barn:Gaver-inntekter
 
@@ -8173,9 +8307,9 @@
   Assets:Barn:Linus-30742  -30 NOK
   Expenses:Barn:Linus
 
-2026-11-02 * "Linus Fredrik Foss-Dahlberg" ""
+2026-11-02 * "Simon Akslen" ""
   motkonto: "39911362876"
-  id: "7067b689"
+  id: "34e116cf"
   Assets:Barn:Linus-30742      2 NOK
   Income:Barn:Gaver-inntekter
 
@@ -11106,9 +11240,9 @@
   Assets:SBM:Felleskonto  -60 NOK
   Assets:Overforinger
 
-2026-10-20 * "Felleskonto" "Sykkel"
+2026-10-20 * "Overføring fra konto 3905 17 82651" "Sykkel"
   motkonto: "39051782651"
-  id: "06603e8f"
+  id: "0cf2608f"
   Assets:SBM:Felleskonto      30000 NOK
   Income:Overforing:Marianne
 
@@ -11536,11 +11670,11 @@
   Assets:SBM:Lonnskonto  -12000 NOK
   Assets:Overforinger
 
-2026-01-20 * "Mattias Peter Dahlberg" ""
+2026-01-20 * "Lønn fra Ametra As" ""
   motkonto: "15202182949"
-  id: "4ec8ce53"
+  id: "d793cdd7"
   Assets:SBM:Lonnskonto  37127.31 NOK
-  Income:Lonn
+  Income:Lonn:Ametra
 
 2026-01-20 * "Overføring til Felleskonto" "Fellesoverføring Mattias"
   motkonto: "39052755666"
@@ -11576,9 +11710,9 @@
   Assets:SBM:Lonnskonto      -750 NOK
   Expenses:Abonnement:Mobil
 
-2026-02-13 * "Mattias Peter Dahlberg" ""
+2026-02-13 * "Ole Kristian Kristiansen" ""
   motkonto: "18001546550"
-  id: "765a5457"
+  id: "ba7e5e61"
   Assets:SBM:Lonnskonto          500 NOK
   Expenses:Fritid:Sport-friluft
 
@@ -11606,9 +11740,9 @@
   Assets:SBM:Lonnskonto  35000 NOK
   Assets:Overforinger
 
-2026-02-19 * "Mattias Peter Dahlberg" ""
+2026-02-19 * "Hege Kristine Foerster" ""
   motkonto: "66340809565"
-  id: "f8c71fb0"
+  id: "0ae1af37"
   Assets:SBM:Lonnskonto     1500 NOK
   Income:Tilbakebetalinger
 
@@ -11624,39 +11758,39 @@
   Assets:SBM:Lonnskonto   -14000 NOK
   Assets:Nordnet:Pensjon
 
-2026-02-20 * "Mattias Peter Dahlberg" ""
+2026-02-20 * "Lønn fra Ametra As" ""
   motkonto: "15202182949"
-  id: "56fcec90"
+  id: "655d10c7"
   Assets:SBM:Lonnskonto  47444.98 NOK
-  Income:Lonn
+  Assets:Lonn-clearing
 
-2026-02-24 * "Mattias Peter Dahlberg" ""
+2026-02-24 * "Lønn fra Ametra As" ""
   motkonto: "15202182949"
-  id: "ae861cf0"
+  id: "40dc802d"
   Assets:SBM:Lonnskonto  19739 NOK
-  Income:Lonn
+  Assets:Lonn-clearing
 
-2026-03-02 * "Mattias Peter Dahlberg" ""
+2026-03-02 * "Arild Oskar Foss" ""
   motkonto: "91001380104"
-  id: "6f084742"
+  id: "59ef9c1e"
   Assets:SBM:Lonnskonto     140 NOK
   Income:Tilbakebetalinger
 
-2026-03-02 * "Mattias Peter Dahlberg" ""
+2026-03-02 * "Aashild Nerhus Foss" ""
   motkonto: "65431039405"
-  id: "a50392e3"
+  id: "9c664639"
   Assets:SBM:Lonnskonto          120 NOK
   Expenses:Diverse:Vipps-ukjent
 
-2026-03-03 * "Mattias Peter Dahlberg" ""
+2026-03-03 * "Mathias Hungnes Aass" ""
   motkonto: "39052719546"
-  id: "7f225cf6"
+  id: "248c7039"
   Assets:SBM:Lonnskonto     2000 NOK
   Income:Tilbakebetalinger
 
-2026-03-09 * "Mattias Peter Dahlberg" ""
+2026-03-09 * "Marita Krøvel" ""
   motkonto: "39102309549"
-  id: "74ff0ba9"
+  id: "3860f42a"
   Assets:SBM:Lonnskonto     100 NOK
   Income:Tilbakebetalinger
 
@@ -11666,9 +11800,9 @@
   Assets:SBM:Lonnskonto  200 NOK
   Assets:Overforinger
 
-2026-03-09 * "Mattias Peter Dahlberg" ""
+2026-03-09 * "Trond Peder Stavseng" ""
   motkonto: "39011014481"
-  id: "80b7a108"
+  id: "99f94a5a"
   Assets:SBM:Lonnskonto     100 NOK
   Income:Tilbakebetalinger
 
@@ -11702,11 +11836,11 @@
   Assets:SBM:Lonnskonto   -14000 NOK
   Assets:Nordnet:Pensjon
 
-2026-03-20 * "Mattias Peter Dahlberg" ""
+2026-03-20 * "Lønn fra Ametra As" ""
   motkonto: "15202182949"
-  id: "693dccbf"
+  id: "62f29512"
   Assets:SBM:Lonnskonto  68917 NOK
-  Income:Lonn
+  Assets:Lonn-clearing
 
 2026-03-20 ! "Til konto: 3910 55 05683" ""
   motkonto: "39105505683"
@@ -11720,9 +11854,9 @@
   Assets:SBM:Lonnskonto  -12000 NOK
   Assets:Overforinger
 
-2026-03-23 * "Mattias Peter Dahlberg" ""
+2026-03-23 * "Arild Oskar Foss" ""
   motkonto: "91001380104"
-  id: "4e28d66d"
+  id: "059e8f5d"
   Assets:SBM:Lonnskonto  3000 NOK
   Income:Gaver
 
@@ -11737,15 +11871,15 @@
   Assets:SBM:Lonnskonto  500 NOK
   Income:Salg:Finn
 
-2026-03-27 * "Mattias Peter Dahlberg" ""
+2026-03-27 * "Magni Sæter Stavseng" ""
   motkonto: "39001337665"
-  id: "4541c61b"
+  id: "bb32615c"
   Assets:SBM:Lonnskonto     100 NOK
   Income:Tilbakebetalinger
 
-2026-03-27 * "Mattias Peter Dahlberg" ""
+2026-03-27 * "Erlend Are Larsen" ""
   motkonto: "39101946596"
-  id: "820f1904"
+  id: "41c297c6"
   Assets:SBM:Lonnskonto     100 NOK
   Income:Tilbakebetalinger
 
@@ -11785,11 +11919,11 @@
   Assets:SBM:Lonnskonto  -71589.34 NOK
   Assets:Overforinger
 
-2026-04-20 * "Mattias Peter Dahlberg" ""
+2026-04-20 * "Lønn fra Ametra As" ""
   motkonto: "15202182949"
-  id: "d1c6cedb"
+  id: "876a6ffd"
   Assets:SBM:Lonnskonto  71899.5 NOK
-  Income:Lonn
+  Assets:Lonn-clearing
 
 2026-04-20 * "TELENOR NORGE AS" ""
   motkonto: "60050777122"
@@ -11833,20 +11967,20 @@
   Assets:SBM:Lonnskonto  -45000 NOK
   Assets:Overforinger
 
-2026-05-04 * "Lønnskonto" "*3670 03.05 NOK 250.00 Vipps*Ulf Sven Ackmer Kurs: 1.0000"
-  id: "b4ab2660"
+2026-05-04 * "Overføring" "*3670 03.05 NOK 250.00 Vipps*Ulf Sven Ackmer Kurs: 1.0000"
+  id: "ba0de9e9"
   Assets:SBM:Lonnskonto          250 NOK
   Expenses:Diverse:Vipps-ukjent
 
-2026-05-04 * "Mattias Peter Dahlberg" ""
+2026-05-04 * "Egil Romslo Schistad" ""
   motkonto: "39011075391"
-  id: "27e177cb"
+  id: "6ec9e2b7"
   Assets:SBM:Lonnskonto     250 NOK
   Income:Tilbakebetalinger
 
-2026-05-04 * "Mattias Peter Dahlberg" ""
+2026-05-04 * "Arve Kylling" ""
   motkonto: "94890677376"
-  id: "2fc45b89"
+  id: "a753de15"
   Assets:SBM:Lonnskonto     250 NOK
   Income:Tilbakebetalinger
 
@@ -11892,11 +12026,11 @@
   Assets:SBM:Lonnskonto   -14000 NOK
   Assets:Nordnet:Pensjon
 
-2026-05-20 * "Mattias Peter Dahlberg" ""
+2026-05-20 * "Lønn fra Ametra As" ""
   motkonto: "15202182949"
-  id: "0bdb3adb"
+  id: "62be6fba"
   Assets:SBM:Lonnskonto  73611.3 NOK
-  Income:Lonn
+  Assets:Lonn-clearing
 
 2026-05-20 * "Overføring til Boligkreditt" "Sparing Mattias"
   motkonto: "39051779782"
@@ -11910,17 +12044,17 @@
   Assets:SBM:Lonnskonto  -5000 NOK
   Assets:Overforinger
 
-2026-06-05 * "Mattias Peter Dahlberg" ""
+2026-06-05 * "Jørn Ståle Aaen" ""
   motkonto: "97105711208"
-  id: "676198c4"
+  id: "1fc10dea"
   Assets:SBM:Lonnskonto     4000 NOK
   Income:Tilbakebetalinger
 
-2026-06-15 * "Mattias Peter Dahlberg" ""
+2026-06-15 * "Lønn fra TWODAY AS" ""
   motkonto: "81011611982"
-  id: "f77f565b"
+  id: "e44ae5bb"
   Assets:SBM:Lonnskonto  9324.28 NOK
-  Income:Lonn
+  Income:Lonn:Twoday
 
 2026-06-15 * "Overføring til Felleskonto" "Fellesoverføring Mattias"
   motkonto: "39052755666"
@@ -11946,11 +12080,11 @@
   Assets:SBM:Lonnskonto  -57206.58 NOK
   Assets:Overforinger
 
-2026-06-19 * "Mattias Peter Dahlberg" ""
+2026-06-19 * "Lønn fra AMETRA AS" ""
   motkonto: "15202182949"
-  id: "ce33dd33"
+  id: "2fd24683"
   Assets:SBM:Lonnskonto  74200.34 NOK
-  Income:Lonn
+  Assets:Lonn-clearing
 
 2026-06-22 * "NORDNET PENSJONSFORSIKRING NUF" ""
   motkonto: "97500633399"
@@ -11970,8 +12104,8 @@
   Assets:SBM:Lonnskonto   -3869.25 NOK
   Expenses:Ukategorisert
 
-2026-07-13 * "Lønnskonto" "*3670 10.07 NOK 1200.00 Vipps*Vipps*Arild Oskar F Kurs: 1.0000"
-  id: "0d58e6a6"
+2026-07-13 * "Overføring" "*3670 10.07 NOK 1200.00 Vipps*Vipps*Arild Oskar F Kurs: 1.0000"
+  id: "f41e26e8"
   Assets:SBM:Lonnskonto          1200 NOK
   Expenses:Diverse:Vipps-ukjent
 
@@ -12017,11 +12151,11 @@
   Assets:SBM:Lonnskonto  -518 NOK
   Expenses:Helse
 
-2026-07-20 * "Mattias Peter Dahlberg" ""
+2026-07-20 * "Lønn fra AMETRA AS" ""
   motkonto: "15202182949"
-  id: "837659ab"
+  id: "8592cd3b"
   Assets:SBM:Lonnskonto  71829.65 NOK
-  Income:Lonn
+  Assets:Lonn-clearing
 
 2026-07-20 * "Overføring til Boligkreditt" "Sparing Mattias"
   motkonto: "39051779782"
@@ -12071,15 +12205,15 @@
   Assets:SBM:Lonnskonto  -2000 NOK
   Assets:Overforinger
 
-2026-08-13 * "Mattias Peter Dahlberg" ""
+2026-08-13 * "Amanda Kristin Rise" ""
   motkonto: "39106858792"
-  id: "265f264a"
+  id: "77119d42"
   Assets:SBM:Lonnskonto     94 NOK
   Income:Tilbakebetalinger
 
-2026-08-13 * "Mattias Peter Dahlberg" ""
+2026-08-13 * "Christer André Jensen" ""
   motkonto: "36107250322"
-  id: "545ec5af"
+  id: "760371f4"
   Assets:SBM:Lonnskonto     200 NOK
   Income:Tilbakebetalinger
 
@@ -12119,11 +12253,11 @@
   Assets:SBM:Lonnskonto  -16000 NOK
   Assets:Overforinger
 
-2026-08-20 * "Mattias Peter Dahlberg" ""
+2026-08-20 * "Lønn fra AMETRA AS" ""
   motkonto: "15202182949"
-  id: "9871699a"
+  id: "88589dec"
   Assets:SBM:Lonnskonto  51725 NOK
-  Income:Lonn
+  Assets:Lonn-clearing
 
 2026-08-20 * "NORDNET PENSJONSFORSIKRING NUF" ""
   motkonto: "97500633399"
@@ -12137,9 +12271,9 @@
   Assets:SBM:Lonnskonto   -350 NOK
   Expenses:Ukategorisert
 
-2026-08-25 * "Mattias Peter Dahlberg" ""
+2026-08-25 * "Bjørn-Inge Lervåg" ""
   motkonto: "65500603229"
-  id: "7728aa50"
+  id: "41f60e86"
   Assets:SBM:Lonnskonto          500 NOK
   Expenses:Diverse:Vipps-ukjent
 
@@ -12191,11 +12325,11 @@
   Assets:SBM:Lonnskonto  30000 NOK
   Assets:Overforinger
 
-2026-09-18 * "Mattias Peter Dahlberg" ""
+2026-09-18 * "Lønn fra AMETRA AS" ""
   motkonto: "15202182949"
-  id: "b81dd874"
+  id: "952e96ae"
   Assets:SBM:Lonnskonto  62542.16 NOK
-  Income:Lonn
+  Assets:Lonn-clearing
 
 2026-09-18 * "TELENOR NORGE AS" ""
   motkonto: "60050777122"
@@ -12269,11 +12403,11 @@
   Assets:SBM:Lonnskonto  -12000 NOK
   Assets:Overforinger
 
-2026-10-20 * "Mattias Peter Dahlberg" ""
+2026-10-20 * "Lønn fra AMETRA AS" ""
   motkonto: "15202182949"
-  id: "fca267a4"
+  id: "41068585"
   Assets:SBM:Lonnskonto  79664.78 NOK
-  Income:Lonn
+  Assets:Lonn-clearing
 
 2026-10-20 * "Overføring til Felleskonto" "Fellesoverføring Mattias"
   motkonto: "39052755666"
@@ -12281,9 +12415,9 @@
   Assets:SBM:Lonnskonto  -16000 NOK
   Assets:Overforinger
 
-2026-10-22 * "Mattias Peter Dahlberg" ""
+2026-10-22 * "Ingvild Lande Hamnøy" ""
   motkonto: "94890631937"
-  id: "d84afa93"
+  id: "5c229c83"
   Assets:SBM:Lonnskonto     125 NOK
   Income:Tilbakebetalinger
 
@@ -12329,11 +12463,11 @@
   Assets:SBM:Lonnskonto  -12000 NOK
   Assets:Overforinger
 
-2026-11-20 * "Mattias Peter Dahlberg" ""
+2026-11-20 * "Lønn fra AMETRA AS" ""
   motkonto: "15202182949"
-  id: "23b3f54a"
+  id: "412776c1"
   Assets:SBM:Lonnskonto  68269 NOK
-  Income:Lonn
+  Assets:Lonn-clearing
 
 2026-11-20 * "Overføring til Felleskonto" "Fellesoverføring Mattias"
   motkonto: "39052755666"

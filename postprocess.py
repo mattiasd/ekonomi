@@ -116,6 +116,29 @@ def apply_rule(txn, rule, ranged):
     return with_category(txn, account, rule["tag"] or None, rule["note"] or None)
 
 
+# --- salary <-> payslip matching ---------------------------------------------
+CLEARING = "Assets:Lonn-clearing"
+
+
+def match_salaries(entries):
+    """Bank deposits that equal a payslip's net pay (within 5 days) are booked
+    against the payslip's clearing account instead of Income:Lonn:*."""
+    slips = [(e.date, e.postings[0].units.number) for e in entries
+             if isinstance(e, data.Transaction) and e.postings[0].account == CLEARING]
+    used, out = set(), []
+    for e in entries:
+        if (isinstance(e, data.Transaction) and len(e.postings) == 2
+                and e.postings[1].account.startswith("Income:Lonn")):
+            amount = e.postings[0].units.number
+            for i, (d, net) in enumerate(slips):
+                if i not in used and net == amount and abs((e.date - d).days) <= 5:
+                    used.add(i)
+                    e = with_category(e, CLEARING, flag=e.flag)
+                    break
+        out.append(e)
+    return out
+
+
 # --- the hook ---------------------------------------------------------------
 def process(entries):
     by_id, ranges = load_overrides()
@@ -143,5 +166,10 @@ def process(entries):
 
 
 def hook(extracted, existing_entries):
-    return [(fn, process(entries), account, importer)
-            for fn, entries, account, importer in extracted]
+    processed = [(fn, process(entries), account, importer)
+                 for fn, entries, account, importer in extracted]
+    # Salary matching needs every file's entries at once.
+    everything = [e for _, entries, _, _ in processed for e in entries]
+    matched = iter(match_salaries(everything))
+    return [(fn, [next(matched) for _ in entries], account, importer)
+            for fn, entries, account, importer in processed]

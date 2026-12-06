@@ -47,7 +47,9 @@ ACCOUNT_NUMBERS = {
 
 RULES = [
     # --- Income ---
-    (r"^Lønn fra|\bLønn\b", "Income:Lonn"),
+    (r"Lønn fra AMETRA", "Income:Lonn:Ametra"),  # replaced by the payslip split if available
+    (r"Lønn fra TWODAY", "Income:Lonn:Twoday"),
+    (r"^Lønn fra|\bLønn\b", "Income:Lonn:Annet"),
     (r"Skatteetaten|Skatteinnkrev", "Income:Skatt:Tilbakebetaling"),
     (r"GJENSIDIGESTIFTELSEN|Kundeutbytte", "Income:Utbytte"),
     (r"ADYEN|FINNkode", "Income:Salg:Finn"),

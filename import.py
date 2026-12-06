@@ -20,7 +20,7 @@ import beangulp  # noqa: E402
 
 import postprocess  # noqa: E402
 import rules  # noqa: E402
-from importers import banknorwegian, sbm, trumf  # noqa: E402
+from importers import banknorwegian, payslip, sbm, trumf  # noqa: E402
 
 KIDS = {  # account number -> name used in Expenses:Barn:<name>
     "39051891167": "Iver", "39052030653": "Iver",
@@ -36,6 +36,7 @@ importers = [
 ] + [
     banknorwegian.Importer("Liabilities:Kort:BankNorwegian"),
     trumf.Importer("Liabilities:Kort:Trumf"),
+    payslip.Importer(),
 ]
 
 if __name__ == "__main__":

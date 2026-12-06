@@ -118,8 +118,8 @@ class Importer(beangulp.Importer):
             if counter in rules.OWN:
                 payee = "Overføring " + ("til " if amount < 0 else "fra ") + \
                     rules.OWN[counter].split(":")[-1]
-            elif amount > 0 and row["Avsender"]:
-                payee = desc  # incoming: Beskrivelse holds the sender's name
+            elif amount > 0:
+                payee = desc  # incoming: Beskrivelse holds the sender ("Lønn fra X")
             else:
                 payee = row["Mottakernavn"] or desc
             narration = msg if msg and not msg.startswith(("Til:", "Fra:")) else ""
