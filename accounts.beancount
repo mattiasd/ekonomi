@@ -1,14 +1,28 @@
 ;; Chart of accounts. Add a line here when rules.py gets a new category.
 
+2025-12-01 open Assets:Barn:Iver-30653                        NOK
+  description: "3905 20 30653"
+2025-12-01 open Assets:Barn:Iver-91167                        NOK
+  description: "3905 18 91167"
+2025-12-01 open Assets:Barn:Linus-30742                       NOK
+  description: "3905 20 30742"
+2025-12-01 open Assets:Barn:Linus-91191                       NOK
+  description: "3905 18 91191"
+2025-12-01 open Assets:Barn:Live-89339                        NOK
+  description: "3905 22 89339"
+2025-12-01 open Assets:Barn:Live-96502                        NOK
+  description: "3905 35 96502"
 2025-12-01 open Assets:Nordnet:Pensjon                        NOK
 2025-12-01 open Assets:Overforinger                           NOK
   description: "Clearing for overføringer mellom egne kontoer/kort - skal være ~0"
-2025-12-01 open Assets:SB1:Boligkreditt-trekk                 NOK
-  description: "3905 17 82643 - trekkonto for renter"
-2025-12-01 open Assets:SB1:Felleskonto                        NOK
-  description: "3905 27 55666 - felles regninger"
-2025-12-01 open Assets:SB1:Lonnskonto                         NOK
-  description: "3905 17 82678 - Mattias"
+2025-12-01 open Assets:SBM:Barnesparing                       NOK
+  description: "3905 23 91990"
+2025-12-01 open Assets:SBM:Boligkreditt-trekk                 NOK
+  description: "3905 17 82643"
+2025-12-01 open Assets:SBM:Felleskonto                        NOK
+  description: "3905 27 55666"
+2025-12-01 open Assets:SBM:Lonnskonto                         NOK
+  description: "3905 17 82678"
 2025-12-01 open Equity:Opening-Balances                       NOK
 2025-12-01 open Expenses:Abonnement:Annet                     NOK
 2025-12-01 open Expenses:Abonnement:Aviser                    NOK
@@ -17,9 +31,10 @@
 2025-12-01 open Expenses:Abonnement:Programvare               NOK
 2025-12-01 open Expenses:Abonnement:Strommetjenester          NOK
 2025-12-01 open Expenses:Barn:Aktiviteter                     NOK
+2025-12-01 open Expenses:Barn:Iver                            NOK
 2025-12-01 open Expenses:Barn:Leker                           NOK
-2025-12-01 open Expenses:Barn:Overforinger                    NOK
-2025-12-01 open Expenses:Barn:Ukepenger                       NOK
+2025-12-01 open Expenses:Barn:Linus                           NOK
+2025-12-01 open Expenses:Barn:Live                            NOK
 2025-12-01 open Expenses:Bil:Bom-ferje-parkering              NOK
 2025-12-01 open Expenses:Bil:Drivstoff                        NOK
 2025-12-01 open Expenses:Bil:Lading                           NOK
@@ -53,6 +68,7 @@
 2025-12-01 open Expenses:Reise:Overnatting                    NOK
 2025-12-01 open Expenses:Reise:Taxi                           NOK
 2025-12-01 open Expenses:Ukategorisert                        NOK
+2025-12-01 open Income:Barn:Gaver-inntekter                   NOK
 2025-12-01 open Income:Gaver                                  NOK
 2025-12-01 open Income:Lonn                                   NOK
 2025-12-01 open Income:Overforing:Marianne                    NOK
@@ -66,22 +82,20 @@
   description: "Bank Norwegian kredittkort"
 2025-12-01 open Liabilities:Kort:Trumf                        NOK
   description: "Trumf Kredittkort (NorgesGruppen Finans), inkl. Curve-kjøp"
-2025-12-01 open Liabilities:SB1:Boligkreditt                  NOK
-  description: "3905 17 79782 - rammelån"
+2025-12-01 open Liabilities:SBM:Boligkreditt                  NOK
+  description: "3905 17 79782"
 
 ;; ---------------------------------------------------------------------------
 ;; Opening balances
 ;;
-;; The SpareBank 1 CSV exports do not include balances, so the bank accounts
-;; start at 0 on 2025-12-01 and Fava shows *change* since then. To get true
-;; balances, look up each account's balance in the netbank for one date and
-;; add a `pad` + `balance` pair, e.g.:
+;; Sparebanken Møre exports made with a date filter include opening and closing
+;; balances; the importer turns them into `pad` + `balance` directives, so every
+;; bank account is checked at both ends of each export.
 ;;
-;;   2025-12-01 pad     Assets:SB1:Lonnskonto  Equity:Opening-Balances
-;;   2026-01-01 balance Assets:SB1:Lonnskonto  12345.67 NOK
+;; Trumf: from the January invoice ("Totalt skyldig beløp forrige periode").
+;; Bank Norwegian has no balance in its export, so it starts at 0.
 ;; ---------------------------------------------------------------------------
 
-; Trumf: from the January invoice ("Totalt skyldig beløp forrige periode")
 2025-12-15 * "Inngående saldo Trumf"
   Liabilities:Kort:Trumf      -26320.49 NOK
   Equity:Opening-Balances

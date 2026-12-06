@@ -24,7 +24,7 @@ SELECT payee, sum(number) WHERE account ~ 'Abonnement' GROUP BY payee ORDER BY s
 ## Monthly routine
 
 1. Download new exports into `inbox/`:
-   - SpareBank 1: *Transaksjoner → Eksporter CSV* for Lønnskonto, Felleskonto, Boligkreditt and Boligkreditt-trekkonto
+   - Sparebanken Møre (nettbank.sbm.no): *Transaksjoner → Åpne filter → Dato fra/til → Eksporter transaksjoner → CSV*, one file per account, saved as `inbox/sbm-<year>/<kontonummer>.csv`. Always set a from-date: the export then ends with opening and closing balances, which become balance checks. The page URL takes `?accountnumber=…&fromDate=dd.mm.åååå&toDate=dd.mm.åååå`.
    - Bank Norwegian: transactions → *Eksporter til Excel* (`.xlsx`)
    - Trumf Kredittkort: the monthly invoice PDF (covers Curve purchases too, marked `curve: "ja"`)
 2. Import (lines already in the ledger are detected and commented out, so overlapping exports are fine):
@@ -44,17 +44,19 @@ SELECT payee, sum(number) WHERE account ~ 'Abonnement' GROUP BY payee ORDER BY s
 | `accounts.beancount` | Chart of accounts and opening balances |
 | `ledger/*.beancount` | Imported transactions, one file per import run |
 | `rules.py` | Categorisation: account numbers → regex rules → card merchant category → `Expenses:Ukategorisert` |
-| `importers/` | One beangulp importer per source (SpareBank 1 CSV, Bank Norwegian xlsx, Trumf PDF) |
+| `importers/` | One beangulp importer per source (Sparebanken Møre CSV, Bank Norwegian xlsx, Trumf PDF) |
 | `inbox/`, `documents/` | New exports / archived originals. Both are git-ignored by default since they contain full account numbers; remove them from `.gitignore` if you want the originals versioned too. |
 
 **Transfers between our own accounts and card payments** go through `Assets:Overforinger`. Both sides post to it, so its balance should be ~0. A balance that stays non-zero means one side is missing (typically a card payment whose invoice hasn't been imported yet).
 
-**Pending rows** (SpareBank 1 status *Bekreftet*, Bank Norwegian *Reservert*) are skipped and picked up once booked.
+**Children's accounts** are tracked as `Assets:Barn:<name>-<last digits>`. Money we send them (ukepenger, gifts) is a transfer; what they spend from their own accounts lands in `Expenses:Barn:<name>`, and money they receive from others in `Income:Barn:Gaver-inntekter`.
+
+**Pending rows** (Sparebanken Møre status *Bekreftet*, Bank Norwegian *Reservert*) are skipped and picked up once booked.
 
 **The Curve CSV is not imported.** Every Curve purchase is charged to the Trumf card and is already on the Trumf invoice, so importing both would double count.
 
 ## Known gaps
 
-- The SpareBank 1 CSVs contain no balances, so bank accounts start at 0 on 2025-12-01 and show *change* since then. Add a `pad` + `balance` pair per account in `accounts.beancount` (instructions there) to get real balances and continuous balance checking.
+- Card data (Trumf invoices, Bank Norwegian export) is only imported up to mid-June/July 2026; the card payments after that sit in `Assets:Overforinger` until the matching card exports are imported.
 - Marianne's own account (3905 17 82651) is not tracked; money from it shows as `Income:Overforing:Marianne`.
 - Bank Norwegian has no balance in the export, so there's no automatic balance check for that card.

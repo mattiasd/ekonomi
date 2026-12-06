@@ -3,7 +3,7 @@
 
 Typical use (new exports dropped in inbox/):
 
-    python import.py extract inbox/ -e main.beancount >> ledger/import.beancount
+    python import.py extract inbox/ -e main.beancount >> ledger/import-$(date +%F).beancount
     python import.py archive inbox/ -o documents/     # file the originals
     bean-check main.beancount && fava main.beancount
 
@@ -18,13 +18,21 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import beangulp  # noqa: E402
 
-from importers import banknorwegian, sparebank1, trumf  # noqa: E402
+import rules  # noqa: E402
+from importers import banknorwegian, sbm, trumf  # noqa: E402
+
+KIDS = {  # account number -> name used in Expenses:Barn:<name>
+    "39051891167": "Iver", "39052030653": "Iver",
+    "39051891191": "Linus", "39052030742": "Linus",
+    "39052289339": "Live", "39053596502": "Live",
+}
 
 importers = [
-    sparebank1.Importer("3905 17 82678", "Assets:SB1:Lonnskonto"),
-    sparebank1.Importer("3905 27 55666", "Assets:SB1:Felleskonto"),
-    sparebank1.Importer("3905 17 79782", "Liabilities:SB1:Boligkreditt"),
-    sparebank1.Importer("3905 17 82643", "Assets:SB1:Boligkreditt-trekk"),
+    sbm.Importer(no, acct,
+                 expense_account=f"Expenses:Barn:{KIDS[no]}" if no in KIDS else None,
+                 income_account="Income:Barn:Gaver-inntekter" if no in KIDS else None)
+    for no, acct in rules.OWN.items()
+] + [
     banknorwegian.Importer("Liabilities:Kort:BankNorwegian"),
     trumf.Importer("Liabilities:Kort:Trumf"),
 ]

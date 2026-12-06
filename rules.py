@@ -19,11 +19,20 @@ def D(x):
 # balance means one side is missing (e.g. a payment in flight).
 TRANSFER = "Assets:Overforinger"
 
+# Sparebanken Møre accounts we import (number -> ledger account).
 OWN = {
-    "39051782678": "Assets:SB1:Lonnskonto",
-    "39052755666": "Assets:SB1:Felleskonto",
-    "39051779782": "Liabilities:SB1:Boligkreditt",
-    "39051782643": "Assets:SB1:Boligkreditt-trekk",
+    "39051782678": "Assets:SBM:Lonnskonto",
+    "39052755666": "Assets:SBM:Felleskonto",
+    "39051779782": "Liabilities:SBM:Boligkreditt",
+    "39051782643": "Assets:SBM:Boligkreditt-trekk",
+    "39052391990": "Assets:SBM:Barnesparing",
+    # Children's accounts: their own spending is booked as Expenses:Barn:<name>
+    "39051891167": "Assets:Barn:Iver-91167",
+    "39052030653": "Assets:Barn:Iver-30653",
+    "39051891191": "Assets:Barn:Linus-91191",
+    "39052030742": "Assets:Barn:Linus-30742",
+    "39052289339": "Assets:Barn:Live-89339",
+    "39053596502": "Assets:Barn:Live-96502",
 }
 
 ACCOUNT_NUMBERS = {
@@ -33,10 +42,6 @@ ACCOUNT_NUMBERS = {
     "15031563892": TRANSFER,  # Bank Norwegian
     # Marianne's own account - her contribution to the household
     "39051782651": "Income:Overforing:Marianne",
-    # Children's accounts
-    **{no: {r"godisfri": "Expenses:Barn:Ukepenger", "*": "Expenses:Barn:Overforinger"}
-       for no in ("39051891191", "39051891167", "39052289339",
-                  "39052030742", "39052030653")},
     "97500633399": "Assets:Nordnet:Pensjon",  # Nordnet pensjonsforsikring (sparing)
 }
 
@@ -52,7 +57,7 @@ RULES = [
     (r"DEBETRENTER|RTE/PROV", "Expenses:Bolig:Renter"),
     (r"Ovf\. rente/omk", TRANSFER),
     (r"Debetrente", "Expenses:Gebyrer:Kredittkortrenter"),
-    # SpareBank 1 lists fees as Beskrivelse "Omkostninger" (AvtaleGiro/eFaktura
+    # Sparebanken Møre lists fees as Beskrivelse "Omkostninger" (AvtaleGiro/eFaktura
     # per-transaction fees, card annual fee, ...)
     (r"^Omkostninger", "Expenses:Gebyrer:Bank"),
 
@@ -62,7 +67,7 @@ RULES = [
     (r"TAFJORD CONNECT", "Expenses:Bolig:Internett-TV"),
     (r"GJENSIDIGE FORSIKRING", "Expenses:Forsikring"),
     (r"Trysethaugen Veglag", "Expenses:Bolig:Veglag"),
-    (r"El 24 Ensiko|ELEKTROIMPORT|Megaflis|Jula|Biltema|Clas ?Ohl|Byggmakker|Montér|Maxbo|"
+    (r"TRØNDERKLIMA|El 24 Ensiko|ELEKTROIMPORT|Megaflis|Jula|Biltema|Clas ?Ohl|Byggmakker|Montér|Maxbo|"
      r"Obs Bygg|Skeidar|IKEA|Jernia|Kid \d|Hareid R.?r",
      "Expenses:Bolig:Vedlikehold-innbo"),
 
@@ -106,13 +111,14 @@ RULES = [
 
     # --- Kids & activities ---
     (r"SPOND|HOOPIT|TURNGRUPPE|\bIL\b|IDRETTSLAG|FOTBALL|LANGRENN|SKOLELYST|SFO|"
-     r"BARNEHAGE|KULTURSKOLE|SPEIDER|FORSKERFABRIKKEN", "Expenses:Barn:Aktiviteter"),
+     r"BARNEHAGE|KULTURSKOLE|SPEIDER|FORSKERFABRIKKEN|ORIENTERING|EQ TIMING|Lags konto|"
+     r"^G2013|J2017|Startavgift", "Expenses:Barn:Aktiviteter"),
     (r"EXTRA LEKER|LEKER|TOY|BR-LEKER|LEKEKASSEN", "Expenses:Barn:Leker"),
 
     # --- Sport & outdoor ---
     (r"INTERSPORT|XXL|OSLOSPORTSLAGER|SPORT ?1|UNISPORT|FJELLSPORT|BIKESHOP|SYKKEL|"
      r"Runes Outstyr|4all Sport|ANTON SPORT|G-MAX|POWERKIT|SKISENTER|ALPIN|SUNNMORSALPAN|"
-     r"STRANDA SKI|SKISTAR|HEISKORT|PADEL|SKIHEIS|SPORT VILDMARK|SOMMERSKI|SKIDSPORT|BERGANS|"
+     r"STRANDA SKI|SKISTAR|HEISKORT|PADEL|TURISTFORENING|DNT\b|SKIHEIS|SPORT VILDMARK|SOMMERSKI|SKIDSPORT|BERGANS|"
      r"FINN ?Black Diamond|FINN ?Shimano", "Expenses:Fritid:Sport-friluft"),
 
     # --- Clothes ---
@@ -120,7 +126,7 @@ RULES = [
      r"BOOZT|ZALANDO|SKOMAKER|SKO\b|EUROSKO|NILSON|DNA\b", "Expenses:Klaer-sko"),
 
     # --- Health ---
-    (r"APOTEK|VITUS|BOOTS|TANNL|TANNLEGE|LEGE|POLIKLINIKK|SYNSAM|FYSIO|OPTIKER|SPECSAVERS|BRILLE",
+    (r"HELSE .*HF|HELFO|APOTEK|VITUS|BOOTS|TANNL|TANNLEGE|LEGE|POLIKLINIKK|SYNSAM|FYSIO|OPTIKER|SPECSAVERS|BRILLE",
      "Expenses:Helse"),
 
     # --- Shopping misc ---
@@ -140,7 +146,7 @@ RULES = [
 # Incoming money from private persons that no rule above caught (friends
 # paying their share, selling something, birthday money).
 INCOME_RULES = [
-    (r"Gratulerer|bursdag|julegave", "Income:Gaver"),
+    (r"Gratulerer|bursdag|julegave|Betaling utland", "Income:Gaver"),
     (r"immediate|Straksbetaling|Kreditoverføring|Vipps", "Income:Tilbakebetalinger"),
 ]
 
