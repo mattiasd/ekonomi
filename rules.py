@@ -118,7 +118,7 @@ RULES = [
     (r"EXTRA LEKER|LEKER|TOY|BR-LEKER|LEKEKASSEN", "Expenses:Barn:Leker"),
 
     # --- Sport & outdoor ---
-    (r"INTERSPORT|XXL|OSLOSPORTSLAGER|SPORT ?1|UNISPORT|FJELLSPORT|BIKESHOP|SYKKEL|"
+    (r"DJURNY|INTERSPORT|XXL|OSLOSPORTSLAGER|SPORT ?1|UNISPORT|FJELLSPORT|BIKESHOP|SYKKEL|"
      r"Runes Outstyr|4all Sport|ANTON SPORT|G-MAX|POWERKIT|SKISENTER|ALPIN|SUNNMORSALPAN|"
      r"STRANDA SKI|SKISTAR|HEISKORT|PADEL|TURISTFORENING|DNT\b|SKIHEIS|SPORT VILDMARK|SOMMERSKI|SKIDSPORT|BERGANS|"
      r"FINN ?Black Diamond|FINN ?Shimano", "Expenses:Fritid:Sport-friluft"),
@@ -143,7 +143,7 @@ RULES = [
     (r"KINDLE", "Expenses:Fritid:Boker"),
     (r"VITENSENTER|MUSEUM|KINO|BILLETT|TICKETMASTER", "Expenses:Fritid:Opplevelser"),
     (r"FRIS(Ø|OE)?R|FRISR\b|HAIR|BARBER", "Expenses:Diverse:Frisor"),
-    (r"DJURNY|DYREKLINIKK|ZOO|FELLESKJ(Ø|OE)PET", "Expenses:Diverse:Dyr-hage"),
+    (r"DYREKLINIKK|ZOO|FELLESKJ(Ø|OE)PET", "Expenses:Diverse:Dyr-hage"),
     (r"JYSK|RUSTA|LAGERHAUS|KITCHN|NB MOA", "Expenses:Diverse:Husholdning"),
     (r"KJELLCO|KJELL ?& ?CO", "Expenses:Diverse:Elektronikk"),
     (r"PANDURO", "Expenses:Fritid:Spill-hobby"),

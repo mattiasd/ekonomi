@@ -1507,7 +1507,7 @@
   sted: "ALESUND"
   id: "8e77790f"
   Liabilities:Kort:BankNorwegian  -5252 NOK
-  Expenses:Diverse:Dyr-hage
+  Expenses:Fritid:Sport-friluft
 
 2026-02-23 * "HOOPIT* NORWAYCUP2026" ""
   mcc: "COMPUTER SOFTWARE STORES"
@@ -3706,7 +3706,7 @@
   sted: "ALESUND"
   id: "b8d4042f"
   Liabilities:Kort:BankNorwegian  -329 NOK
-  Expenses:Diverse:Dyr-hage
+  Expenses:Fritid:Sport-friluft
 
 2026-05-17 * "Vipps*FAU Emblem skule ka" ""
   mcc: "MEMBER ORGANIZATIONS - DEF"
@@ -7297,8 +7297,8 @@
   kjopsdato: "2026-08-14"
   kort: "487158******5882"
   id: "1e8131ee"
-  Liabilities:Kort:Trumf     -1998.00 NOK
-  Expenses:Diverse:Dyr-hage
+  Liabilities:Kort:Trumf         -1998.00 NOK
+  Expenses:Fritid:Sport-friluft
 
 2026-08-15 * "REMA 1000 STRANDA" ""
   kjopsdato: "2026-08-14"
