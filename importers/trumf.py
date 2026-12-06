@@ -18,7 +18,7 @@ from beancount.core import data
 from beancount.core.amount import Amount
 
 import rules
-from importers.common import CURRENCY, categorise, make_txn, parse_date, parse_no_amount
+from importers.common import LedgerOnlyDedup, CURRENCY, categorise, make_txn, parse_date, parse_no_amount
 
 NUM = r"-?[\d.]+,\d\d"
 TXN_RE = re.compile(
@@ -59,7 +59,7 @@ def parse(filepath):
     return inv_date, prev, new, txns
 
 
-class Importer(beangulp.Importer):
+class Importer(LedgerOnlyDedup, beangulp.Importer):
     def __init__(self, account: str):
         self._account = account
 

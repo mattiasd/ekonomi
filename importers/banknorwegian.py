@@ -12,12 +12,12 @@ import beangulp
 import openpyxl
 
 import rules
-from importers.common import categorise, categorise_mcc, make_txn
+from importers.common import LedgerOnlyDedup, categorise, categorise_mcc, make_txn
 
 HEADER = ("TransactionDate", "Text", "Type", "Currency Amount")
 
 
-class Importer(beangulp.Importer):
+class Importer(LedgerOnlyDedup, beangulp.Importer):
     def __init__(self, account: str):
         self._account = account
 

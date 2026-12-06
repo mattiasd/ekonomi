@@ -24,7 +24,7 @@ from beancount.core import data
 from beancount.core.amount import Amount
 
 import rules
-from importers.common import (CURRENCY, categorise, digits, make_txn, parse_date,
+from importers.common import (LedgerOnlyDedup, CURRENCY, categorise, digits, make_txn, parse_date,
                               parse_no_amount)
 
 BALANCE_RE = re.compile(r"^(Inngående|Utgående)\s+saldo pr\. (\d\d\.\d\d\.\d{4}):;;([^;]+?) NOK")
@@ -42,7 +42,7 @@ def _read(filepath):
     return text.lstrip("﻿")
 
 
-class Importer(beangulp.Importer):
+class Importer(LedgerOnlyDedup, beangulp.Importer):
     """One instance per bank account, keyed by account number."""
 
     def __init__(self, account_no: str, account: str,

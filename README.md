@@ -26,7 +26,7 @@ SELECT payee, sum(number) WHERE account ~ 'Abonnement' GROUP BY payee ORDER BY s
 1. Download new exports into `inbox/`:
    - Sparebanken Møre (nettbank.sbm.no): *Transaksjoner → Åpne filter → Dato fra/til → Eksporter transaksjoner → CSV*, one file per account, saved as `inbox/sbm-<year>/<kontonummer>.csv`. Always set a from-date: the export then ends with opening and closing balances, which become balance checks. The page URL takes `?accountnumber=…&fromDate=dd.mm.åååå&toDate=dd.mm.åååå`.
    - Bank Norwegian: transactions → *Eksporter til Excel* (`.xlsx`)
-   - Trumf Kredittkort: the monthly invoice PDF (covers Curve purchases too, marked `curve: "ja"`)
+   - Trumf Kredittkort: the monthly invoice PDF from the netbank eFaktura archive, saved as `inbox/trumf-<year>/<MM>.pdf` (covers Curve purchases too, marked `curve: "ja"`)
 2. `./rebuild.sh`: regenerates `ledger/2026.beancount` from everything in `inbox/` + `rules.py` + `overrides.csv`, then runs `bean-check` (balance assertions from the bank exports and Trumf invoices must all pass).
 3. Review (below), add rules to `rules.py` for anything recurring.
 4. `git commit -am "Import <month>"`
@@ -91,7 +91,7 @@ Reimbursements come from the payslips (`Expenses:Jobbutlegg:Refusjon`), so the b
 
 ## Known gaps
 
-- Trumf invoices are only imported up to June 2026; the Trumf payments after that sit in `Assets:Overforinger` until the invoices are imported.
+- `Assets:Overforinger` is not exactly 0: the 30.11 Trumf payment belongs to the December invoice (not issued yet), and the 15.12.2025 Bank Norwegian payment predates the bank data.
 - Bank Norwegian: monthly statements (`Faktura`/`Transaksjoner → Last ned som Excel`, URL `/minside/Transactions/Statement?accountNo=…&year=…&month=…&ft=excel`) go in `inbox/banknorwegian/`. They have no balances, so the opening balance is derived and only the closing balance in `accounts.beancount` is checked.
 - Marianne's own account (3905 17 82651) is not tracked; money from it shows as `Income:Overforing:Marianne`.
 - Bank Norwegian has no balance in the export, so there's no automatic balance check for that card.

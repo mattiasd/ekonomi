@@ -27,7 +27,7 @@ import pdfplumber
 from beancount.core import data
 from beancount.core.amount import Amount
 
-from importers.common import CURRENCY, parse_date
+from importers.common import LedgerOnlyDedup, CURRENCY, parse_date
 
 CLEARING = "Assets:Lonn-clearing"
 NUM = r"[−-]?\d[\d  ]*,\d\d"
@@ -79,7 +79,7 @@ def parse(filepath):
     return title, paydate, net, lines
 
 
-class Importer(beangulp.Importer):
+class Importer(LedgerOnlyDedup, beangulp.Importer):
     @property
     def name(self):
         return "payslip.ametra"

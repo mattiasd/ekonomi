@@ -91,3 +91,15 @@ def clean(text):
         return None
     text = re.sub(r"\s+", " ", str(text)).strip()
     return text or None
+
+
+class LedgerOnlyDedup:
+    """Mixin: only treat a line as a duplicate if it is already in the ledger
+    passed with -e. beangulp otherwise also compares against the other files
+    of the same run, and two genuine identical purchases (two train tickets,
+    the same shop on the same day) in different statements get dropped."""
+
+    def deduplicate(self, entries, existing):
+        ledger = [e for e in existing
+                  if str(e.meta.get("filename", "")).endswith(".beancount")]
+        super().deduplicate(entries, ledger)
