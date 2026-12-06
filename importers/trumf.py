@@ -105,7 +105,11 @@ class Importer(beangulp.Importer):
                                     t["amount"], merchant, narration,
                                     other_account=category, matched=matched,
                                     meta_extra=meta))
-        meta = data.new_metadata(filepath, 0)
-        entries.append(data.Balance(meta, inv_date + datetime.timedelta(days=1),
-                                    self._account, Amount(new, CURRENCY), None, None))
+        bal_date = inv_date + datetime.timedelta(days=1)
+        already = any(isinstance(e, data.Balance) and e.account == self._account
+                      and e.date == bal_date for e in existing)
+        if not already:
+            meta = data.new_metadata(filepath, 0)
+            entries.append(data.Balance(meta, bal_date, self._account,
+                                        Amount(new, CURRENCY), None, None))
         return entries
