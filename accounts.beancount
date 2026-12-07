@@ -15,6 +15,11 @@
 2025-11-01 open Assets:Lonn-clearing                          NOK
   description: "Netto lønn: lønnsslipp inn, bankinnskudd ut - skal være 0"
 2025-11-01 open Expenses:Hytte:Kommunale-avgifter             NOK
+2025-11-01 open Expenses:Hytte:Hytteforening                   NOK
+  description: "Hytteforeningen, konto 4060 28 53456 (ikke sameiet)"
+2025-11-01 open Expenses:Hytte:Broyting                        NOK
+2025-11-01 open Expenses:Hytte:Asfaltering                     NOK
+2025-11-01 open Expenses:Gaver                                 NOK
 2025-11-01 open Expenses:Hytte:Internett                      NOK
 2025-11-01 open Expenses:Hytte:Forsikring                     NOK
 2025-11-01 open Expenses:Hytte:Strom                          NOK

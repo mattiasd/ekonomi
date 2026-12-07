@@ -11899,11 +11899,12 @@
   Assets:SBM:Felleskonto           -510.72 NOK
   Expenses:Bil:Leasing-abonnement
 
-2026-01-20 ! "Til konto: 4060 28 53456" ""
+2026-01-20 * "Til konto: 4060 28 53456" ""
   motkonto: "40602853456"
   id: "d1dcce0e"
-  Assets:SBM:Felleskonto  -5800 NOK
-  Expenses:Ukategorisert
+  note: "Hytteforeningen: brøyting"
+  Assets:SBM:Felleskonto   -5800 NOK
+  Expenses:Hytte:Broyting
 
 2026-01-20 * "Ålesund kommune" ""
   motkonto: "42135705769"
@@ -13434,11 +13435,12 @@
   Assets:SBM:Felleskonto  9114 NOK
   Assets:Overforinger
 
-2026-08-26 ! "Til konto: 4060 28 53456" ""
+2026-08-26 * "Til konto: 4060 28 53456" ""
   motkonto: "40602853456"
   id: "eb1a86c6"
-  Assets:SBM:Felleskonto  -9000 NOK
-  Expenses:Ukategorisert
+  note: "Hytteforeningen: asfaltering"
+  Assets:SBM:Felleskonto      -9000 NOK
+  Expenses:Hytte:Asfaltering
 
 2026-08-27 * "AutoSync AS" ""
   motkonto: "15032540934"
@@ -13829,11 +13831,12 @@
   Assets:SBM:Felleskonto     -398 NOK
   Expenses:Abonnement:Mobil
 
-2026-10-20 ! "Til konto: 4060 28 53456" ""
+2026-10-20 * "Til konto: 4060 28 53456" ""
   motkonto: "40602853456"
   id: "663ed4ed"
-  Assets:SBM:Felleskonto  -1900 NOK
-  Expenses:Ukategorisert
+  note: "Hytteforeningen: asfaltering"
+  Assets:SBM:Felleskonto      -1900 NOK
+  Expenses:Hytte:Asfaltering
 
 2026-10-23 * "Overføring til Live-89339" "Godisfri"
   motkonto: "39052289339"
@@ -14229,11 +14232,12 @@
   Assets:SBM:Lonnskonto  -500 NOK
   Assets:Overforinger
 
-2026-01-19 ! "Hallvard Ellingsen Tyldum" ""
+2026-01-19 * "Hallvard Ellingsen Tyldum" ""
   motkonto: "39052761542"
   id: "6c4fbfd5"
-  Assets:SBM:Lonnskonto   -2400 NOK
-  Expenses:Ukategorisert
+  note: "Skiklær (Hallvard)"
+  Assets:SBM:Lonnskonto          -2400 NOK
+  Expenses:Fritid:Sport-friluft
 
 2026-01-20 * "Overføring til Boligkreditt" "Sparing Mattias"
   motkonto: "39051779782"
@@ -14855,17 +14859,19 @@
   Assets:SBM:Lonnskonto  -443 NOK
   Expenses:Helse
 
-2026-09-07 ! "Stein Arne Foss" ""
+2026-09-07 * "Stein Arne Foss" ""
   motkonto: "15901015861"
   id: "12e788d2"
-  Assets:SBM:Lonnskonto   -475 NOK
-  Expenses:Ukategorisert
+  note: "Fotballbilletter (Stein Arne)"
+  Assets:SBM:Lonnskonto        -475 NOK
+  Expenses:Fritid:Opplevelser
 
-2026-09-07 ! "Oscar William Foss" ""
+2026-09-07 * "Oscar William Foss" ""
   motkonto: "12277841914"
   id: "f1fca683"
-  Assets:SBM:Lonnskonto   -1500 NOK
-  Expenses:Ukategorisert
+  note: "Konfirmasjonsgave Oscar"
+  Assets:SBM:Lonnskonto  -1500 NOK
+  Expenses:Gaver
 
 2026-09-08 ! "Til konto: 3905 34 22768" ""
   motkonto: "39053422768"

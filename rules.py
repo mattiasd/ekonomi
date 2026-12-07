@@ -42,7 +42,8 @@ ACCOUNT_NUMBERS = {
     "15031563892": TRANSFER,  # Bank Norwegian
     # Marianne's own account - her contribution to the household
     "39051782651": "Income:Overforing:Marianne",
-    "97500633399": "Assets:Nordnet:Pensjon",  # Nordnet pensjonsforsikring (sparing)
+    "97500633399": "Assets:Nordnet:Pensjon",
+    "40602853456": "Expenses:Hytte:Hytteforening",  # hytteforeningen (veg, brøyting) - ikke sameiet  # Nordnet pensjonsforsikring (sparing)
 }
 
 # Rules that depend on the amount (absolute value, kr): pattern, min, max, account.
