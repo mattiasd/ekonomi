@@ -3,3 +3,4 @@
 # tag "ferie" moves Jobbutlegg:X / Reise:X (and meals in a range) to Ferie:X
 # Example:  2026-07-10..2026-07-16;;ferie;Sommerferie Åre
 match;account;tag;note
+59f570bd;Expenses:Fritid:Turer;skitur;Min andel av felles utgifter skitur (oppgjør til Johan)

@@ -78,6 +78,8 @@
 2025-11-01 open Expenses:Forsikring                           NOK
 2025-11-01 open Expenses:Fritid:Boker                         NOK
 2025-11-01 open Expenses:Fritid:Kurs                          NOK
+2025-11-01 open Expenses:Fritid:Turer                          NOK
+  description: "Andel av felles turer (oppgjør til venner), ikke splittet"
 2025-11-01 open Expenses:Fritid:Opplevelser                   NOK
 2025-11-01 open Expenses:Fritid:Spill-hobby                   NOK
 2025-11-01 open Expenses:Fritid:Sport-friluft                 NOK

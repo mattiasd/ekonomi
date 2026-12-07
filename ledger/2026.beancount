@@ -14561,11 +14561,12 @@
   Assets:SBM:Lonnskonto  149 NOK
   Assets:Overforinger
 
-2026-05-11 ! "Johan Christian Høgåsen-Halles" ""
+2026-05-11 * "Johan Christian Høgåsen-Halles" "" #skitur
   motkonto: "12015859529"
   id: "59f570bd"
-  Assets:SBM:Lonnskonto   -1532.81 NOK
-  Expenses:Ukategorisert
+  note: "Min andel av felles utgifter skitur (oppgjør til Johan)"
+  Assets:SBM:Lonnskonto  -1532.81 NOK
+  Expenses:Fritid:Turer
 
 2026-05-15 * "Overføring til Felleskonto" "Fellesoverføring Mattias"
   motkonto: "39052755666"
