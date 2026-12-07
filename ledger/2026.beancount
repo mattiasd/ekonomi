@@ -14885,11 +14885,12 @@
   Assets:SBM:Lonnskonto      -4344 NOK
   Expenses:Hytte:Forsikring
 
-2026-09-15 ! "Til konto: 3910 64 97234" ""
+2026-09-15 * "Til konto: 3910 64 97234" ""
   motkonto: "39106497234"
   id: "f4dbc8c8"
-  Assets:SBM:Lonnskonto   -5000 NOK
-  Expenses:Ukategorisert
+  note: "Egenandel forsikringssak hytta"
+  Assets:SBM:Lonnskonto      -5000 NOK
+  Expenses:Hytte:Forsikring
 
 2026-09-17 * "BANK NORWEGIAN AS" ""
   motkonto: "15031563892"
