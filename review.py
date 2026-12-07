@@ -69,7 +69,10 @@ def apply(args):
     current = {r["id"]: r for r in rows(argparse.Namespace(only=None, date_from=None,
                                                            date_to=None))}
     with open(args.file, encoding="utf-8-sig") as f:
-        edited = list(csv.DictReader(f, delimiter=";"))
+        text = f.read()
+    # Excel keeps ';', Numbers exports with ',' - accept both.
+    delimiter = ";" if text.splitlines()[0].count(";") >= text.splitlines()[0].count(",") else ","
+    edited = list(csv.DictReader(text.splitlines(), delimiter=delimiter))
     lines = []
     for r in edited:
         cur = current.get(r["id"])
