@@ -11,11 +11,13 @@ Runs after the importers and rules.py, in this order:
 overrides.csv columns:  match;account;tag;note
   match    an id (e.g. 3fa9c2d1) or a date range 2026-07-10..2026-07-16
   account  new category (optional)
-  tag      optional; "ferie" moves Jobbutlegg:<leaf> -> Ferie:<leaf> and
-           Reise:<leaf> -> Ferie:<leaf> unless an account is given
+  tag      optional, several allowed ("ferie,skitur-vinterferie"); "ferie"
+           moves Jobbutlegg/Reise/Mat:<leaf> -> Ferie:<leaf> unless an account
+           is given
   note     free text, stored as metadata on the transaction
-A date-range row applies to every Jobbutlegg/Reise transaction in the range;
-an id row applies to that one transaction (and wins over ranges).
+A date-range row tags every card purchase in the range (lift passes, fuel, shops)
+and with "ferie" also moves travel and food to Expenses:Ferie:*; an id row
+applies to that one transaction (and wins over ranges).
 """
 
 import csv
@@ -95,11 +97,16 @@ def category_of(txn):
     return txn.postings[1].account if len(txn.postings) > 1 else None
 
 
+def split_tags(tag):
+    return {t.strip() for t in (tag or "").replace(" ", ",").split(",") if t.strip()}
+
+
 def with_category(txn, account, tag=None, note=None, flag="*"):
     postings = list(txn.postings)
     postings[1] = postings[1]._replace(account=account)
-    tags = set(txn.tags or ()) | ({tag} if tag else set())
-    if tag == "ferie":
+    new = split_tags(tag)
+    tags = set(txn.tags or ()) | new
+    if "ferie" in new:
         tags.discard("jobbutlegg")
     meta = dict(txn.meta)
     if note:
@@ -107,12 +114,27 @@ def with_category(txn, account, tag=None, note=None, flag="*"):
     return txn._replace(postings=postings, tags=frozenset(tags), meta=meta, flag=flag)
 
 
+TRIP_CATEGORIES = ("Expenses:Jobbutlegg:", "Expenses:Reise:", "Expenses:Mat:")
+
+
 def apply_rule(txn, rule, ranged):
+    """id rows: change account/tags/note of one transaction.
+    Range rows: every expense in the range gets the tags (e.g. a trip tag);
+    with tag 'ferie', travel and food also move to Expenses:Ferie:*."""
     cat = category_of(txn)
-    if ranged and not cat.startswith(("Expenses:Jobbutlegg:", "Expenses:Reise:",
-                                      "Expenses:Mat:")):
-        return txn
-    account = rule["account"] or (holiday_account(cat) if rule["tag"] == "ferie" else cat)
+    if ranged:
+        # Only card purchases: bills, transfers and subscriptions paid from the
+        # bank in the same days are not part of the trip.
+        if not (cat.startswith("Expenses:")
+                and txn.postings[0].account.startswith("Liabilities:Kort:")):
+            return txn
+        account = cat
+        if "ferie" in split_tags(rule["tag"]) and cat.startswith(TRIP_CATEGORIES):
+            account = holiday_account(cat)
+        return with_category(txn, account, rule["tag"] or None, rule["note"] or None,
+                             flag=txn.flag)
+    account = rule["account"] or (holiday_account(cat)
+                                  if "ferie" in split_tags(rule["tag"]) else cat)
     return with_category(txn, account, rule["tag"] or None, rule["note"] or None)
 
 
