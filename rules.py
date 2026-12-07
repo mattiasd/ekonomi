@@ -45,6 +45,29 @@ ACCOUNT_NUMBERS = {
     "97500633399": "Assets:Nordnet:Pensjon",  # Nordnet pensjonsforsikring (sparing)
 }
 
+# Rules that depend on the amount (absolute value, kr): pattern, min, max, account.
+# Checked before RULES. A target "split:<name>" is divided by SPLITS below.
+AMOUNT_RULES = [
+    # Tafjord Connect: two subscriptions; the small one is the cabin's internet
+    (r"TAFJORD CONNECT", 450, 700, "Expenses:Hytte:Internett"),
+    (r"TAFJORD CONNECT", 700, 2000, "Expenses:Bolig:Internett-TV"),
+    # Gjensidige: three policies paid monthly by AvtaleGiro (see documents/forsikring)
+    (r"GJENSIDIGE FORSIKRING", 150, 300, "split:gjensidige-tekna-innbo"),
+    (r"GJENSIDIGE FORSIKRING", 800, 1100, "Expenses:Bil:Forsikring:VW-ID4"),
+    (r"GJENSIDIGE FORSIKRING", 1100, 1600, "split:gjensidige-hus-volvo"),
+]
+
+# Proportional splits, weights = yearly premium from the renewal invoice.
+SPLITS = {
+    # 88553028 Tekna og KOL, 2027 prices: innbo Resvegen 48B 1 096, Trysethaugen 32 1 333
+    "gjensidige-tekna-innbo": {"Expenses:Hytte:Forsikring": 1096,
+                               "Expenses:Bolig:Forsikring": 1333},
+    # 81872340 Privatforsikring 2026-27: hus 6 844 + grunnpris 298,
+    # Volvo XC70 7 190 + trafikkforsikringsavgift 2 380
+    "gjensidige-hus-volvo": {"Expenses:Bolig:Forsikring": 6844 + 298,
+                             "Expenses:Bil:Forsikring:Volvo-XC70": 7190 + 2380},
+}
+
 RULES = [
     # --- Income ---
     (r"Lønn fra AMETRA", "Income:Lonn:Ametra"),  # replaced by the payslip split if available
@@ -64,10 +87,16 @@ RULES = [
     (r"^Omkostninger", "Expenses:Gebyrer:Bank"),
 
     # --- Housing & utilities ---
-    (r"Ålesund kommune|STRANDA KOMMUNE", "Expenses:Bolig:Kommunale-avgifter"),
-    (r"WATTN", "Expenses:Bolig:Strom"),
+    # --- Hytta (Resvegen 48B, Strandafjellet) ---
+    (r"STRANDA KOMMUNE", "Expenses:Hytte:Kommunale-avgifter"),
+    (r"(?s)Torild Berg.*Forsikring", "Expenses:Hytte:Forsikring"),
+    # Torild Berg runs the sameie's finances: monthly garage electricity, yearly insurance
+    (r"Torild Berg", "Expenses:Hytte:Strom"),
+
+    (r"Ålesund kommune", "Expenses:Bolig:Kommunale-avgifter"),
+    (r"WATTN", "Expenses:Bolig:Strom"),  # one bill for both home and the cabin
     (r"TAFJORD CONNECT", "Expenses:Bolig:Internett-TV"),
-    (r"GJENSIDIGE FORSIKRING", "Expenses:Forsikring"),
+    (r"GJENSIDIGE FORSIKRING", "Expenses:Forsikring"),  # amounts not in AMOUNT_RULES
     (r"Trysethaugen Veglag", "Expenses:Bolig:Veglag"),
     (r"TRØNDERKLIMA|El 24 Ensiko|ELEKTROIMPORT|Megaflis|Jula|Biltema|Clas ?Ohl|Byggmakker|Montér|Maxbo|"
      r"Obs Bygg|Skeidar|IKEA|Jernia|Kid \d|Hareid R.?r",

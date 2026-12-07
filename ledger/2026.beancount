@@ -11818,8 +11818,8 @@
 2026-01-02 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "c9a6088d"
-  Assets:SBM:Felleskonto       -509 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -509 NOK
+  Expenses:Hytte:Internett
 
 2026-01-05 * "Overføring til Iver-91167" "Julegave mormor og morfar"
   motkonto: "39051891167"
@@ -11839,11 +11839,11 @@
   Assets:SBM:Felleskonto  10000 NOK
   Assets:Overforinger
 
-2026-01-06 ! "Torild Berg" ""
+2026-01-06 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "30748881"
   Assets:SBM:Felleskonto  -100 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-01-09 * "Overføring til Iver-91167" "Godisfri"
   motkonto: "39051891167"
@@ -11946,11 +11946,11 @@
   Assets:SBM:Felleskonto  -4 NOK
   Expenses:Gebyrer:Bank
 
-2026-01-26 ! "Torild Berg" ""
+2026-01-26 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "07accc39"
   Assets:SBM:Felleskonto  -150 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-01-26 ! "Deltager AS" ""
   motkonto: "15061793906"
@@ -11973,20 +11973,22 @@
 2026-01-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "3364225f"
-  Assets:SBM:Felleskonto  -872 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto          -872 NOK
+  Expenses:Bil:Forsikring:VW-ID4
 
 2026-01-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "32ee38ec"
-  Assets:SBM:Felleskonto  -195 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto       -195 NOK
+  Expenses:Hytte:Forsikring   87.99 NOK
+  Expenses:Bolig:Forsikring  107.01 NOK
 
 2026-01-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "41eb75bd"
-  Assets:SBM:Felleskonto  -1348 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto               -1348 NOK
+  Expenses:Bolig:Forsikring           576.08 NOK
+  Expenses:Bil:Forsikring:Volvo-XC70  771.92 NOK
 
 2026-01-31 * "Omkostninger" "AVTALEGIRO 6 TRANS(ER) TYPE 156"
   id: "b5e1f150"
@@ -12064,8 +12066,8 @@
 2026-02-02 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "b6b58f72"
-  Assets:SBM:Felleskonto       -509 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -509 NOK
+  Expenses:Hytte:Internett
 
 2026-02-02 * "NorgesGruppen Finans AS" ""
   motkonto: "15063165058"
@@ -12157,11 +12159,11 @@
   Assets:SBM:Felleskonto  -60 NOK
   Assets:Overforinger
 
-2026-02-25 ! "Torild Berg" ""
+2026-02-25 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "a8ce8f5a"
   Assets:SBM:Felleskonto  -150 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-02-25 * "Omkostninger" "GEBYR PÅ AVTALE 1 TRANS(ER) TYPE 735 3"
   id: "bb9e97ef"
@@ -12231,26 +12233,28 @@
 2026-03-02 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "041ba5f7"
-  Assets:SBM:Felleskonto  -872 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto          -872 NOK
+  Expenses:Bil:Forsikring:VW-ID4
 
 2026-03-02 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "50e1905d"
-  Assets:SBM:Felleskonto  -194 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto       -194 NOK
+  Expenses:Hytte:Forsikring   87.54 NOK
+  Expenses:Bolig:Forsikring  106.46 NOK
 
 2026-03-02 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "ba75e1b7"
-  Assets:SBM:Felleskonto  -1348 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto               -1348 NOK
+  Expenses:Bolig:Forsikring           576.08 NOK
+  Expenses:Bil:Forsikring:Volvo-XC70  771.92 NOK
 
 2026-03-02 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "82e78cb4"
-  Assets:SBM:Felleskonto       -509 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -509 NOK
+  Expenses:Hytte:Internett
 
 2026-03-02 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
@@ -12310,7 +12314,7 @@
   motkonto: "42122328257"
   id: "f33b0bcd"
   Assets:SBM:Felleskonto             -4341.72 NOK
-  Expenses:Bolig:Kommunale-avgifter
+  Expenses:Hytte:Kommunale-avgifter
 
 2026-03-16 * "Overføring fra Lonnskonto" "Fellesoverføring Mattias"
   motkonto: "39051782678"
@@ -12366,11 +12370,11 @@
   Assets:SBM:Felleskonto  -60 NOK
   Assets:Overforinger
 
-2026-03-25 ! "Torild Berg" ""
+2026-03-25 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "5495bc16"
   Assets:SBM:Felleskonto  -150 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-03-25 * "Omkostninger" "GEBYR PÅ AVTALE 1 TRANS(ER) TYPE 735 3"
   id: "6a8a179a"
@@ -12404,14 +12408,15 @@
 2026-03-30 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "1248c6be"
-  Assets:SBM:Felleskonto  -872 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto          -872 NOK
+  Expenses:Bil:Forsikring:VW-ID4
 
 2026-03-30 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "376cc27a"
-  Assets:SBM:Felleskonto  -194 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto       -194 NOK
+  Expenses:Hytte:Forsikring   87.54 NOK
+  Expenses:Bolig:Forsikring  106.46 NOK
 
 2026-03-31 * "Overføring fra Lonnskonto" ""
   motkonto: "39051782678"
@@ -12437,8 +12442,9 @@
 2026-03-31 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "c042dca5"
-  Assets:SBM:Felleskonto  -1348 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto               -1348 NOK
+  Expenses:Bolig:Forsikring           576.08 NOK
+  Expenses:Bil:Forsikring:Volvo-XC70  771.92 NOK
 
 2026-03-31 * "AutoSync AS" ""
   motkonto: "15032540934"
@@ -12455,8 +12461,8 @@
 2026-04-07 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "d6b4608a"
-  Assets:SBM:Felleskonto       -509 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -509 NOK
+  Expenses:Hytte:Internett
 
 2026-04-07 * "Overføring til Live-89339" "Godisfri"
   motkonto: "39052289339"
@@ -12578,11 +12584,11 @@
   Assets:SBM:Felleskonto  45000 NOK
   Assets:Overforinger
 
-2026-04-28 ! "Torild Berg" ""
+2026-04-28 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "9c8599bb"
   Assets:SBM:Felleskonto  -150 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-04-28 * "Omkostninger" "GEBYR PÅ AVTALE 1 TRANS(ER) TYPE 735 3"
   id: "b95269fd"
@@ -12598,8 +12604,9 @@
 2026-04-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "54355554"
-  Assets:SBM:Felleskonto  -1348 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto               -1348 NOK
+  Expenses:Bolig:Forsikring           576.08 NOK
+  Expenses:Bil:Forsikring:Volvo-XC70  771.92 NOK
 
 2026-04-28 * "Ålesund kommune" ""
   motkonto: "42135705769"
@@ -12610,14 +12617,15 @@
 2026-04-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "af935dbb"
-  Assets:SBM:Felleskonto  -969 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto          -969 NOK
+  Expenses:Bil:Forsikring:VW-ID4
 
 2026-04-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "519a49b2"
-  Assets:SBM:Felleskonto  -194 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto       -194 NOK
+  Expenses:Hytte:Forsikring   87.54 NOK
+  Expenses:Bolig:Forsikring  106.46 NOK
 
 2026-04-30 * "NorgesGruppen Finans AS" ""
   motkonto: "15063165058"
@@ -12654,8 +12662,8 @@
 2026-05-04 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "462e9ec4"
-  Assets:SBM:Felleskonto       -509 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -509 NOK
+  Expenses:Hytte:Internett
 
 2026-05-04 * "Overføring til Iver-91167" "Godisfri"
   motkonto: "39051891167"
@@ -12771,11 +12779,11 @@
   Assets:SBM:Felleskonto  -60 NOK
   Assets:Overforinger
 
-2026-05-26 ! "Torild Berg" ""
+2026-05-26 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "4c0c29da"
   Assets:SBM:Felleskonto  -150 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-05-26 * "Omkostninger" "GEBYR PÅ AVTALE 1 TRANS(ER) TYPE 735 3"
   id: "d6309dab"
@@ -12797,20 +12805,22 @@
 2026-05-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "91855492"
-  Assets:SBM:Felleskonto  -962 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto          -962 NOK
+  Expenses:Bil:Forsikring:VW-ID4
 
 2026-05-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "456d0582"
-  Assets:SBM:Felleskonto  -194 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto       -194 NOK
+  Expenses:Hytte:Forsikring   87.54 NOK
+  Expenses:Bolig:Forsikring  106.46 NOK
 
 2026-05-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "35ba0b91"
-  Assets:SBM:Felleskonto  -1348 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto               -1348 NOK
+  Expenses:Bolig:Forsikring           576.08 NOK
+  Expenses:Bil:Forsikring:Volvo-XC70  771.92 NOK
 
 2026-05-29 * "Overføring til Live-89339" "Godisfri"
   motkonto: "39052289339"
@@ -12866,8 +12876,8 @@
 2026-06-01 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "14d84cee"
-  Assets:SBM:Felleskonto       -539 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -539 NOK
+  Expenses:Hytte:Internett
 
 2026-06-02 * "NorgesGruppen Finans AS" ""
   motkonto: "15063165058"
@@ -12921,7 +12931,7 @@
   motkonto: "42122328257"
   id: "9cdf5147"
   Assets:SBM:Felleskonto             -4524.22 NOK
-  Expenses:Bolig:Kommunale-avgifter
+  Expenses:Hytte:Kommunale-avgifter
 
 2026-06-15 * "Overføring fra Lonnskonto" "Fellesoverføring Mattias"
   motkonto: "39051782678"
@@ -12982,11 +12992,11 @@
   Assets:SBM:Felleskonto  -4 NOK
   Expenses:Gebyrer:Bank
 
-2026-06-25 ! "Torild Berg" ""
+2026-06-25 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "a186ba3e"
   Assets:SBM:Felleskonto  -150 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-06-25 * "TEKNA-TEKNISK NATURVIT.FOREN." "TEKNA-KONTINGENT"
   motkonto: "15037157829"
@@ -13015,20 +13025,22 @@
 2026-06-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "3bf90332"
-  Assets:SBM:Felleskonto  -962 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto          -962 NOK
+  Expenses:Bil:Forsikring:VW-ID4
 
 2026-06-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "0e7a3772"
-  Assets:SBM:Felleskonto  -194 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto       -194 NOK
+  Expenses:Hytte:Forsikring   87.54 NOK
+  Expenses:Bolig:Forsikring  106.46 NOK
 
 2026-06-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "351bf7b2"
-  Assets:SBM:Felleskonto  -1348 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto               -1348 NOK
+  Expenses:Bolig:Forsikring           576.08 NOK
+  Expenses:Bil:Forsikring:Volvo-XC70  771.92 NOK
 
 2026-06-29 * "AutoSync AS" ""
   motkonto: "15032540934"
@@ -13060,8 +13072,8 @@
 2026-07-01 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "b2821c0b"
-  Assets:SBM:Felleskonto       -539 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -539 NOK
+  Expenses:Hytte:Internett
 
 2026-07-02 * "Overføring fra Boligkreditt" ""
   motkonto: "39051779782"
@@ -13200,29 +13212,31 @@
   Assets:SBM:Felleskonto  -4 NOK
   Expenses:Gebyrer:Bank
 
-2026-07-27 ! "Torild Berg" ""
+2026-07-27 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "c3de1cff"
   Assets:SBM:Felleskonto  -150 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-07-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "1cf1e664"
-  Assets:SBM:Felleskonto  -1348 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto               -1348 NOK
+  Expenses:Bolig:Forsikring           576.08 NOK
+  Expenses:Bil:Forsikring:Volvo-XC70  771.92 NOK
 
 2026-07-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "6bacc59b"
-  Assets:SBM:Felleskonto  -962 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto          -962 NOK
+  Expenses:Bil:Forsikring:VW-ID4
 
 2026-07-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "89195a98"
-  Assets:SBM:Felleskonto  -194 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto       -194 NOK
+  Expenses:Hytte:Forsikring   87.54 NOK
+  Expenses:Bolig:Forsikring  106.46 NOK
 
 2026-07-30 * "NORGESGRUPPEN FINANS AS" ""
   motkonto: "15063165058"
@@ -13307,8 +13321,8 @@
 2026-08-11 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "8c33abde"
-  Assets:SBM:Felleskonto       -539 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -539 NOK
+  Expenses:Hytte:Internett
 
 2026-08-11 * "Overføring fra Lonnskonto" ""
   motkonto: "39051782678"
@@ -13394,11 +13408,11 @@
   Assets:SBM:Felleskonto  -60 NOK
   Assets:Overforinger
 
-2026-08-25 ! "Torild Berg" ""
+2026-08-25 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "0e106592"
   Assets:SBM:Felleskonto  -150 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-08-25 * "Omkostninger" "GEBYR PÅ AVTALE 1 TRANS(ER) TYPE 735 3"
   id: "b866e4d5"
@@ -13426,20 +13440,22 @@
 2026-08-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "660ccfd5"
-  Assets:SBM:Felleskonto  -1348 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto               -1348 NOK
+  Expenses:Bolig:Forsikring           576.08 NOK
+  Expenses:Bil:Forsikring:Volvo-XC70  771.92 NOK
 
 2026-08-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "078f7b00"
-  Assets:SBM:Felleskonto  -194 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto       -194 NOK
+  Expenses:Hytte:Forsikring   87.54 NOK
+  Expenses:Bolig:Forsikring  106.46 NOK
 
 2026-08-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "564c876c"
-  Assets:SBM:Felleskonto  -962 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto          -962 NOK
+  Expenses:Bil:Forsikring:VW-ID4
 
 2026-08-28 * "Overføring til Iver-91167" "Godisfri"
   motkonto: "39051891167"
@@ -13505,8 +13521,8 @@
 2026-09-01 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "fbbea41b"
-  Assets:SBM:Felleskonto       -539 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -539 NOK
+  Expenses:Hytte:Internett
 
 2026-09-04 * "Overføring til Live-89339" "Godisfri"
   motkonto: "39052289339"
@@ -13560,7 +13576,7 @@
   motkonto: "42122328257"
   id: "b9d65223"
   Assets:SBM:Felleskonto             -4432.97 NOK
-  Expenses:Bolig:Kommunale-avgifter
+  Expenses:Hytte:Kommunale-avgifter
 
 2026-09-18 * "Overføring til Linus-91191" "Godisfri"
   motkonto: "39051891191"
@@ -13598,11 +13614,11 @@
   Assets:SBM:Felleskonto  16000 NOK
   Assets:Overforinger
 
-2026-09-25 ! "Torild Berg" ""
+2026-09-25 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "3cfeee2c"
   Assets:SBM:Felleskonto  -150 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-09-25 * "Overføring til Iver-91167" "Godisfri"
   motkonto: "39051891167"
@@ -13636,20 +13652,22 @@
 2026-09-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "1deefc16"
-  Assets:SBM:Felleskonto  -1400 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto               -1400 NOK
+  Expenses:Bolig:Forsikring           598.30 NOK
+  Expenses:Bil:Forsikring:Volvo-XC70  801.70 NOK
 
 2026-09-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "b0b8a5c3"
-  Assets:SBM:Felleskonto  -962 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto          -962 NOK
+  Expenses:Bil:Forsikring:VW-ID4
 
 2026-09-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "a4e03858"
-  Assets:SBM:Felleskonto  -194 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto       -194 NOK
+  Expenses:Hytte:Forsikring   87.54 NOK
+  Expenses:Bolig:Forsikring  106.46 NOK
 
 2026-09-28 * "AutoSync AS" ""
   motkonto: "15032540934"
@@ -13694,8 +13712,8 @@
 2026-10-08 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "d8354ae7"
-  Assets:SBM:Felleskonto       -539 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -539 NOK
+  Expenses:Hytte:Internett
 
 2026-10-08 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
@@ -13834,11 +13852,11 @@
   Assets:SBM:Felleskonto  -4 NOK
   Expenses:Gebyrer:Bank
 
-2026-10-26 ! "Torild Berg" ""
+2026-10-26 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "96b076ea"
   Assets:SBM:Felleskonto  -150 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-10-27 ! "Til konto: 1830 20 84455" ""
   motkonto: "18302084455"
@@ -13849,20 +13867,22 @@
 2026-10-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "ef42b1ba"
-  Assets:SBM:Felleskonto  -1392 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto               -1392 NOK
+  Expenses:Bolig:Forsikring           594.88 NOK
+  Expenses:Bil:Forsikring:Volvo-XC70  797.12 NOK
 
 2026-10-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "786156d6"
-  Assets:SBM:Felleskonto  -194 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto       -194 NOK
+  Expenses:Hytte:Forsikring   87.54 NOK
+  Expenses:Bolig:Forsikring  106.46 NOK
 
 2026-10-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "e615b63a"
-  Assets:SBM:Felleskonto  -962 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto          -962 NOK
+  Expenses:Bil:Forsikring:VW-ID4
 
 2026-10-30 * "Overføring til Live-89339" "Godisfri"
   motkonto: "39052289339"
@@ -13915,8 +13935,8 @@
 2026-11-02 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "80dfa6f3"
-  Assets:SBM:Felleskonto       -539 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -539 NOK
+  Expenses:Hytte:Internett
 
 2026-11-02 * "Marianne Foss" "Felles Marianne"
   motkonto: "39051782651"
@@ -14044,11 +14064,11 @@
   Assets:SBM:Felleskonto           -445 NOK
   Expenses:Abonnement:Fagforening
 
-2026-11-25 ! "Torild Berg" ""
+2026-11-25 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "af99de72"
   Assets:SBM:Felleskonto  -150 NOK
-  Expenses:Ukategorisert
+  Expenses:Hytte:Strom
 
 2026-11-25 * "Omkostninger" "GEBYR PÅ AVTALE 1 TRANS(ER) TYPE 735 3"
   id: "bc378520"
@@ -14082,20 +14102,22 @@
 2026-11-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "a3c80556"
-  Assets:SBM:Felleskonto  -1392 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto               -1392 NOK
+  Expenses:Bolig:Forsikring           594.88 NOK
+  Expenses:Bil:Forsikring:Volvo-XC70  797.12 NOK
 
 2026-11-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "f80053e0"
-  Assets:SBM:Felleskonto  -962 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto          -962 NOK
+  Expenses:Bil:Forsikring:VW-ID4
 
 2026-11-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
   id: "02e47206"
-  Assets:SBM:Felleskonto  -194 NOK
-  Expenses:Forsikring
+  Assets:SBM:Felleskonto       -194 NOK
+  Expenses:Hytte:Forsikring   87.54 NOK
+  Expenses:Bolig:Forsikring  106.46 NOK
 
 2026-11-30 * "Marianne Foss" "Felles Marianne"
   motkonto: "39051782651"
@@ -14133,8 +14155,8 @@
 2026-12-01 * "TAFJORD CONNECT AS" ""
   motkonto: "15066945593"
   id: "5e2a01df"
-  Assets:SBM:Felleskonto       -539 NOK
-  Expenses:Bolig:Internett-TV
+  Assets:SBM:Felleskonto    -539 NOK
+  Expenses:Hytte:Internett
 
 2026-12-02 * "Emblem Orientering" ""
   motkonto: "39102344913"
@@ -14836,11 +14858,11 @@
   Assets:SBM:Lonnskonto   -500 NOK
   Expenses:Ukategorisert
 
-2026-09-15 ! "Torild Berg" ""
+2026-09-15 * "Torild Berg" ""
   motkonto: "97221469929"
   id: "d0fbb4c9"
-  Assets:SBM:Lonnskonto   -4344 NOK
-  Expenses:Ukategorisert
+  Assets:SBM:Lonnskonto      -4344 NOK
+  Expenses:Hytte:Forsikring
 
 2026-09-15 ! "Til konto: 3910 64 97234" ""
   motkonto: "39106497234"

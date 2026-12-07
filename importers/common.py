@@ -51,6 +51,10 @@ def categorise(text: str, counter_account_no: str = "", amount: Decimal | None =
                     return target, True
         else:
             return acct, True
+    if amount is not None:
+        for pattern, lo, hi, target in rules.AMOUNT_RULES:
+            if lo <= abs(amount) <= hi and re.search(pattern, text, re.I):
+                return target, True
     for pattern, target in rules.RULES:
         if re.search(pattern, text, re.I):
             return target, True

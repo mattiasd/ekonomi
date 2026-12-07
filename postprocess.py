@@ -139,6 +139,28 @@ def match_salaries(entries):
     return out
 
 
+# --- proportional splits (rules.SPLITS) --------------------------------------
+def apply_split(txn):
+    cat = category_of(txn)
+    if not cat or not cat.startswith("split:"):
+        return txn
+    import rules
+    from beancount.core.amount import Amount
+    from decimal import Decimal
+    weights = rules.SPLITS[cat[len("split:"):]]
+    total = -txn.postings[0].units.number
+    wsum = sum(weights.values())
+    postings, done = [txn.postings[0]], Decimal(0)
+    items = list(weights.items())
+    for i, (acct, w) in enumerate(items):
+        part = (total - done) if i == len(items) - 1 else \
+            (total * Decimal(w) / Decimal(wsum)).quantize(Decimal("0.01"))
+        done += part
+        postings.append(txn.postings[1]._replace(account=acct,
+                                                 units=Amount(part, txn.postings[0].units.currency)))
+    return txn._replace(postings=postings)
+
+
 # --- the hook ---------------------------------------------------------------
 def process(entries):
     by_id, ranges = load_overrides()
@@ -161,7 +183,7 @@ def process(entries):
                 e = apply_rule(e, rule, ranged=True)
         if tid in by_id:
             e = apply_rule(e, by_id[tid], ranged=False)
-        out.append(e)
+        out.append(apply_split(e))
     return out
 
 

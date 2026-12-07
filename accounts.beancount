@@ -14,6 +14,16 @@
   description: "3905 35 96502"
 2025-11-01 open Assets:Lonn-clearing                          NOK
   description: "Netto lønn: lønnsslipp inn, bankinnskudd ut - skal være 0"
+2025-11-01 open Expenses:Hytte:Kommunale-avgifter             NOK
+2025-11-01 open Expenses:Hytte:Internett                      NOK
+2025-11-01 open Expenses:Hytte:Forsikring                     NOK
+2025-11-01 open Expenses:Hytte:Strom                          NOK
+2025-11-01 open Expenses:Hytte:Fellesutgifter                 NOK
+  description: "Resvegen 48B sameie"
+2025-11-01 open Expenses:Hytte:Vedlikehold                    NOK
+2025-11-01 open Expenses:Bil:Forsikring:VW-ID4                NOK
+2025-11-01 open Expenses:Bil:Forsikring:Volvo-XC70            NOK
+2025-11-01 open Expenses:Bolig:Forsikring                     NOK
 2025-11-01 open Expenses:Jobbutlegg:Refusjon                  NOK
 2025-11-01 open Expenses:Skatt:Forskuddstrekk                 NOK
 2025-11-01 open Income:Lonn:Twoday                                 NOK
