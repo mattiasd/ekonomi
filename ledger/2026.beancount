@@ -11921,7 +11921,8 @@
   motkonto: "60790631229"
   id: "a442698e"
   Assets:SBM:Felleskonto  -4909.23 NOK
-  Expenses:Bolig:Strom
+  Expenses:Bolig:Strom     3270.52 NOK
+  Expenses:Hytte:Strom     1638.71 NOK
 
 2026-01-23 * "Overføring til Linus-91191" "Godisfri"
   motkonto: "39051891191"
@@ -12133,7 +12134,8 @@
   motkonto: "60790631229"
   id: "f953ee84"
   Assets:SBM:Felleskonto  -7076.65 NOK
-  Expenses:Bolig:Strom
+  Expenses:Bolig:Strom     4611.17 NOK
+  Expenses:Hytte:Strom     2465.48 NOK
 
 2026-02-20 * "Overføring til Live-89339" "Godisfri"
   motkonto: "39052289339"
@@ -12344,7 +12346,8 @@
   motkonto: "60790631229"
   id: "2e1e23d6"
   Assets:SBM:Felleskonto  -6048.43 NOK
-  Expenses:Bolig:Strom
+  Expenses:Bolig:Strom     3957.02 NOK
+  Expenses:Hytte:Strom     2091.41 NOK
 
 2026-03-20 * "Ålesund kommune" ""
   motkonto: "42135705769"
@@ -12599,7 +12602,8 @@
   motkonto: "60790631229"
   id: "65ac9012"
   Assets:SBM:Felleskonto  -3860.04 NOK
-  Expenses:Bolig:Strom
+  Expenses:Bolig:Strom     2940.93 NOK
+  Expenses:Hytte:Strom      919.11 NOK
 
 2026-04-28 * "GJENSIDIGE FORSIKRING ASA" ""
   motkonto: "60050608460"
@@ -12759,7 +12763,9 @@
   motkonto: "60790631229"
   id: "9466f844"
   Assets:SBM:Felleskonto  -4040.75 NOK
-  Expenses:Bolig:Strom
+  Expenses:Bolig:Strom     2718.69 NOK
+  Expenses:Hytte:Strom     1316.98 NOK
+  Expenses:Gebyrer:Bank       5.08 NOK
 
 2026-05-22 * "Overføring til Iver-91167" "Godisfri"
   motkonto: "39051891167"
@@ -12955,7 +12961,8 @@
   motkonto: "60790631229"
   id: "f2672c48"
   Assets:SBM:Felleskonto  -3297.54 NOK
-  Expenses:Bolig:Strom
+  Expenses:Bolig:Strom     2432.82 NOK
+  Expenses:Hytte:Strom      864.72 NOK
 
 2026-06-19 * "Overføring til Linus-91191" "Godisfri"
   motkonto: "39051891191"
@@ -13163,7 +13170,8 @@
   motkonto: "60790631229"
   id: "70dc626d"
   Assets:SBM:Felleskonto  -2993.84 NOK
-  Expenses:Bolig:Strom
+  Expenses:Bolig:Strom     2335.60 NOK
+  Expenses:Hytte:Strom      658.24 NOK
 
 2026-07-17 * "Overføring til Iver-91167" "Godisfri"
   motkonto: "39051891167"
@@ -13376,7 +13384,8 @@
   motkonto: "60790631229"
   id: "493471e4"
   Assets:SBM:Felleskonto  -2418.58 NOK
-  Expenses:Bolig:Strom
+  Expenses:Bolig:Strom     1801.84 NOK
+  Expenses:Hytte:Strom      616.74 NOK
 
 2026-08-20 * "TEKNA-TEKNISK NATURVIT.FOREN." "TEKNA-KONTINGENT"
   motkonto: "15037157829"
@@ -13600,7 +13609,8 @@
   motkonto: "60790631229"
   id: "29284218"
   Assets:SBM:Felleskonto  -3489.06 NOK
-  Expenses:Bolig:Strom
+  Expenses:Bolig:Strom     2556.05 NOK
+  Expenses:Hytte:Strom      933.01 NOK
 
 2026-09-20 * "Ålesund kommune" ""
   motkonto: "42135705769"
@@ -13809,7 +13819,9 @@
   motkonto: "60790631229"
   id: "dee97eb9"
   Assets:SBM:Felleskonto  -3681.06 NOK
-  Expenses:Bolig:Strom
+  Expenses:Bolig:Strom     2682.01 NOK
+  Expenses:Hytte:Strom      993.20 NOK
+  Expenses:Gebyrer:Bank       5.85 NOK
 
 2026-10-20 * "Chilimobil v/Svea Bank AB" ""
   motkonto: "64020529707"
@@ -14020,7 +14032,9 @@
   motkonto: "60790631229"
   id: "d3611a3f"
   Assets:SBM:Felleskonto  -4053.67 NOK
-  Expenses:Bolig:Strom
+  Expenses:Bolig:Strom     2766.24 NOK
+  Expenses:Hytte:Strom     1286.19 NOK
+  Expenses:Gebyrer:Bank       1.24 NOK
 
 2026-11-20 * "Overføring til Iver-91167" "Godisfri"
   motkonto: "39051891167"

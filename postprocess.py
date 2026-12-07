@@ -161,6 +161,31 @@ def apply_split(txn):
     return txn._replace(postings=postings)
 
 
+# --- Wattn: split electricity bills per metering point ----------------------
+def split_wattn(entries):
+    """Bank payments to Wattn that equal an invoice total (paid within 10 days
+    of the due date) are split home / hytta / fees as on the invoice."""
+    from beancount.core.amount import Amount
+    from importers import wattn
+    invoices = wattn.load_all()
+    used, out = set(), []
+    for e in entries:
+        if (isinstance(e, data.Transaction) and len(e.postings) == 2
+                and e.payee and "WATTN" in e.payee.upper()):
+            paid = -e.postings[0].units.number
+            for i, (due, total, parts) in enumerate(invoices):
+                if i not in used and total == paid and abs((e.date - due).days) <= 10:
+                    used.add(i)
+                    cur = e.postings[0].units.currency
+                    postings = [e.postings[0]] + [
+                        e.postings[1]._replace(account=acct, units=Amount(amt, cur))
+                        for acct, amt in parts.items()]
+                    e = e._replace(postings=postings, flag="*")
+                    break
+        out.append(e)
+    return out
+
+
 # --- the hook ---------------------------------------------------------------
 def process(entries):
     by_id, ranges = load_overrides()
@@ -192,6 +217,6 @@ def hook(extracted, existing_entries):
                  for fn, entries, account, importer in extracted]
     # Salary matching needs every file's entries at once.
     everything = [e for _, entries, _, _ in processed for e in entries]
-    matched = iter(match_salaries(everything))
+    matched = iter(split_wattn(match_salaries(everything)))
     return [(fn, [next(matched) for _ in entries], account, importer)
             for fn, entries, account, importer in processed]

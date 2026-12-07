@@ -53,6 +53,10 @@ Only changed rows are written to `overrides.csv` (keyed by the transaction's sta
 2026-07-10..2026-07-16;;ferie;Sommerferie Åre
 ```
 
+## Electricity (Wattn)
+
+Put the Wattn invoice PDFs in `inbox/wattn/`. Each bill covers both Trysethaugen 32 and the cabin (Resvegen 48B); the payment from Felleskonto is split per metering point (`Expenses:Bolig:Strom` / `Expenses:Hytte:Strom`, late-payment interest to `Expenses:Gebyrer:Bank`). Without the invoice, the whole payment goes to `Expenses:Bolig:Strom`.
+
 ## Payslips
 
 Ametra payslips arrive as password-protected PDFs (password: fødselsnummer). Save them to `inbox/lonnsslip/` and decrypt them yourself, since the password should never go into a script or a file:
